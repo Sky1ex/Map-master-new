@@ -1,0 +1,2905 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="openstreetmap-cgimap 2.1.1 (1834093 spike-07.openstreetmap.org)" copyright="OpenStreetMap and contributors" attribution="http://www.openstreetmap.org/copyright" license="http://opendatacommons.org/licenses/odbl/1-0/">
+ <node id="206844527" visible="true" version="12" changeset="181875994" timestamp="2026-04-27T07:12:22Z" user="MGX94" uid="10331784" lat="58.6151611" lon="49.6713327">
+  <tag k="button_operated" v="no"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="no"/>
+ </node>
+ <node id="206844545" visible="true" version="16" changeset="135442796" timestamp="2023-04-27T20:22:21Z" user="Andr1243" uid="4870649" lat="58.6149763" lon="49.6668785">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="206844577" visible="true" version="11" changeset="40447624" timestamp="2016-07-02T20:35:11Z" user="qbrain" uid="3196578" lat="58.6071967" lon="49.6676881"/>
+ <node id="206844581" visible="true" version="9" changeset="11907676" timestamp="2012-06-15T18:47:09Z" user="pumbur" uid="382609" lat="58.6062114" lon="49.6677403"/>
+ <node id="206844594" visible="true" version="10" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6056554" lon="49.6683834"/>
+ <node id="206845508" visible="true" version="9" changeset="12007880" timestamp="2012-06-25T07:32:44Z" user="itsasin" uid="387313" lat="58.6153559" lon="49.6798501">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="206845522" visible="true" version="5" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6154970" lon="49.6836475"/>
+ <node id="206845527" visible="true" version="8" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6155470" lon="49.6841639"/>
+ <node id="206845548" visible="true" version="6" changeset="125909515" timestamp="2022-09-07T16:34:39Z" user="Stalker61" uid="402319" lat="58.6167020" lon="49.6938062"/>
+ <node id="206845560" visible="true" version="3" changeset="3303168" timestamp="2009-12-06T10:09:42Z" user="old_Bibigon" uid="71981" lat="58.6178494" lon="49.7033110"/>
+ <node id="206845562" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6182139" lon="49.7063678"/>
+ <node id="206845567" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6184175" lon="49.7082662"/>
+ <node id="206845576" visible="true" version="3" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6185545" lon="49.7100094"/>
+ <node id="206845581" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:47Z" user="old_Bibigon" uid="71981" lat="58.6185997" lon="49.7108591">
+  <tag k="traffic_calming" v="hump"/>
+ </node>
+ <node id="206845592" visible="true" version="5" changeset="127577424" timestamp="2022-10-15T15:48:41Z" user="parukhin" uid="519501" lat="58.6188280" lon="49.7157832"/>
+ <node id="206845598" visible="true" version="3" changeset="3303168" timestamp="2009-12-06T10:09:43Z" user="old_Bibigon" uid="71981" lat="58.6190689" lon="49.7218288"/>
+ <node id="206845604" visible="true" version="5" changeset="16163559" timestamp="2013-05-17T08:19:33Z" user="eva583" uid="347270" lat="58.6190637" lon="49.7257213"/>
+ <node id="206845610" visible="true" version="3" changeset="12432745" timestamp="2012-07-22T13:18:48Z" user="old_Bibigon" uid="71981" lat="58.6189198" lon="49.7286891"/>
+ <node id="206845615" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:48Z" user="old_Bibigon" uid="71981" lat="58.6186883" lon="49.7307207"/>
+ <node id="206845622" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:48Z" user="old_Bibigon" uid="71981" lat="58.6184118" lon="49.7322359"/>
+ <node id="206845629" visible="true" version="3" changeset="3303168" timestamp="2009-12-06T10:09:43Z" user="old_Bibigon" uid="71981" lat="58.6179502" lon="49.7336910"/>
+ <node id="206845635" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:48Z" user="old_Bibigon" uid="71981" lat="58.6170899" lon="49.7358670"/>
+ <node id="206845640" visible="true" version="3" changeset="3303168" timestamp="2009-12-06T10:09:43Z" user="old_Bibigon" uid="71981" lat="58.6162562" lon="49.7379184"/>
+ <node id="206845647" visible="true" version="4" changeset="12432745" timestamp="2012-07-22T13:18:48Z" user="old_Bibigon" uid="71981" lat="58.6156358" lon="49.7394645"/>
+ <node id="277087199" visible="true" version="10" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032123" lon="49.6459202">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="277087361" visible="true" version="13" changeset="125909346" timestamp="2022-09-07T16:30:37Z" user="Stalker61" uid="402319" lat="58.6154667" lon="49.6832031"/>
+ <node id="279751790" visible="true" version="10" changeset="164114004" timestamp="2025-03-26T10:06:59Z" user="🌨🌨🌨" uid="17936348" lat="58.6031486" lon="49.6418266"/>
+ <node id="279847009" visible="true" version="7" changeset="16163491" timestamp="2013-05-17T08:14:03Z" user="eva583" uid="347270" lat="58.6153015" lon="49.7403273"/>
+ <node id="279847013" visible="true" version="10" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319" lat="58.6155492" lon="49.7416015"/>
+ <node id="279847019" visible="true" version="7" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319" lat="58.6158403" lon="49.7416495"/>
+ <node id="279847024" visible="true" version="5" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6175539" lon="49.7418782"/>
+ <node id="279847034" visible="true" version="4" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6314494" lon="49.7378020"/>
+ <node id="279847040" visible="true" version="8" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6397549" lon="49.7278096"/>
+ <node id="279847048" visible="true" version="8" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6204349" lon="49.7420381"/>
+ <node id="279847055" visible="true" version="9" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6349587" lon="49.7341259"/>
+ <node id="279847056" visible="true" version="5" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6379764" lon="49.7309495"/>
+ <node id="279847689" visible="true" version="4" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6169902" lon="49.7417935"/>
+ <node id="279847690" visible="true" version="4" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6242681" lon="49.7407073"/>
+ <node id="279847692" visible="true" version="4" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6265131" lon="49.7399324"/>
+ <node id="279847694" visible="true" version="5" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6306133" lon="49.7383578"/>
+ <node id="279847695" visible="true" version="6" changeset="8843384" timestamp="2011-07-27T09:53:45Z" user="Max Vasilev" uid="18776" lat="58.6409204" lon="49.7255734"/>
+ <node id="280664933" visible="true" version="8" changeset="12264925" timestamp="2012-07-17T12:15:00Z" user="Kostik" uid="384084" lat="58.6034444" lon="49.6620219"/>
+ <node id="281526633" visible="true" version="10" changeset="170040926" timestamp="2025-08-06T07:38:49Z" user="rscprof" uid="132499" lat="58.6028873" lon="49.6269776">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals" v="on_demand"/>
+ </node>
+ <node id="281526634" visible="true" version="13" changeset="143047714" timestamp="2023-10-24T05:57:12Z" user="Corsa5" uid="7731115" lat="58.6026710" lon="49.6135392"/>
+ <node id="281526635" visible="true" version="10" changeset="143047594" timestamp="2023-10-24T05:50:54Z" user="Corsa5" uid="7731115" lat="58.6021549" lon="49.5905310">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="285892762" visible="true" version="9" changeset="12264925" timestamp="2012-07-17T12:15:24Z" user="Kostik" uid="384084" lat="58.6152653" lon="49.6758509">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="285893022" visible="true" version="6" changeset="41179127" timestamp="2016-08-01T22:22:18Z" user="qbrain" uid="3196578" lat="58.6039752" lon="49.6619912"/>
+ <node id="285932260" visible="true" version="7" changeset="12264925" timestamp="2012-07-17T12:15:53Z" user="Kostik" uid="384084" lat="58.6150116" lon="49.6674696"/>
+ <node id="287021482" visible="true" version="5" changeset="31822930" timestamp="2015-06-08T17:30:24Z" user="Max Vasilev" uid="18776" lat="58.5850106" lon="49.5856770"/>
+ <node id="287021799" visible="true" version="6" changeset="80371567" timestamp="2020-01-31T12:11:35Z" user="xrew" uid="10515578" lat="58.5842578" lon="49.5837472"/>
+ <node id="287022722" visible="true" version="11" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6027543" lon="49.6186311">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="287022959" visible="true" version="8" changeset="12264925" timestamp="2012-07-17T12:15:56Z" user="Kostik" uid="384084" lat="58.5920424" lon="49.5906230"/>
+ <node id="287023211" visible="true" version="12" changeset="163856069" timestamp="2025-03-20T10:51:08Z" user="🌨🌨🌨" uid="17936348" lat="58.5971368" lon="49.5905647">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="287023350" visible="true" version="15" changeset="70264258" timestamp="2019-05-15T08:02:43Z" user="Владимир К" uid="2853561" lat="58.5868630" lon="49.5906906">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="287023351" visible="true" version="6" changeset="16453047" timestamp="2013-06-07T06:03:27Z" user="eva583" uid="347270" lat="58.5868377" lon="49.5857590"/>
+ <node id="287023451" visible="true" version="6" changeset="12902331" timestamp="2012-08-29T09:01:02Z" user="user_717463" uid="717463" lat="58.5868610" lon="49.5901575"/>
+ <node id="287023508" visible="true" version="7" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348" lat="58.5842833" lon="49.5859528">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="287610156" visible="true" version="12" changeset="143047756" timestamp="2023-10-24T05:58:34Z" user="Corsa5" uid="7731115" lat="58.6024987" lon="49.6034879"/>
+ <node id="287610220" visible="true" version="12" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6026394" lon="49.6115375"/>
+ <node id="424262761" visible="true" version="9" changeset="13751545" timestamp="2012-11-04T18:45:16Z" user="old_Bibigon" uid="71981" lat="58.5941246" lon="49.5906071"/>
+ <node id="424263052" visible="true" version="8" changeset="13751545" timestamp="2012-11-04T18:45:16Z" user="old_Bibigon" uid="71981" lat="58.5955348" lon="49.5905896"/>
+ <node id="424264637" visible="true" version="10" changeset="12264925" timestamp="2012-07-17T12:16:05Z" user="Kostik" uid="384084" lat="58.5891651" lon="49.5906448"/>
+ <node id="424265266" visible="true" version="11" changeset="12264925" timestamp="2012-07-17T12:16:05Z" user="Kostik" uid="384084" lat="58.5874592" lon="49.5906724"/>
+ <node id="424266349" visible="true" version="11" changeset="123131281" timestamp="2022-07-02T19:36:52Z" user="Andr1243" uid="4870649" lat="58.5930368" lon="49.5909297">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Космонавта Владислава Волкова"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="424266431" visible="true" version="7" changeset="154607116" timestamp="2024-07-30T13:38:36Z" user="mavl" uid="564990" lat="58.5872644" lon="49.5908662">
+  <tag k="bench" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Ипподром"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="425752528" visible="true" version="8" changeset="28583821" timestamp="2015-02-03T08:18:38Z" user="LexIgnatov" uid="316868" lat="58.5969441" lon="49.5905665">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="425925820" visible="true" version="12" changeset="117980656" timestamp="2022-03-01T13:38:51Z" user="xthatio" uid="15179381" lat="58.5947532" lon="49.5905910">
+  <tag k="button_operated" v="yes"/>
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+  <tag k="traffic_signals:sound" v="yes"/>
+  <tag k="traffic_signals:vibration" v="no"/>
+ </node>
+ <node id="426981113" visible="true" version="7" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6022796" lon="49.6005571">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Перинатальный центр"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="426981235" visible="true" version="10" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6021831" lon="49.5950445">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Московская"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="427103562" visible="true" version="9" changeset="117980642" timestamp="2022-03-01T13:39:02Z" user="xthatio" uid="15179381" lat="58.5975925" lon="49.5906950">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Общежитие"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="427103567" visible="true" version="10" changeset="154606768" timestamp="2024-07-30T13:30:00Z" user="mavl" uid="564990" lat="58.6013145" lon="49.5906347">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Проспект Строителей"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="427996936" visible="true" version="6" changeset="28583821" timestamp="2015-02-03T08:18:38Z" user="LexIgnatov" uid="316868" lat="58.6014157" lon="49.5905249"/>
+ <node id="427996944" visible="true" version="9" changeset="143047756" timestamp="2023-10-24T05:58:34Z" user="Corsa5" uid="7731115" lat="58.6024805" lon="49.6024421"/>
+ <node id="427996947" visible="true" version="7" changeset="28583821" timestamp="2015-02-03T08:18:38Z" user="LexIgnatov" uid="316868" lat="58.5981241" lon="49.5905555"/>
+ <node id="427996954" visible="true" version="7" changeset="28583821" timestamp="2015-02-03T08:18:38Z" user="LexIgnatov" uid="316868" lat="58.5995922" lon="49.5905419"/>
+ <node id="427996955" visible="true" version="7" changeset="28583821" timestamp="2015-02-03T08:18:38Z" user="LexIgnatov" uid="316868" lat="58.6010222" lon="49.5905286"/>
+ <node id="428874897" visible="true" version="13" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6029707" lon="49.6322175"/>
+ <node id="428874900" visible="true" version="12" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6029974" lon="49.6334755">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="429351687" visible="true" version="7" changeset="12264925" timestamp="2012-07-17T12:16:06Z" user="Kostik" uid="384084" lat="58.5925691" lon="49.5906119"/>
+ <node id="429351688" visible="true" version="7" changeset="12264925" timestamp="2012-07-17T12:16:06Z" user="Kostik" uid="384084" lat="58.5923559" lon="49.5906144"/>
+ <node id="429351732" visible="true" version="8" changeset="163287215" timestamp="2025-03-06T14:10:03Z" user="🌨🌨🌨" uid="17936348" lat="58.5930028" lon="49.5906041"/>
+ <node id="429351733" visible="true" version="6" changeset="12264925" timestamp="2012-07-17T12:16:07Z" user="Kostik" uid="384084" lat="58.5936110" lon="49.5906044"/>
+ <node id="429351735" visible="true" version="6" changeset="12264925" timestamp="2012-07-17T12:16:07Z" user="Kostik" uid="384084" lat="58.5938051" lon="49.5906021"/>
+ <node id="429351737" visible="true" version="6" changeset="12264925" timestamp="2012-07-17T12:16:07Z" user="Kostik" uid="384084" lat="58.5952876" lon="49.5905846"/>
+ <node id="429351738" visible="true" version="6" changeset="12264925" timestamp="2012-07-17T12:16:07Z" user="Kostik" uid="384084" lat="58.5963994" lon="49.5905714"/>
+ <node id="430421458" visible="true" version="10" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6024145" lon="49.6088308">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Мечта"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="trolleybus" v="yes"/>
+ </node>
+ <node id="430421488" visible="true" version="11" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6023321" lon="49.6052323">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Менделеева"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="443412014" visible="true" version="7" changeset="170041635" timestamp="2025-08-06T07:32:59Z" user="rscprof" uid="132499" lat="58.6026048" lon="49.6196625">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Дом печати"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="443412015" visible="true" version="16" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6027679" lon="49.6287624">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Автосалон"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="443412016" visible="true" version="11" changeset="170041632" timestamp="2025-08-06T08:03:35Z" user="rscprof" uid="132499" lat="58.6029761" lon="49.6370233">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Романа Ердякова"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="443412017" visible="true" version="8" changeset="170041635" timestamp="2025-08-06T08:11:11Z" user="rscprof" uid="132499" lat="58.6030751" lon="49.6474140">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Хлебозаводской проезд"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="443412018" visible="true" version="9" changeset="170041635" timestamp="2025-08-06T08:20:36Z" user="rscprof" uid="132499" lat="58.6033733" lon="49.6591381">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="Октябрьский проспект"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="443412019" visible="true" version="4" changeset="118270454" timestamp="2022-03-09T09:40:06Z" user="Corsa5" uid="7731115" lat="58.6076141" lon="49.6678192">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Транспортное агентство"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="443412020" visible="true" version="5" changeset="81929980" timestamp="2020-03-08T18:11:11Z" user="aleksiy68" uid="3664566" lat="58.6050999" lon="49.6655153">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Юридическая академия"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="443412021" visible="true" version="8" changeset="143887444" timestamp="2023-11-11T05:39:22Z" user="BelugaWhale1" uid="16189644" lat="58.6149847" lon="49.6683749">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Завод «Красный инструментальщик»"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="443412023" visible="true" version="2" changeset="81929980" timestamp="2020-03-08T18:11:11Z" user="aleksiy68" uid="3664566" lat="58.6122652" lon="49.6673393">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Дворец бракосочетания"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="443412024" visible="true" version="12" changeset="114396315" timestamp="2021-11-30T10:21:26Z" user="tartleee" uid="13779566" lat="58.6154308" lon="49.6837429">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Профсоюзная"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="443412025" visible="true" version="5" changeset="113355715" timestamp="2021-11-04T04:09:35Z" user="parukhin" uid="519501" lat="58.6151593" lon="49.6741652">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="улица Свободы"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="443412026" visible="true" version="9" changeset="181258177" timestamp="2026-04-13T05:55:51Z" user="MGX94" uid="10331784" lat="58.6185110" lon="49.7105890">
+  <tag k="bench" v="yes"/>
+  <tag k="bin" v="yes"/>
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Красный Химик"/>
+  <tag k="public_transport" v="platform"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="443412027" visible="true" version="6" changeset="145946033" timestamp="2024-01-06T06:58:47Z" user="Necessarycoot72" uid="10882995" lat="58.6171637" lon="49.6984412">
+  <tag k="bus" v="yes"/>
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Слобода Дымково"/>
+  <tag k="public_transport" v="platform"/>
+ </node>
+ <node id="443412028" visible="true" version="4" changeset="154606852" timestamp="2024-07-30T13:32:12Z" user="mavl" uid="564990" lat="58.6323104" lon="49.7370802">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Прудная"/>
+ </node>
+ <node id="443412029" visible="true" version="10" changeset="181258105" timestamp="2026-04-13T05:53:38Z" user="MGX94" uid="10331784" lat="58.6157979" lon="49.7417750">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Слобода Макарье"/>
+  <tag k="shelter" v="yes"/>
+ </node>
+ <node id="443412030" visible="true" version="5" changeset="154606705" timestamp="2024-07-30T13:28:59Z" user="mavl" uid="564990" lat="58.6379454" lon="49.7311324">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Заречная"/>
+ </node>
+ <node id="443412031" visible="true" version="5" changeset="154607170" timestamp="2024-07-30T13:39:43Z" user="mavl" uid="564990" lat="58.6436896" lon="49.7323815">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Пионерская"/>
+ </node>
+ <node id="443412032" visible="true" version="10" changeset="154607308" timestamp="2024-07-30T13:42:28Z" user="mavl" uid="564990" lat="58.6435680" lon="49.7229135">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Площадь Коминтерна"/>
+ </node>
+ <node id="443412034" visible="true" version="5" changeset="154607086" timestamp="2024-07-30T13:37:21Z" user="mavl" uid="564990" lat="58.6428719" lon="49.7386888">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="Улица Боровая"/>
+ </node>
+ <node id="445822822" visible="true" version="5" changeset="12020753" timestamp="2012-06-26T10:09:34Z" user="pumbur" uid="382609" lat="58.6414273" lon="49.7245526"/>
+ <node id="445822838" visible="true" version="9" changeset="69584296" timestamp="2019-04-26T01:41:29Z" user="user_9458630" uid="9458630" lat="58.6443024" lon="49.7283216"/>
+ <node id="445822842" visible="true" version="3" changeset="141515619" timestamp="2023-09-20T13:58:06Z" user="user_14840936" uid="14840936" lat="58.6446294" lon="49.7377036"/>
+ <node id="445822881" visible="true" version="12" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033935" lon="49.6577374"/>
+ <node id="445822883" visible="true" version="9" changeset="21025945" timestamp="2014-03-10T14:03:57Z" user="user_717463" uid="717463" lat="58.6033882" lon="49.6574646"/>
+ <node id="445822887" visible="true" version="11" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033829" lon="49.6571933"/>
+ <node id="445822891" visible="true" version="8" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6053201" lon="49.6689033">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="445822893" visible="true" version="6" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6052996" lon="49.6678214"/>
+ <node id="457623228" visible="true" version="5" changeset="30634402" timestamp="2015-04-29T19:30:38Z" user="user_717463" uid="717463" lat="58.5978279" lon="49.5905583"/>
+ <node id="457623231" visible="true" version="5" changeset="28583821" timestamp="2015-02-03T08:18:39Z" user="LexIgnatov" uid="316868" lat="58.5986099" lon="49.5905510"/>
+ <node id="457623233" visible="true" version="5" changeset="28583821" timestamp="2015-02-03T08:18:39Z" user="LexIgnatov" uid="316868" lat="58.5999485" lon="49.5905386"/>
+ <node id="457623234" visible="true" version="6" changeset="151444668" timestamp="2024-05-17T09:40:04Z" user="Dima01243" uid="19018380" lat="58.6011468" lon="49.5905274">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="457623236" visible="true" version="5" changeset="28583821" timestamp="2015-02-03T08:18:39Z" user="LexIgnatov" uid="316868" lat="58.6019567" lon="49.5905185"/>
+ <node id="457623243" visible="true" version="5" changeset="117874496" timestamp="2022-02-26T10:19:45Z" user="xthatio" uid="15179381" lat="58.6015962" lon="49.5905228"/>
+ <node id="457623244" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6023044" lon="49.5928278"/>
+ <node id="457623245" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6023283" lon="49.5940058"/>
+ <node id="493406133" visible="true" version="6" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6051719" lon="49.6618905"/>
+ <node id="493406135" visible="true" version="10" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6115870" lon="49.6673218">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="582469498" visible="true" version="12" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6031892" lon="49.6441481">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="582469499" visible="true" version="9" changeset="164114004" timestamp="2025-03-26T10:06:59Z" user="🌨🌨🌨" uid="17936348" lat="58.6031658" lon="49.6430044"/>
+ <node id="582469500" visible="true" version="8" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032875" lon="49.6502001">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="582469550" visible="true" version="4" changeset="12020753" timestamp="2012-06-26T10:09:34Z" user="pumbur" uid="382609" lat="58.6423840" lon="49.7233375"/>
+ <node id="587752753" visible="true" version="6" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052398" lon="49.6648887">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="587752759" visible="true" version="8" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6083275" lon="49.6675956">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="587752761" visible="true" version="4" changeset="11907676" timestamp="2012-06-15T18:47:09Z" user="pumbur" uid="382609" lat="58.6068416" lon="49.6677154"/>
+ <node id="587752764" visible="true" version="6" changeset="11977712" timestamp="2012-06-22T11:05:17Z" user="pumbur" uid="382609" lat="58.6099018" lon="49.6674816"/>
+ <node id="587752780" visible="true" version="5" changeset="12264925" timestamp="2012-07-17T12:16:17Z" user="Kostik" uid="384084" lat="58.6131130" lon="49.6671993"/>
+ <node id="596115316" visible="true" version="4" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5842317" lon="49.5807835"/>
+ <node id="759896335" visible="true" version="2" changeset="12432745" timestamp="2012-07-22T13:18:50Z" user="old_Bibigon" uid="71981" lat="58.6189411" lon="49.7186289"/>
+ <node id="932266927" visible="true" version="4" changeset="192046390" timestamp="2026-11-16T18:50:56Z" user="Pavel Chepelev" uid="24005227" lat="58.6431458" lon="49.7386593"/>
+ <node id="932266936" visible="true" version="4" changeset="32879517" timestamp="2015-07-25T21:47:36Z" user="user_717463" uid="717463" lat="58.6171523" lon="49.6975042">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="932266965" visible="true" version="3" changeset="141515619" timestamp="2023-09-20T13:58:06Z" user="user_14840936" uid="14840936" lat="58.6439674" lon="49.7381481"/>
+ <node id="936289322" visible="true" version="5" changeset="141583004" timestamp="2023-09-22T01:42:21Z" user="user_14840936" uid="14840936" lat="58.6352068" lon="49.7338622"/>
+ <node id="989586454" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6025206" lon="49.6046061"/>
+ <node id="989586486" visible="true" version="8" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6026298" lon="49.6107837"/>
+ <node id="989586502" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6023098" lon="49.5931488"/>
+ <node id="989586592" visible="true" version="4" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6024110" lon="49.5984902"/>
+ <node id="1011234690" visible="true" version="2" changeset="12432745" timestamp="2012-07-22T13:18:45Z" user="old_Bibigon" uid="71981" lat="58.6184569" lon="49.7086374">
+  <tag k="traffic_calming" v="hump"/>
+ </node>
+ <node id="1204813006" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6027466" lon="49.6179284">
+  <tag k="highway" v="traffic_signals"/>
+ </node>
+ <node id="1271953777" visible="true" version="5" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6033814" lon="49.6570622">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1306085782" visible="true" version="1" changeset="8295420" timestamp="2011-05-30T19:27:15Z" user="MaxZ" uid="274705" lat="58.6428189" lon="49.7388784"/>
+ <node id="1306982073" visible="true" version="1" changeset="8303323" timestamp="2011-05-31T17:06:05Z" user="MaxZ" uid="274705" lat="58.6429524" lon="49.7387857"/>
+ <node id="1312334150" visible="true" version="4" changeset="8522909" timestamp="2011-06-23T15:27:28Z" user="Бригадир" uid="321268" lat="58.6400341" lon="49.7272778"/>
+ <node id="1312334154" visible="true" version="3" changeset="8434216" timestamp="2011-06-14T07:09:20Z" user="Max Vasilev" uid="18776" lat="58.6405311" lon="49.7263148"/>
+ <node id="1313286807" visible="true" version="3" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936" lat="58.6439701" lon="49.7256294"/>
+ <node id="1313286836" visible="true" version="2" changeset="8434216" timestamp="2011-06-14T07:09:14Z" user="Max Vasilev" uid="18776" lat="58.6394051" lon="49.7284725"/>
+ <node id="1313286843" visible="true" version="2" changeset="8434216" timestamp="2011-06-14T07:09:13Z" user="Max Vasilev" uid="18776" lat="58.6388205" lon="49.7295879"/>
+ <node id="1313790909" visible="true" version="3" changeset="12020753" timestamp="2012-06-26T10:09:16Z" user="pumbur" uid="382609" lat="58.6382368" lon="49.7306246"/>
+ <node id="1315299082" visible="true" version="4" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6376733" lon="49.7313015"/>
+ <node id="1316268811" visible="true" version="2" changeset="8434216" timestamp="2011-06-14T07:09:09Z" user="Max Vasilev" uid="18776" lat="58.6409618" lon="49.7254982"/>
+ <node id="1317486030" visible="true" version="3" changeset="12020753" timestamp="2012-06-26T10:09:20Z" user="pumbur" uid="382609" lat="58.6420813" lon="49.7236352"/>
+ <node id="1317486034" visible="true" version="3" changeset="12020753" timestamp="2012-06-26T10:09:20Z" user="pumbur" uid="382609" lat="58.6421403" lon="49.7235766"/>
+ <node id="1324588465" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:21Z" user="pumbur" uid="382609" lat="58.6417646" lon="49.7240246"/>
+ <node id="1324588467" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:21Z" user="pumbur" uid="382609" lat="58.6434205" lon="49.7224089"/>
+ <node id="1324588479" visible="true" version="2" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6381161" lon="49.7307801"/>
+ <node id="1334539077" visible="true" version="4" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319" lat="58.6156961" lon="49.7416289">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1334539088" visible="true" version="4" changeset="16163491" timestamp="2013-05-17T08:14:03Z" user="eva583" uid="347270" lat="58.6153474" lon="49.7414375"/>
+ <node id="1334539099" visible="true" version="5" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152156" lon="49.7408473"/>
+ <node id="1334539101" visible="true" version="3" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151817" lon="49.7405697"/>
+ <node id="1334596142" visible="true" version="1" changeset="8514984" timestamp="2011-06-22T15:29:17Z" user="Бригадир" uid="321268" lat="58.6174387" lon="49.6998678"/>
+ <node id="1335545432" visible="true" version="3" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6293475" lon="49.7389100"/>
+ <node id="1335545463" visible="true" version="2" changeset="29953993" timestamp="2015-04-03T15:13:32Z" user="user_717463" uid="717463" lat="58.6328684" lon="49.7363064"/>
+ <node id="1343358819" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6437480" lon="49.7324198"/>
+ <node id="1343358825" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6438282" lon="49.7328596"/>
+ <node id="1343358836" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6439791" lon="49.7336982"/>
+ <node id="1343358842" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6440636" lon="49.7341732"/>
+ <node id="1343358849" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6441334" lon="49.7345926"/>
+ <node id="1343358860" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:22Z" user="pumbur" uid="382609" lat="58.6442664" lon="49.7354316"/>
+ <node id="1418956990" visible="true" version="2" changeset="143074332" timestamp="2023-10-24T16:40:31Z" user="Corsa5" uid="7731115" lat="58.6146582" lon="49.6670703"/>
+ <node id="1457558584" visible="true" version="1" changeset="9491989" timestamp="2011-10-07T08:55:00Z" user="Max Vasilev" uid="18776" lat="58.6399701" lon="49.7273998"/>
+ <node id="1465051148" visible="true" version="4" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6436924" lon="49.7232097"/>
+ <node id="1467433634" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:25Z" user="pumbur" uid="382609" lat="58.6429319" lon="49.7228780"/>
+ <node id="1470674340" visible="true" version="4" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6440345" lon="49.7292298"/>
+ <node id="1470674342" visible="true" version="3" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6439354" lon="49.7293253"/>
+ <node id="1478723942" visible="true" version="2" changeset="12020753" timestamp="2012-06-26T10:09:27Z" user="pumbur" uid="382609" lat="58.6410916" lon="49.7252221"/>
+ <node id="1617762851" visible="true" version="5" changeset="161165897" timestamp="2025-01-09T11:29:42Z" user="🌨🌨🌨" uid="17936348" lat="58.6033978" lon="49.6579597">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1788932701" visible="true" version="4" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6052806" lon="49.6666806"/>
+ <node id="1788932719" visible="true" version="3" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6059234" lon="49.6680376"/>
+ <node id="1788932731" visible="true" version="2" changeset="23594903" timestamp="2014-07-02T16:54:48Z" user="user_717463" uid="717463" lat="58.6073314" lon="49.6676763"/>
+ <node id="1789054713" visible="true" version="2" changeset="28583821" timestamp="2015-02-03T08:18:37Z" user="LexIgnatov" uid="316868" lat="58.5982109" lon="49.5905547"/>
+ <node id="1789055194" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6022856" lon="49.5916353"/>
+ <node id="1790169317" visible="true" version="6" changeset="114617038" timestamp="2021-12-06T12:22:24Z" user="Руслан Т" uid="12947635" lat="58.5826180" lon="49.5739285"/>
+ <node id="1790169318" visible="true" version="3" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348" lat="58.5842007" lon="49.5805687"/>
+ <node id="1790169319" visible="true" version="3" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348" lat="58.5842656" lon="49.5846899"/>
+ <node id="1790169483" visible="true" version="3" changeset="16453047" timestamp="2013-06-07T06:03:27Z" user="eva583" uid="347270" lat="58.5867507" lon="49.5856421"/>
+ <node id="1802561366" visible="true" version="3" changeset="192046390" timestamp="2026-11-16T18:50:56Z" user="Pavel Chepelev" uid="24005227" lat="58.6433860" lon="49.7299867"/>
+ <node id="1802561367" visible="true" version="2" changeset="69625265" timestamp="2019-04-27T03:26:04Z" user="user_9458630" uid="9458630" lat="58.6433995" lon="49.7302279"/>
+ <node id="1802561410" visible="true" version="8" changeset="141382544" timestamp="2023-09-17T13:41:55Z" user="user_14840936" uid="14840936" lat="58.6442519" lon="49.7279171">
+  <tag k="crossing:barrier" v="no"/>
+  <tag k="crossing:bell" v="yes"/>
+  <tag k="crossing:light" v="yes"/>
+  <tag k="railway" v="level_crossing"/>
+  <tag k="supervised" v="no"/>
+ </node>
+ <node id="1818047121" visible="true" version="1" changeset="12153667" timestamp="2012-07-08T18:49:51Z" user="Delin" uid="680116" lat="58.6152060" lon="49.6732804"/>
+ <node id="1818047122" visible="true" version="1" changeset="12153667" timestamp="2012-07-08T18:49:51Z" user="Delin" uid="680116" lat="58.6152112" lon="49.6735076"/>
+ <node id="1821697157" visible="true" version="2" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151300" lon="49.7406891"/>
+ <node id="1821697162" visible="true" version="5" changeset="157820875" timestamp="2024-10-13T06:30:21Z" user="krukknight" uid="21329073" lat="58.6152118" lon="49.7405101">
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1821697166" visible="true" version="4" changeset="16163491" timestamp="2013-05-17T08:14:03Z" user="eva583" uid="347270" lat="58.6152347" lon="49.7406580">
+  <tag k="highway" v="give_way"/>
+ </node>
+ <node id="1821697167" visible="true" version="3" changeset="157820875" timestamp="2024-10-13T06:30:22Z" user="krukknight" uid="21329073" lat="58.6152570" lon="49.7405452">
+  <tag k="crossing:signals" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="1832176671" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6022640" lon="49.5910760"/>
+ <node id="1834158969" visible="true" version="3" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152182" lon="49.7411036"/>
+ <node id="1834158976" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6182124" lon="49.7328941"/>
+ <node id="1834158977" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6183185" lon="49.7073015"/>
+ <node id="1834158980" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6185011" lon="49.7318812"/>
+ <node id="1834158981" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6185705" lon="49.7314947"/>
+ <node id="1834158983" visible="true" version="2" changeset="16163559" timestamp="2013-05-17T08:19:33Z" user="eva583" uid="347270" lat="58.6188750" lon="49.7291892"/>
+ <node id="1834158984" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6190951" lon="49.7247408"/>
+ <node id="1834158985" visible="true" version="1" changeset="12432745" timestamp="2012-07-22T13:18:41Z" user="old_Bibigon" uid="71981" lat="58.6190965" lon="49.7237868"/>
+ <node id="1846018953" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6027730" lon="49.6199893"/>
+ <node id="1847502675" visible="true" version="3" changeset="154606611" timestamp="2024-07-30T13:26:35Z" user="mavl" uid="564990" lat="58.6255227" lon="49.7404277">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="«Вяткаагроснаб»"/>
+ </node>
+ <node id="1847502676" visible="true" version="3" changeset="154607116" timestamp="2024-07-30T13:38:55Z" user="mavl" uid="564990" lat="58.6209491" lon="49.7420018">
+  <tag k="highway" v="bus_stop"/>
+  <tag k="name" v="«Вятский торговый дом»"/>
+ </node>
+ <node id="1851263910" visible="true" version="1" changeset="12607161" timestamp="2012-08-04T09:31:33Z" user="user_717463" uid="717463" lat="58.5868563" lon="49.5889228"/>
+ <node id="1872336088" visible="true" version="7" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936" lat="58.6440562" lon="49.7264619"/>
+ <node id="1887914392" visible="true" version="1" changeset="12902331" timestamp="2012-08-29T09:00:36Z" user="user_717463" uid="717463" lat="58.5872592" lon="49.5906785"/>
+ <node id="1905724622" visible="true" version="3" changeset="80371567" timestamp="2020-01-31T12:11:35Z" user="xrew" uid="10515578" lat="58.5842436" lon="49.5827474"/>
+ <node id="1905724626" visible="true" version="3" changeset="80371567" timestamp="2020-01-31T12:11:35Z" user="xrew" uid="10515578" lat="58.5842376" lon="49.5818662"/>
+ <node id="1913326207" visible="true" version="1" changeset="13101372" timestamp="2012-09-13T21:26:33Z" user="Delin" uid="680116" lat="58.6124351" lon="49.6672537"/>
+ <node id="1916642719" visible="true" version="3" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936" lat="58.6440211" lon="49.7261549"/>
+ <node id="2126851821" visible="true" version="1" changeset="14775188" timestamp="2013-01-24T22:05:14Z" user="Delin" uid="680116" lat="58.6152901" lon="49.6769443"/>
+ <node id="2258354319" visible="true" version="1" changeset="15656050" timestamp="2013-04-08T15:49:07Z" user="eva583" uid="347270" lat="58.6155206" lon="49.7397635"/>
+ <node id="2258354346" visible="true" version="1" changeset="15656050" timestamp="2013-04-08T15:49:08Z" user="eva583" uid="347270" lat="58.6162846" lon="49.7378485"/>
+ <node id="2307595084" visible="true" version="2" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152100" lon="49.7409788"/>
+ <node id="2307595085" visible="true" version="2" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6153039" lon="49.7413811"/>
+ <node id="2307595091" visible="true" version="1" changeset="16163491" timestamp="2013-05-17T08:14:02Z" user="eva583" uid="347270" lat="58.6154380" lon="49.7415320"/>
+ <node id="2307604088" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:30Z" user="eva583" uid="347270" lat="58.6166743" lon="49.7368896"/>
+ <node id="2307604089" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:30Z" user="eva583" uid="347270" lat="58.6168949" lon="49.7363469"/>
+ <node id="2307604140" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:31Z" user="eva583" uid="347270" lat="58.6187838" lon="49.7299378"/>
+ <node id="2307604141" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:31Z" user="eva583" uid="347270" lat="58.6188314" lon="49.7295427"/>
+ <node id="2307604142" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:31Z" user="eva583" uid="347270" lat="58.6190080" lon="49.7271500"/>
+ <node id="2307604143" visible="true" version="1" changeset="16163559" timestamp="2013-05-17T08:19:31Z" user="eva583" uid="347270" lat="58.6190951" lon="49.7228228"/>
+ <node id="2335011557" visible="true" version="1" changeset="16453047" timestamp="2013-06-07T06:03:26Z" user="eva583" uid="347270" lat="58.5867762" lon="49.5856461"/>
+ <node id="2335011558" visible="true" version="2" changeset="34850023" timestamp="2015-10-24T21:57:23Z" user="Расслабон" uid="234168" lat="58.5868008" lon="49.5856500"/>
+ <node id="2335011559" visible="true" version="1" changeset="16453047" timestamp="2013-06-07T06:03:26Z" user="eva583" uid="347270" lat="58.5868257" lon="49.5857049"/>
+ <node id="2335021972" visible="true" version="1" changeset="16453229" timestamp="2013-06-07T06:25:36Z" user="eva583" uid="347270" lat="58.5868626" lon="49.5905728"/>
+ <node id="2418001073" visible="true" version="3" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6033194" lon="49.6517214"/>
+ <node id="2571051864" visible="true" version="3" changeset="76923988" timestamp="2019-11-11T17:57:34Z" user="Olga Gerasimchuk" uid="10058852" lat="58.6187540" lon="49.7142624"/>
+ <node id="2572078061" visible="true" version="6" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6052938" lon="49.6674720">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="2572156623" visible="true" version="5" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052516" lon="49.6650479">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="2572156624" visible="true" version="3" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6053091" lon="49.6682573"/>
+ <node id="2572156628" visible="true" version="2" changeset="40447624" timestamp="2016-07-02T20:35:11Z" user="qbrain" uid="3196578" lat="58.6067219" lon="49.6677203">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="2632511265" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6028136" lon="49.6228997"/>
+ <node id="2632512095" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6028296" lon="49.6237441"/>
+ <node id="2678534882" visible="true" version="2" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6362863" lon="49.7327542"/>
+ <node id="2678534909" visible="true" version="2" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6369638" lon="49.7320684"/>
+ <node id="2807508455" visible="true" version="1" changeset="21849343" timestamp="2014-04-21T20:56:38Z" user="user_717463" uid="717463" lat="58.6120982" lon="49.6672807"/>
+ <node id="2807508460" visible="true" version="1" changeset="21849343" timestamp="2014-04-21T20:56:38Z" user="user_717463" uid="717463" lat="58.6129919" lon="49.6672090"/>
+ <node id="2884195129" visible="true" version="4" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052103" lon="49.6638401"/>
+ <node id="2899267676" visible="true" version="1" changeset="22737108" timestamp="2014-06-04T15:35:48Z" user="user_717463" uid="717463" lat="58.6034063" lon="49.6586956"/>
+ <node id="2950859748" visible="true" version="1" changeset="23983643" timestamp="2014-07-06T13:13:28Z" user="user_717463" uid="717463" lat="58.6153881" lon="49.6808729"/>
+ <node id="2997831641" visible="true" version="1" changeset="24557371" timestamp="2014-08-05T14:34:41Z" user="user_717463" uid="717463" lat="58.6091687" lon="49.6675388"/>
+ <node id="2997831643" visible="true" version="1" changeset="24557371" timestamp="2014-08-05T14:34:41Z" user="user_717463" uid="717463" lat="58.6103054" lon="49.6674433"/>
+ <node id="2997831645" visible="true" version="1" changeset="24557371" timestamp="2014-08-05T14:34:41Z" user="user_717463" uid="717463" lat="58.6104048" lon="49.6674339"/>
+ <node id="2997831649" visible="true" version="1" changeset="24557371" timestamp="2014-08-05T14:34:41Z" user="user_717463" uid="717463" lat="58.6110128" lon="49.6673762"/>
+ <node id="3075513483" visible="true" version="4" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030508" lon="49.6357070"/>
+ <node id="3105633260" visible="true" version="4" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030630" lon="49.6366129"/>
+ <node id="3136963252" visible="true" version="6" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6029909" lon="49.6333239"/>
+ <node id="3393396095" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6025388" lon="49.6056123"/>
+ <node id="3393396096" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6025585" lon="49.6066586"/>
+ <node id="3393396097" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6025788" lon="49.6077834"/>
+ <node id="3393396098" visible="true" version="4" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6025990" lon="49.6088570"/>
+ <node id="3472127024" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6027506" lon="49.6183553">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="3487407245" visible="true" version="1" changeset="30634402" timestamp="2015-04-29T19:30:36Z" user="user_717463" uid="717463" lat="58.5985166" lon="49.5905514"/>
+ <node id="3581228900" visible="true" version="1" changeset="31822930" timestamp="2015-06-08T17:30:21Z" user="Max Vasilev" uid="18776" lat="58.5845053" lon="49.5858829"/>
+ <node id="3581228901" visible="true" version="1" changeset="31822930" timestamp="2015-06-08T17:30:21Z" user="Max Vasilev" uid="18776" lat="58.5849126" lon="49.5857037"/>
+ <node id="3581228902" visible="true" version="1" changeset="31822930" timestamp="2015-06-08T17:30:21Z" user="Max Vasilev" uid="18776" lat="58.5851444" lon="49.5856647"/>
+ <node id="3593980493" visible="true" version="1" changeset="31956949" timestamp="2015-06-14T07:59:43Z" user="user_717463" uid="717463" lat="58.6088971" lon="49.6675594"/>
+ <node id="3625987917" visible="true" version="1" changeset="32296873" timestamp="2015-06-29T23:13:30Z" user="user_717463" uid="717463" lat="58.6105290" lon="49.6674221"/>
+ <node id="3747854354" visible="true" version="3" changeset="40429693" timestamp="2016-07-01T22:50:59Z" user="qbrain" uid="3196578" lat="58.6050634" lon="49.6619073">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="3747854361" visible="true" version="4" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052364" lon="49.6647643">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="3747854371" visible="true" version="3" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052170" lon="49.6640105"/>
+ <node id="3801404126" visible="true" version="1" changeset="34850023" timestamp="2015-10-24T21:57:23Z" user="Расслабон" uid="234168" lat="58.5868177" lon="49.5856770"/>
+ <node id="4076358293" visible="true" version="5" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5833856" lon="49.5772030"/>
+ <node id="4183040920" visible="true" version="1" changeset="39287660" timestamp="2016-05-13T09:49:39Z" user="montana43" uid="2880029" lat="58.6419151" lon="49.7238396"/>
+ <node id="4183040949" visible="true" version="1" changeset="39287660" timestamp="2016-05-13T09:49:42Z" user="montana43" uid="2880029" lat="58.6390991" lon="49.7290563"/>
+ <node id="4272375666" visible="true" version="1" changeset="40378602" timestamp="2016-06-29T22:59:34Z" user="qbrain" uid="3196578" lat="58.6042914" lon="49.6619596"/>
+ <node id="4272375720" visible="true" version="1" changeset="40378602" timestamp="2016-06-29T22:59:35Z" user="qbrain" uid="3196578" lat="58.6047443" lon="49.6619158"/>
+ <node id="4272375751" visible="true" version="4" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6051896" lon="49.6629341"/>
+ <node id="4277473572" visible="true" version="3" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6051900" lon="49.6628027"/>
+ <node id="4278202993" visible="true" version="2" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052015" lon="49.6634760"/>
+ <node id="4278975844" visible="true" version="3" changeset="116141574" timestamp="2022-01-14T10:13:31Z" user="tartleee" uid="13779566" lat="58.6052728" lon="49.6660712"/>
+ <node id="4708055429" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6023669" lon="49.5959431"/>
+ <node id="5034418688" visible="true" version="4" changeset="143048179" timestamp="2023-10-24T06:15:50Z" user="Corsa5" uid="7731115" lat="58.6027037" lon="49.6150613"/>
+ <node id="5267465984" visible="true" version="3" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6251218" lon="49.7404268"/>
+ <node id="5267467768" visible="true" version="2" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6257882" lon="49.7401874"/>
+ <node id="5267468570" visible="true" version="3" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6276150" lon="49.7395327"/>
+ <node id="5267659544" visible="true" version="2" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6438662" lon="49.7244736"/>
+ <node id="5267659546" visible="true" version="1" changeset="54395849" timestamp="2017-12-06T10:02:52Z" user="Bakshaev_AV" uid="5116683" lat="58.6436885" lon="49.7231814"/>
+ <node id="5268059849" visible="true" version="4" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032036" lon="49.6450436"/>
+ <node id="5268059853" visible="true" version="4" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032143" lon="49.6465834"/>
+ <node id="5268059855" visible="true" version="3" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032447" lon="49.6479353"/>
+ <node id="5268059860" visible="true" version="3" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6032506" lon="49.6484354"/>
+ <node id="5269232035" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6029094" lon="49.6282028"/>
+ <node id="5269232046" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6028698" lon="49.6257801"/>
+ <node id="5269265351" visible="true" version="3" changeset="163200421" timestamp="2025-03-04T12:46:40Z" user="🌨🌨🌨" uid="17936348" lat="58.6024325" lon="49.5997750"/>
+ <node id="5269546422" visible="true" version="1" changeset="54424443" timestamp="2017-12-07T08:30:43Z" user="Bakshaev_AV" uid="5116683" lat="58.6188523" lon="49.7164279"/>
+ <node id="5270109697" visible="true" version="6" changeset="114618852" timestamp="2021-12-06T13:17:18Z" user="Руслан Т" uid="12947635" lat="58.5818190" lon="49.5707889"/>
+ <node id="5998899591" visible="true" version="3" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030439" lon="49.6348045"/>
+ <node id="5998899596" visible="true" version="3" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030033" lon="49.6336731"/>
+ <node id="5998899668" visible="true" version="4" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030613" lon="49.6365098">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="5998900033" visible="true" version="2" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030792" lon="49.6372152"/>
+ <node id="5998900044" visible="true" version="2" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030803" lon="49.6375739"/>
+ <node id="6000406067" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6022956" lon="49.5923299"/>
+ <node id="6000787287" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6026193" lon="49.6099269"/>
+ <node id="6000787290" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6024229" lon="49.5992050"/>
+ <node id="6251253110" visible="true" version="8" changeset="141382544" timestamp="2023-09-17T13:41:55Z" user="user_14840936" uid="14840936" lat="58.6442814" lon="49.7281169"/>
+ <node id="6251253111" visible="true" version="8" changeset="141516296" timestamp="2023-09-20T14:14:09Z" user="user_14840936" uid="14840936" lat="58.6442994" lon="49.7282661"/>
+ <node id="6428247695" visible="true" version="3" changeset="69584296" timestamp="2019-04-26T01:41:29Z" user="user_9458630" uid="9458630" lat="58.6443032" lon="49.7284378"/>
+ <node id="6428247696" visible="true" version="3" changeset="69584296" timestamp="2019-04-26T01:41:29Z" user="user_9458630" uid="9458630" lat="58.6442936" lon="49.7285741"/>
+ <node id="6428247698" visible="true" version="2" changeset="69584296" timestamp="2019-04-26T01:41:29Z" user="user_9458630" uid="9458630" lat="58.6442771" lon="49.7286863"/>
+ <node id="6428247699" visible="true" version="2" changeset="69584296" timestamp="2019-04-26T01:41:29Z" user="user_9458630" uid="9458630" lat="58.6442564" lon="49.7288057"/>
+ <node id="6428247700" visible="true" version="3" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6442385" lon="49.7289002"/>
+ <node id="6428247701" visible="true" version="2" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6441242" lon="49.7291337"/>
+ <node id="6428247702" visible="true" version="2" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6441792" lon="49.7290616"/>
+ <node id="6428247703" visible="true" version="2" changeset="69599065" timestamp="2019-04-26T12:50:54Z" user="user_9458630" uid="9458630" lat="58.6442124" lon="49.7289888"/>
+ <node id="6432063994" visible="true" version="3" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936" lat="58.6441908" lon="49.7275001"/>
+ <node id="6432080905" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6436574" lon="49.7295725"/>
+ <node id="6432080906" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6435860" lon="49.7296590"/>
+ <node id="6432080907" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6435234" lon="49.7297579"/>
+ <node id="6432080908" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6434594" lon="49.7298777"/>
+ <node id="6432080909" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6434251" lon="49.7299551"/>
+ <node id="6432080910" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6434109" lon="49.7303742"/>
+ <node id="6432080911" visible="true" version="1" changeset="69625265" timestamp="2019-04-27T03:26:03Z" user="user_9458630" uid="9458630" lat="58.6434298" lon="49.7305333"/>
+ <node id="6432630355" visible="true" version="2" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6205655" lon="49.7420056"/>
+ <node id="6432630356" visible="true" version="2" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6207183" lon="49.7419684"/>
+ <node id="6432630357" visible="true" version="2" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6208730" lon="49.7419310"/>
+ <node id="6437859571" visible="true" version="4" changeset="114691949" timestamp="2021-12-08T08:46:35Z" user="Руслан Т" uid="12947635" lat="58.5814806" lon="49.5694884"/>
+ <node id="6447548598" visible="true" version="2" changeset="80371567" timestamp="2020-01-31T12:11:35Z" user="xrew" uid="10515578" lat="58.5840208" lon="49.5798026"/>
+ <node id="6447568385" visible="true" version="4" changeset="122010711" timestamp="2022-06-06T08:10:16Z" user="Elizen" uid="8923706" lat="58.5837101" lon="49.5785368"/>
+ <node id="6447568390" visible="true" version="3" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5835300" lon="49.5777961"/>
+ <node id="6806092890" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6155106" lon="49.7415816"/>
+ <node id="6806092891" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152550" lon="49.7415850"/>
+ <node id="6806092901" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149985" lon="49.7415475"/>
+ <node id="6806092902" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149750" lon="49.7415120"/>
+ <node id="6806092903" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149553" lon="49.7414687"/>
+ <node id="6806092904" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149400" lon="49.7414192"/>
+ <node id="6806092905" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149298" lon="49.7413652"/>
+ <node id="6806092906" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149249" lon="49.7413084"/>
+ <node id="6806092907" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149255" lon="49.7412510"/>
+ <node id="6806092908" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149316" lon="49.7411947"/>
+ <node id="6806092909" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149430" lon="49.7411415"/>
+ <node id="6806092910" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149593" lon="49.7410933"/>
+ <node id="6806092911" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6149799" lon="49.7410516"/>
+ <node id="6806092912" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150042" lon="49.7410179"/>
+ <node id="6806092913" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150313" lon="49.7409934"/>
+ <node id="6806092914" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150602" lon="49.7409788"/>
+ <node id="6806092915" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150901" lon="49.7409747"/>
+ <node id="6806092916" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151198" lon="49.7409812"/>
+ <node id="6806092917" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151485" lon="49.7409981"/>
+ <node id="6806092918" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151750" lon="49.7410247"/>
+ <node id="6806092919" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151985" lon="49.7410603"/>
+ <node id="6806092920" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152334" lon="49.7411531"/>
+ <node id="6806092921" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152437" lon="49.7412071"/>
+ <node id="6806092922" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152485" lon="49.7412639"/>
+ <node id="6806092923" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152479" lon="49.7413213"/>
+ <node id="6806092924" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152418" lon="49.7413776"/>
+ <node id="6806092925" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152304" lon="49.7414308"/>
+ <node id="6806092926" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6152141" lon="49.7414790"/>
+ <node id="6806092927" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151935" lon="49.7415207"/>
+ <node id="6806092928" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151693" lon="49.7415544"/>
+ <node id="6806092929" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151422" lon="49.7415789"/>
+ <node id="6806092930" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6151132" lon="49.7415935"/>
+ <node id="6806092931" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150834" lon="49.7415976"/>
+ <node id="6806092932" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150536" lon="49.7415911"/>
+ <node id="6806092933" visible="true" version="1" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104" lat="58.6150250" lon="49.7415742"/>
+ <node id="7035034149" visible="true" version="1" changeset="77972399" timestamp="2019-12-05T06:19:42Z" user="RusFox" uid="693356" lat="58.5968824" lon="49.5905659"/>
+ <node id="7035034150" visible="true" version="1" changeset="77972399" timestamp="2019-12-05T06:19:42Z" user="RusFox" uid="693356" lat="58.5970067" lon="49.5905632"/>
+ <node id="7035087118" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6023723" lon="49.5964129">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/7324;http://speedcamonline.ru/point/Rus/10864"/>
+ </node>
+ <node id="7035119102" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6028034" lon="49.6220658">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="source" v="https://гибдд.рф/milestones/2850031/;http://speedcamonline.ru/point/Rus/7395;http://speedcamonline.ru/point/Rus/7326"/>
+ </node>
+ <node id="7035120856" visible="true" version="1" changeset="77972455" timestamp="2019-12-05T06:21:37Z" user="RusFox" uid="693356" lat="58.5990492" lon="49.5905498">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/10871"/>
+ </node>
+ <node id="7035200868" visible="true" version="1" changeset="77975139" timestamp="2019-12-05T07:17:31Z" user="RusFox" uid="693356" lat="58.6385460" lon="49.7300756">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/7325"/>
+ </node>
+ <node id="7035202794" visible="true" version="3" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6203080" lon="49.7420484">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/11718"/>
+ </node>
+ <node id="7035202911" visible="true" version="3" changeset="124399380" timestamp="2022-08-02T16:17:10Z" user="Corsa5" uid="7731115" lat="58.6052956" lon="49.6675799">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/41743;http://speedcamonline.ru/point/Rus/41744"/>
+ </node>
+ <node id="7035203519" visible="true" version="1" changeset="77975089" timestamp="2019-12-05T07:16:37Z" user="RusFox" uid="693356" lat="58.6188412" lon="49.7160369">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="source" v="http://speedcamonline.ru/point/Rus/10291;http://speedcamonline.ru/point/Rus/10335;https://гибдд.рф/milestones/2465064/"/>
+ </node>
+ <node id="7035204365" visible="true" version="3" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6282782" lon="49.7392965">
+  <tag k="highway" v="speed_camera"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="source" v="https://гибдд.рф/milestones/2849992/;http://speedcamonline.ru/point/Rus/30818;http://speedcamonline.ru/point/Rus/30819"/>
+ </node>
+ <node id="7052885903" visible="true" version="1" changeset="78335701" timestamp="2019-12-12T19:37:41Z" user="poehavshiy" uid="2287669" lat="58.5945903" lon="49.5905952"/>
+ <node id="7174864095" visible="true" version="2" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5834554" lon="49.5774995"/>
+ <node id="7174864121" visible="true" version="1" changeset="80371567" timestamp="2020-01-31T12:11:35Z" user="xrew" uid="10515578" lat="58.5823242" lon="49.5727701"/>
+ <node id="7174864132" visible="true" version="2" changeset="113080758" timestamp="2021-10-28T12:25:26Z" user="Руслан Т" uid="12947635" lat="58.5803654" lon="49.5650478"/>
+ <node id="7327195188" visible="true" version="4" changeset="143048056" timestamp="2023-10-24T06:11:23Z" user="Corsa5" uid="7731115" lat="58.6022377" lon="49.5908771">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="7890380657" visible="true" version="2" changeset="141551045" timestamp="2023-09-21T10:06:38Z" user="user_14840936" uid="14840936" lat="58.6248236" lon="49.7405434">
+  <tag k="crossing" v="unmarked"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="7890380674" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6300564" lon="49.7385924"/>
+ <node id="7890404788" visible="true" version="2" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6357327" lon="49.7333209"/>
+ <node id="7890404799" visible="true" version="2" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6371373" lon="49.7318711"/>
+ <node id="7890404844" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6435139" lon="49.7310317"/>
+ <node id="7890404848" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6436863" lon="49.7320540"/>
+ <node id="7890404851" visible="true" version="2" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6377837" lon="49.7311811">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="7890404854" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6418813" lon="49.7238811"/>
+ <node id="7890404861" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6426141" lon="49.7231445"/>
+ <node id="7890404866" visible="true" version="1" changeset="90649957" timestamp="2020-09-09T13:42:04Z" user="mosstreet" uid="3674775" lat="58.6436548" lon="49.7229614"/>
+ <node id="8257736445" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5842567" lon="49.5811062"/>
+ <node id="8257736449" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5831227" lon="49.5760655"/>
+ <node id="8257736459" visible="true" version="2" changeset="114695329" timestamp="2021-12-08T10:06:32Z" user="Руслан Т" uid="12947635" lat="58.5809953" lon="49.5675589"/>
+ <node id="8257736598" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5846669" lon="49.5858118"/>
+ <node id="8257736631" visible="true" version="2" changeset="162467397" timestamp="2025-02-13T13:41:12Z" user="🌨🌨🌨" uid="17936348" lat="58.5809358" lon="49.5673221">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8257736634" visible="true" version="2" changeset="162467397" timestamp="2025-02-13T13:41:12Z" user="🌨🌨🌨" uid="17936348" lat="58.5826756" lon="49.5741757">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8257736664" visible="true" version="2" changeset="162467397" timestamp="2025-02-13T13:41:12Z" user="🌨🌨🌨" uid="17936348" lat="58.5834405" lon="49.5774361">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8257736674" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5868496" lon="49.5877827"/>
+ <node id="8257736686" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5868437" lon="49.5867804"/>
+ <node id="8257736690" visible="true" version="1" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775" lat="58.5865675" lon="49.5856447"/>
+ <node id="8909166296" visible="true" version="5" changeset="170040920" timestamp="2025-08-06T08:13:08Z" user="rscprof" uid="132499" lat="58.6032820" lon="49.6499368">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="8935908757" visible="true" version="1" changeset="108321459" timestamp="2021-07-20T13:17:13Z" user="tartleee" uid="13779566" lat="58.6044025" lon="49.6619489"/>
+ <node id="8935908762" visible="true" version="2" changeset="124399489" timestamp="2022-08-02T16:19:53Z" user="Corsa5" uid="7731115" lat="58.6033674" lon="49.6558571"/>
+ <node id="9009328339" visible="true" version="2" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6189063" lon="49.7420463"/>
+ <node id="9230879004" visible="true" version="1" changeset="113457014" timestamp="2021-11-06T18:10:00Z" user="parukhin" uid="519501" lat="58.6040683" lon="49.6619819">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293645011" visible="true" version="5" changeset="163856069" timestamp="2025-03-20T10:51:08Z" user="🌨🌨🌨" uid="17936348" lat="58.5968267" lon="49.5905665">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9293647728" visible="true" version="4" changeset="141003855" timestamp="2023-09-08T21:50:24Z" user="Глеб" uid="346125" lat="58.5995109" lon="49.5905431">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9293647729" visible="true" version="1" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566" lat="58.5994268" lon="49.5905443">
+  <tag k="traffic_calming" v="rumble_strip"/>
+ </node>
+ <node id="9293647730" visible="true" version="1" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566" lat="58.5996070" lon="49.5905418">
+  <tag k="traffic_calming" v="rumble_strip"/>
+ </node>
+ <node id="9293647976" visible="true" version="2" changeset="115391550" timestamp="2021-12-26T16:01:04Z" user="Владимир К" uid="2853561" lat="58.5870808" lon="49.5906839">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293647982" visible="true" version="2" changeset="115391550" timestamp="2021-12-26T16:01:04Z" user="Владимир К" uid="2853561" lat="58.5868616" lon="49.5903246">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293648028" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6026666" lon="49.6133706"/>
+ <node id="9293960396" visible="true" version="4" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6024743" lon="49.6020339">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293960401" visible="true" version="4" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6025053" lon="49.6038038">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293967917" visible="true" version="5" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6023655" lon="49.5957458">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293967940" visible="true" version="4" changeset="143047714" timestamp="2023-10-24T05:57:12Z" user="Corsa5" uid="7731115" lat="58.6026765" lon="49.6137631">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293967962" visible="true" version="3" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115" lat="58.6027993" lon="49.6217127"/>
+ <node id="9293967978" visible="true" version="4" changeset="170040926" timestamp="2025-08-06T07:41:37Z" user="rscprof" uid="132499" lat="58.6029460" lon="49.6306978">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9293967980" visible="true" version="4" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030105" lon="49.6338735">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9293967984" visible="true" version="3" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6030594" lon="49.6364468">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="on_demand"/>
+ </node>
+ <node id="9294224864" visible="true" version="4" changeset="181913591" timestamp="2026-04-27T22:32:33Z" user="MGX94" uid="10331784" lat="58.6131979" lon="49.6671931">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9295730271" visible="true" version="2" changeset="141003855" timestamp="2023-09-08T21:50:24Z" user="Глеб" uid="346125" lat="58.6154533" lon="49.6829439">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9295730299" visible="true" version="6" changeset="170040926" timestamp="2025-08-06T08:10:15Z" user="rscprof" uid="132499" lat="58.6032128" lon="49.6460798">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9296165205" visible="true" version="2" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6082034" lon="49.6676002">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9296165211" visible="true" version="2" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6084249" lon="49.6675953">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9296165214" visible="true" version="2" changeset="116245573" timestamp="2022-01-17T09:42:10Z" user="tartleee" uid="13779566" lat="58.6101347" lon="49.6674595">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9296165220" visible="true" version="2" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6116892" lon="49.6673136">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9296165225" visible="true" version="2" changeset="116035622" timestamp="2022-01-11T18:23:40Z" user="Владимир К" uid="2853561" lat="58.6115196" lon="49.6673282">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9299857237" visible="true" version="1" changeset="114437114" timestamp="2021-12-01T10:10:43Z" user="tartleee" uid="13779566" lat="58.5947012" lon="49.5905923">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="on_demand"/>
+ </node>
+ <node id="9306338961" visible="true" version="4" changeset="181875951" timestamp="2026-04-27T07:11:01Z" user="MGX94" uid="10331784" lat="58.6151638" lon="49.6714513">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9306338962" visible="true" version="4" changeset="181875951" timestamp="2026-04-27T07:11:10Z" user="MGX94" uid="10331784" lat="58.6151529" lon="49.6711208">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9306338966" visible="true" version="5" changeset="143074332" timestamp="2023-10-24T16:40:31Z" user="Corsa5" uid="7731115" lat="58.6149120" lon="49.6669454">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9306338968" visible="true" version="4" changeset="141003855" timestamp="2023-09-08T21:50:24Z" user="Глеб" uid="346125" lat="58.6149913" lon="49.6671297">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="highway" v="crossing"/>
+  <tag k="tactile_paving" v="no"/>
+ </node>
+ <node id="9306338971" visible="true" version="3" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6153610" lon="49.6800077">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9306338973" visible="true" version="3" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6153486" lon="49.6795294">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9306338977" visible="true" version="2" changeset="141003855" timestamp="2023-09-08T21:50:24Z" user="Глеб" uid="346125" lat="58.6152683" lon="49.6759826">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="9445452371" visible="true" version="1" changeset="116553719" timestamp="2022-01-24T18:21:53Z" user="tartleee" uid="13779566" lat="58.6150892" lon="49.6694736"/>
+ <node id="10006909171" visible="true" version="2" changeset="125909515" timestamp="2022-09-07T16:34:39Z" user="Stalker61" uid="402319" lat="58.6156125" lon="49.6847550"/>
+ <node id="10316065864" visible="true" version="1" changeset="131038185" timestamp="2023-01-09T04:59:00Z" user="NetWormKido" uid="518505" lat="58.6387737" lon="49.7296711">
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="10917571657" visible="true" version="1" changeset="136397440" timestamp="2023-05-22T06:56:31Z" user="BigKey" uid="409483" lat="58.5917012" lon="49.5906270">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="11139975302" visible="true" version="1" changeset="140294471" timestamp="2023-08-23T21:53:51Z" user="Dima01243" uid="19018380" lat="58.6153063" lon="49.6776601"/>
+ <node id="11139975315" visible="true" version="1" changeset="140294471" timestamp="2023-08-23T21:53:51Z" user="Dima01243" uid="19018380" lat="58.6152367" lon="49.6746132"/>
+ <node id="11139975322" visible="true" version="1" changeset="140294471" timestamp="2023-08-23T21:53:51Z" user="Dima01243" uid="19018380" lat="58.6152525" lon="49.6752943"/>
+ <node id="11204878240" visible="true" version="1" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936" lat="58.6441261" lon="49.7270075"/>
+ <node id="11207556781" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6210482" lon="49.7418819"/>
+ <node id="11207556782" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6212184" lon="49.7418273"/>
+ <node id="11207556783" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6200878" lon="49.7420652"/>
+ <node id="11207556784" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6198454" lon="49.7420781"/>
+ <node id="11207556785" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6195987" lon="49.7420889"/>
+ <node id="11207556786" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6192966" lon="49.7420832"/>
+ <node id="11207556788" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6178299" lon="49.7419234"/>
+ <node id="11207556789" visible="true" version="1" changeset="141555316" timestamp="2023-09-21T11:47:32Z" user="user_14840936" uid="14840936" lat="58.6181114" lon="49.7419616"/>
+ <node id="11207604837" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6350872" lon="49.7339916"/>
+ <node id="11207604838" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6354237" lon="49.7336368"/>
+ <node id="11207604839" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6355750" lon="49.7334850"/>
+ <node id="11207604840" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6359109" lon="49.7331469"/>
+ <node id="11207604841" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6361122" lon="49.7329429"/>
+ <node id="11207604844" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6364422" lon="49.7326054"/>
+ <node id="11207604845" visible="true" version="1" changeset="141556760" timestamp="2023-09-21T12:20:05Z" user="user_14840936" uid="14840936" lat="58.6366004" lon="49.7324355"/>
+ <node id="11285362722" visible="true" version="3" changeset="143047714" timestamp="2023-10-24T05:57:12Z" user="Corsa5" uid="7731115" lat="58.6026808" lon="49.6138588">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="11285362725" visible="true" version="4" changeset="154606768" timestamp="2024-07-30T13:30:08Z" user="mavl" uid="564990" lat="58.6027409" lon="49.6175271">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="11285443225" visible="true" version="1" changeset="143047756" timestamp="2023-10-24T05:58:34Z" user="Corsa5" uid="7731115" lat="58.6025087" lon="49.6039831">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="11285468629" visible="true" version="3" changeset="154606888" timestamp="2024-07-30T13:32:51Z" user="mavl" uid="564990" lat="58.6023180" lon="49.5935292">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="11285468630" visible="true" version="3" changeset="154607276" timestamp="2024-07-30T13:41:47Z" user="mavl" uid="564990" lat="58.6023384" lon="49.5945009">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="11285485274" visible="true" version="3" changeset="178869681" timestamp="2026-02-21T17:31:04Z" user="Livsi" uid="18538047" lat="58.6029615" lon="49.6315470"/>
+ <node id="11286587272" visible="true" version="1" changeset="143074332" timestamp="2023-10-24T16:40:31Z" user="Corsa5" uid="7731115" lat="58.6148017" lon="49.6670229"/>
+ <node id="11904234088" visible="true" version="1" changeset="151315511" timestamp="2024-05-14T14:11:58Z" user="Dima01243" uid="19018380" lat="58.6173814" lon="49.6993947"/>
+ <node id="11904234091" visible="true" version="1" changeset="151315511" timestamp="2024-05-14T14:11:58Z" user="Dima01243" uid="19018380" lat="58.6172138" lon="49.6980119"/>
+ <node id="12420905638" visible="true" version="1" changeset="160255981" timestamp="2024-12-13T17:42:05Z" user="IgorKay" uid="22278574" lat="58.5799799" lon="49.5635202"/>
+ <node id="12486326840" visible="true" version="1" changeset="161165897" timestamp="2025-01-09T11:29:42Z" user="🌨🌨🌨" uid="17936348" lat="58.6028881" lon="49.6270223">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="12526071929" visible="true" version="1" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6154482" lon="49.6827814"/>
+ <node id="12526078120" visible="true" version="1" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6154201" lon="49.6818897"/>
+ <node id="12526078175" visible="true" version="1" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6153768" lon="49.6805145"/>
+ <node id="12556336841" visible="true" version="1" changeset="162122914" timestamp="2025-02-04T12:14:49Z" user="🌨🌨🌨" uid="17936348" lat="58.6153206" lon="49.6782898"/>
+ <node id="12638665959" visible="true" version="1" changeset="163246012" timestamp="2025-03-05T13:53:40Z" user="🌨🌨🌨" uid="17936348" lat="58.5842489" lon="49.5831225"/>
+ <node id="12638677643" visible="true" version="1" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348" lat="58.5844252" lon="49.5859113"/>
+ <node id="12638677666" visible="true" version="1" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348" lat="58.5851711" lon="49.5856643"/>
+ <node id="12638677671" visible="true" version="1" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348" lat="58.5853258" lon="49.5856622"/>
+ <node id="12638677694" visible="true" version="1" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348" lat="58.5892505" lon="49.5906442"/>
+ <node id="12638681007" visible="true" version="1" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348" lat="58.5884618" lon="49.5906562"/>
+ <node id="12640874296" visible="true" version="1" changeset="163287215" timestamp="2025-03-06T14:10:03Z" user="🌨🌨🌨" uid="17936348" lat="58.5909005" lon="49.5906326"/>
+ <node id="12640904746" visible="true" version="1" changeset="163287215" timestamp="2025-03-06T14:10:03Z" user="🌨🌨🌨" uid="17936348" lat="58.5934491" lon="49.5906043"/>
+ <node id="12977656215" visible="true" version="1" changeset="168488419" timestamp="2025-07-04T14:29:33Z" user="Samokat" uid="14246752" lat="58.6136913" lon="49.6671516"/>
+ <node id="13064944734" visible="true" version="1" changeset="170328564" timestamp="2025-08-12T08:31:10Z" user="🌨🌨🌨" uid="17936348" lat="58.6185300" lon="49.7096653">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13064944735" visible="true" version="2" changeset="181258183" timestamp="2026-04-13T05:55:30Z" user="MGX94" uid="10331784" lat="58.6188838" lon="49.7172090">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="crossing:island" v="no"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13084077199" visible="true" version="1" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348" lat="58.5842733" lon="49.5855341">
+  <tag k="crossing" v="uncontrolled"/>
+  <tag k="crossing:markings" v="yes"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13086861982" visible="true" version="1" changeset="170777610" timestamp="2025-08-21T12:55:06Z" user="Dima01243" uid="19018380" lat="58.6181948" lon="49.7062080"/>
+ <node id="13212638210" visible="true" version="1" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033792" lon="49.6568749">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="backward"/>
+ </node>
+ <node id="13212638211" visible="true" version="1" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033994" lon="49.6580981">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13212638215" visible="true" version="1" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033858" lon="49.6573421">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="forward"/>
+ </node>
+ <node id="13212638216" visible="true" version="1" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115" lat="58.6033906" lon="49.6575880">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+  <tag k="traffic_signals:direction" v="backward"/>
+ </node>
+ <node id="13226421408" visible="true" version="1" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6024617" lon="49.6013681">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="13226421410" visible="true" version="1" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6024838" lon="49.6026328">
+  <tag k="highway" v="traffic_signals"/>
+  <tag k="traffic_signals" v="signal"/>
+ </node>
+ <node id="13226421429" visible="true" version="1" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6026225" lon="49.6101866">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="13226421430" visible="true" version="1" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6026139" lon="49.6096434"/>
+ <node id="13226421431" visible="true" version="1" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115" lat="58.6028497" lon="49.6247621">
+  <tag k="bus" v="yes"/>
+  <tag k="public_transport" v="stop_position"/>
+ </node>
+ <node id="13587894091" visible="true" version="1" changeset="178869439" timestamp="2026-02-21T17:25:03Z" user="Livsi" uid="18538047" lat="58.6031836" lon="49.6438728">
+  <tag k="crossing" v="traffic_signals"/>
+  <tag k="highway" v="crossing"/>
+ </node>
+ <node id="13649854984" visible="true" version="1" changeset="179897424" timestamp="2026-03-15T13:07:58Z" user="xrew" uid="10515578" lat="58.5882387" lon="49.5906598"/>
+ <way id="19819884" visible="true" version="37" changeset="170777610" timestamp="2025-08-21T12:55:06Z" user="Dima01243" uid="19018380">
+  <nd ref="932266936"/>
+  <nd ref="11904234091"/>
+  <nd ref="11904234088"/>
+  <nd ref="1334596142"/>
+  <nd ref="206845560"/>
+  <nd ref="13086861982"/>
+  <nd ref="206845562"/>
+  <nd ref="1834158977"/>
+  <nd ref="206845567"/>
+  <nd ref="1011234690"/>
+  <nd ref="13064944734"/>
+  <nd ref="206845576"/>
+  <nd ref="206845581"/>
+  <nd ref="2571051864"/>
+  <nd ref="206845592"/>
+  <nd ref="7035203519"/>
+  <nd ref="5269546422"/>
+  <nd ref="13064944735"/>
+  <nd ref="759896335"/>
+  <nd ref="206845598"/>
+  <nd ref="2307604143"/>
+  <nd ref="1834158985"/>
+  <nd ref="1834158984"/>
+  <nd ref="206845604"/>
+  <nd ref="2307604142"/>
+  <nd ref="206845610"/>
+  <nd ref="1834158983"/>
+  <nd ref="2307604141"/>
+  <nd ref="2307604140"/>
+  <nd ref="206845615"/>
+  <nd ref="1834158981"/>
+  <nd ref="1834158980"/>
+  <nd ref="206845622"/>
+  <nd ref="1834158976"/>
+  <nd ref="206845629"/>
+  <nd ref="206845635"/>
+  <nd ref="2307604089"/>
+  <nd ref="2307604088"/>
+  <nd ref="2258354346"/>
+  <nd ref="206845640"/>
+  <nd ref="206845647"/>
+  <nd ref="2258354319"/>
+  <nd ref="279847009"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="улица Слободской тракт"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="25614273" visible="true" version="24" changeset="142418822" timestamp="2023-10-11T05:23:40Z" user="Evgeny Printsev" uid="11262659">
+  <nd ref="10006909171"/>
+  <nd ref="206845527"/>
+  <nd ref="206845522"/>
+  <nd ref="277087361"/>
+  <tag k="hgv" v="destination"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="25662231" visible="true" version="41" changeset="170042021" timestamp="2025-08-06T08:20:47Z" user="rscprof" uid="132499">
+  <nd ref="280664933"/>
+  <nd ref="2899267676"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="hgv" v="delivery"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="25670173" visible="true" version="18" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104">
+  <nd ref="1834158969"/>
+  <nd ref="2307595084"/>
+  <nd ref="1334539099"/>
+  <nd ref="1821697166"/>
+  <nd ref="1821697167"/>
+  <nd ref="279847009"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="26212036" visible="true" version="19" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566">
+  <nd ref="287023350"/>
+  <nd ref="9293647976"/>
+  <nd ref="1887914392"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="37958059" visible="true" version="15" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115">
+  <nd ref="445822881"/>
+  <nd ref="13212638216"/>
+  <nd ref="445822883"/>
+  <nd ref="13212638215"/>
+  <nd ref="445822887"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+ </way>
+ <way id="40622638" visible="true" version="14" changeset="77972399" timestamp="2019-12-05T06:19:42Z" user="RusFox" uid="693356">
+  <nd ref="425752528"/>
+  <nd ref="7035034150"/>
+  <nd ref="287023211"/>
+  <nd ref="457623228"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622639" visible="true" version="8" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566">
+  <nd ref="287023350"/>
+  <nd ref="2335021972"/>
+  <nd ref="9293647982"/>
+  <nd ref="287023451"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="улица Риммы Юровской"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622663" visible="true" version="27" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115">
+  <nd ref="427996944"/>
+  <nd ref="9293960396"/>
+  <nd ref="13226421408"/>
+  <nd ref="5269265351"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622664" visible="true" version="18" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115">
+  <nd ref="287610156"/>
+  <nd ref="13226421410"/>
+  <nd ref="427996944"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622665" visible="true" version="20" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="287610220"/>
+  <nd ref="989586486"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622666" visible="true" version="18" changeset="135881588" timestamp="2023-05-09T08:12:59Z" user="woodpeck_repair" uid="145231">
+  <nd ref="428874900"/>
+  <nd ref="3136963252"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="40622667" visible="true" version="22" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115">
+  <nd ref="445822887"/>
+  <nd ref="1271953777"/>
+  <nd ref="13212638210"/>
+  <nd ref="8935908762"/>
+  <nd ref="2418001073"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622668" visible="true" version="19" changeset="168352356" timestamp="2025-07-01T12:46:02Z" user="Dima01243" uid="19018380">
+  <nd ref="280664933"/>
+  <nd ref="285893022"/>
+  <nd ref="9230879004"/>
+  <nd ref="4272375666"/>
+  <nd ref="8935908757"/>
+  <nd ref="4272375720"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Всесвятская улица"/>
+  <tag k="old_name" v="улица Дерендяева"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622669" visible="true" version="24" changeset="135355919" timestamp="2023-04-25T18:39:41Z" user="Dima01243" uid="19018380">
+  <nd ref="493406133"/>
+  <nd ref="4277473572"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622671" visible="true" version="13" changeset="135355919" timestamp="2023-04-25T18:41:04Z" user="Dima01243" uid="19018380">
+  <nd ref="445822893"/>
+  <nd ref="2572156624"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622674" visible="true" version="36" changeset="168488419" timestamp="2025-07-04T14:29:33Z" user="Samokat" uid="14246752">
+  <nd ref="206844545"/>
+  <nd ref="9306338966"/>
+  <nd ref="11286587272"/>
+  <nd ref="1418956990"/>
+  <nd ref="12977656215"/>
+  <nd ref="9294224864"/>
+  <nd ref="587752780"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622675" visible="true" version="24" changeset="168354275" timestamp="2025-07-01T13:31:24Z" user="Dima01243" uid="19018380">
+  <nd ref="206844581"/>
+  <nd ref="1788932719"/>
+  <nd ref="206844594"/>
+  <nd ref="445822891"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622676" visible="true" version="15" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="277087361"/>
+  <nd ref="9295730271"/>
+  <nd ref="12526071929"/>
+  <nd ref="12526078120"/>
+  <nd ref="2950859748"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622677" visible="true" version="21" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="206845508"/>
+  <nd ref="9306338973"/>
+  <nd ref="12556336841"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="40622697" visible="true" version="8" changeset="69566180" timestamp="2019-04-25T13:54:46Z" user="user_9458630" uid="9458630">
+  <nd ref="445822838"/>
+  <nd ref="6428247695"/>
+  <nd ref="6428247696"/>
+  <nd ref="6428247698"/>
+  <nd ref="6428247699"/>
+  <nd ref="6428247700"/>
+  <nd ref="6428247703"/>
+  <nd ref="6428247702"/>
+  <nd ref="6428247701"/>
+  <nd ref="1470674340"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="40622699" visible="true" version="5" changeset="74636283" timestamp="2019-09-18T16:32:10Z" user="Kastchei" uid="9461104">
+  <nd ref="279847009"/>
+  <nd ref="1821697162"/>
+  <nd ref="1334539101"/>
+  <nd ref="1821697157"/>
+  <nd ref="6806092912"/>
+  <tag k="highway" v="primary"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="45728118" visible="true" version="18" changeset="170040981" timestamp="2025-08-06T08:04:25Z" user="rscprof" uid="132499">
+  <nd ref="279751790"/>
+  <nd ref="5998900044"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="45728119" visible="true" version="14" changeset="135881588" timestamp="2023-05-09T08:12:48Z" user="woodpeck_repair" uid="145231">
+  <nd ref="582469499"/>
+  <nd ref="279751790"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="layer" v="1"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="79866067" visible="true" version="8" changeset="158015785" timestamp="2024-10-17T16:02:08Z" user="mavl" uid="564990">
+  <nd ref="1802561366"/>
+  <nd ref="1802561367"/>
+  <nd ref="6432080910"/>
+  <nd ref="6432080911"/>
+  <nd ref="7890404844"/>
+  <nd ref="7890404848"/>
+  <nd ref="1343358819"/>
+  <nd ref="1343358825"/>
+  <nd ref="1343358836"/>
+  <nd ref="1343358842"/>
+  <nd ref="1343358849"/>
+  <nd ref="1343358860"/>
+  <nd ref="445822842"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Пионерская улица"/>
+ </way>
+ <way id="80236483" visible="true" version="15" changeset="139999516" timestamp="2023-08-17T08:10:38Z" user="Kirov01243" uid="20068250">
+  <nd ref="445822842"/>
+  <nd ref="932266965"/>
+  <nd ref="932266927"/>
+  <nd ref="1306982073"/>
+  <nd ref="1306085782"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="name" v="Боровая улица"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="133300959" visible="true" version="5" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936">
+  <nd ref="1916642719"/>
+  <nd ref="1872336088"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="улица Баумана"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="133300960" visible="true" version="10" changeset="141508432" timestamp="2023-09-20T11:17:15Z" user="user_14840936" uid="14840936">
+  <nd ref="1872336088"/>
+  <nd ref="11204878240"/>
+  <nd ref="6432063994"/>
+  <nd ref="1802561410"/>
+  <nd ref="6251253110"/>
+  <nd ref="6251253111"/>
+  <nd ref="445822838"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="улица Баумана"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="133611822" visible="true" version="4" changeset="9611441" timestamp="2011-10-20T19:14:48Z" user="parukhin" uid="519501">
+  <nd ref="1470674340"/>
+  <nd ref="1470674342"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="layer" v="1"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="133611823" visible="true" version="4" changeset="69625265" timestamp="2019-04-27T03:26:04Z" user="user_9458630" uid="9458630">
+  <nd ref="1802561366"/>
+  <nd ref="6432080909"/>
+  <nd ref="6432080908"/>
+  <nd ref="6432080907"/>
+  <nd ref="6432080906"/>
+  <nd ref="6432080905"/>
+  <nd ref="1470674342"/>
+  <tag k="highway" v="tertiary"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="167638549" visible="true" version="9" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="596115316"/>
+  <nd ref="1790169318"/>
+  <nd ref="6447548598"/>
+  <nd ref="6447568385"/>
+  <nd ref="6447568390"/>
+  <nd ref="7174864095"/>
+  <nd ref="8257736664"/>
+  <nd ref="4076358293"/>
+  <nd ref="8257736449"/>
+  <nd ref="8257736634"/>
+  <nd ref="1790169317"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="улица Энтузиастов"/>
+ </way>
+ <way id="172391741" visible="true" version="15" changeset="143048154" timestamp="2023-10-24T06:14:45Z" user="Corsa5" uid="7731115">
+  <nd ref="457623245"/>
+  <nd ref="11285468629"/>
+  <nd ref="989586502"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="172991309" visible="true" version="6" changeset="179897424" timestamp="2026-03-15T13:07:58Z" user="xrew" uid="10515578">
+  <nd ref="424265266"/>
+  <nd ref="13649854984"/>
+  <nd ref="12638681007"/>
+  <nd ref="424264637"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="172991310" visible="true" version="4" changeset="45895267" timestamp="2017-02-07T19:37:25Z" user="xmd5a" uid="672536">
+  <nd ref="287023451"/>
+  <nd ref="1851263910"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="улица Риммы Юровской"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="174094269" visible="true" version="8" changeset="177598046" timestamp="2026-01-23T08:46:57Z" user="rhyto97" uid="21879081">
+  <nd ref="7890404866"/>
+  <nd ref="5267659546"/>
+  <nd ref="1465051148"/>
+  <nd ref="5267659544"/>
+  <nd ref="1313286807"/>
+  <nd ref="1916642719"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="улица Баумана"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="174094270" visible="true" version="16" changeset="131038185" timestamp="2023-01-09T04:59:00Z" user="NetWormKido" uid="518505">
+  <nd ref="1324588467"/>
+  <nd ref="1467433634"/>
+  <nd ref="7890404861"/>
+  <nd ref="582469550"/>
+  <nd ref="1317486034"/>
+  <nd ref="1317486030"/>
+  <nd ref="4183040920"/>
+  <nd ref="7890404854"/>
+  <nd ref="1324588465"/>
+  <nd ref="445822822"/>
+  <nd ref="1478723942"/>
+  <nd ref="1316268811"/>
+  <nd ref="279847695"/>
+  <nd ref="1312334154"/>
+  <nd ref="1312334150"/>
+  <nd ref="1457558584"/>
+  <nd ref="279847040"/>
+  <nd ref="1313286836"/>
+  <nd ref="4183040949"/>
+  <nd ref="1313286843"/>
+  <nd ref="10316065864"/>
+  <nd ref="7035200868"/>
+  <nd ref="1313790909"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="40"/>
+  <tag k="name" v="улица Павла Корчагина"/>
+  <tag k="ref" v="33К-006"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="174437327" visible="true" version="4" changeset="96391081" timestamp="2020-12-24T14:10:31Z" user="mosstreet" uid="3674775">
+  <nd ref="1851263910"/>
+  <nd ref="8257736674"/>
+  <nd ref="8257736686"/>
+  <nd ref="287023351"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="улица Риммы Юровской"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="174507934" visible="true" version="8" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="427996936"/>
+  <nd ref="457623243"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="178441831" visible="true" version="3" changeset="33643035" timestamp="2015-08-28T12:35:32Z" user="Noro Hibu" uid="1832883">
+  <nd ref="1887914392"/>
+  <nd ref="424265266"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="183372101" visible="true" version="23" changeset="173149614" timestamp="2025-10-11T18:08:30Z" user="Corsa5" uid="7731115">
+  <nd ref="428874897"/>
+  <nd ref="11285485274"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="308412158" visible="true" version="10" changeset="170040981" timestamp="2025-08-06T07:43:41Z" user="rscprof" uid="132499">
+  <nd ref="3136963252"/>
+  <nd ref="428874897"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="341111022" visible="true" version="10" changeset="170040981" timestamp="2025-08-06T08:09:25Z" user="rscprof" uid="132499">
+  <nd ref="277087199"/>
+  <nd ref="5268059849"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="352353245" visible="true" version="5" changeset="170714831" timestamp="2025-08-20T09:44:56Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="596115316"/>
+  <nd ref="8257736445"/>
+  <nd ref="1905724626"/>
+  <nd ref="1905724622"/>
+  <nd ref="12638665959"/>
+  <nd ref="287021799"/>
+  <nd ref="1790169319"/>
+  <nd ref="13084077199"/>
+  <nd ref="287023508"/>
+  <tag k="highway" v="residential"/>
+  <tag k="name" v="улица Энтузиастов"/>
+ </way>
+ <way id="428658811" visible="true" version="5" changeset="135355919" timestamp="2023-04-25T18:40:24Z" user="Dima01243" uid="19018380">
+  <nd ref="587752753"/>
+  <nd ref="2572156623"/>
+  <nd ref="4278975844"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="477454244" visible="true" version="9" changeset="143048154" timestamp="2023-10-24T06:14:45Z" user="Corsa5" uid="7731115">
+  <nd ref="4708055429"/>
+  <nd ref="9293967917"/>
+  <nd ref="11285468630"/>
+  <nd ref="457623245"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="515530035" visible="true" version="12" changeset="170040981" timestamp="2025-08-06T07:28:54Z" user="rscprof" uid="132499">
+  <nd ref="5034418688"/>
+  <nd ref="11285362722"/>
+  <nd ref="9293967940"/>
+  <nd ref="281526634"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="545269574" visible="true" version="14" changeset="160255981" timestamp="2024-12-13T17:42:05Z" user="IgorKay" uid="22278574">
+  <nd ref="1790169317"/>
+  <nd ref="7174864121"/>
+  <nd ref="5270109697"/>
+  <nd ref="6437859571"/>
+  <nd ref="8257736459"/>
+  <nd ref="8257736631"/>
+  <nd ref="7174864132"/>
+  <nd ref="12420905638"/>
+  <tag k="highway" v="residential"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="улица Энтузиастов"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="725914319" visible="true" version="3" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319">
+  <nd ref="6806092929"/>
+  <nd ref="6806092891"/>
+  <nd ref="279847013"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="725914321" visible="true" version="3" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319">
+  <nd ref="279847013"/>
+  <nd ref="6806092890"/>
+  <nd ref="2307595091"/>
+  <nd ref="1334539088"/>
+  <nd ref="2307595085"/>
+  <nd ref="6806092922"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="725914322" visible="true" version="4" changeset="157820790" timestamp="2024-10-13T06:30:54Z" user="krukknight" uid="21329073">
+  <nd ref="6806092933"/>
+  <nd ref="6806092932"/>
+  <nd ref="6806092931"/>
+  <nd ref="6806092930"/>
+  <nd ref="6806092929"/>
+  <nd ref="6806092928"/>
+  <nd ref="6806092927"/>
+  <nd ref="6806092926"/>
+  <nd ref="6806092925"/>
+  <nd ref="6806092924"/>
+  <nd ref="6806092923"/>
+  <nd ref="6806092922"/>
+  <nd ref="6806092921"/>
+  <nd ref="6806092920"/>
+  <nd ref="1834158969"/>
+  <nd ref="6806092919"/>
+  <nd ref="6806092918"/>
+  <nd ref="6806092917"/>
+  <nd ref="6806092916"/>
+  <nd ref="6806092915"/>
+  <nd ref="6806092914"/>
+  <nd ref="6806092913"/>
+  <nd ref="6806092912"/>
+  <nd ref="6806092911"/>
+  <nd ref="6806092910"/>
+  <nd ref="6806092909"/>
+  <nd ref="6806092908"/>
+  <nd ref="6806092907"/>
+  <nd ref="6806092906"/>
+  <nd ref="6806092905"/>
+  <nd ref="6806092904"/>
+  <nd ref="6806092903"/>
+  <nd ref="6806092902"/>
+  <nd ref="6806092901"/>
+  <nd ref="6806092933"/>
+  <tag k="highway" v="primary"/>
+  <tag k="junction" v="roundabout"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728043926" visible="true" version="7" changeset="161165897" timestamp="2025-01-09T11:29:42Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="5269232035"/>
+  <nd ref="12486326840"/>
+  <nd ref="281526633"/>
+  <nd ref="5269232046"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728043930" visible="true" version="7" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115">
+  <nd ref="5269232046"/>
+  <nd ref="13226421431"/>
+  <nd ref="2632512095"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728043932" visible="true" version="7" changeset="170040981" timestamp="2025-08-06T07:33:29Z" user="rscprof" uid="132499">
+  <nd ref="2632512095"/>
+  <nd ref="2632511265"/>
+  <nd ref="7035119102"/>
+  <nd ref="9293967962"/>
+  <nd ref="1846018953"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728043935" visible="true" version="9" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="1846018953"/>
+  <nd ref="287022722"/>
+  <nd ref="3472127024"/>
+  <nd ref="1204813006"/>
+  <nd ref="11285362725"/>
+  <nd ref="5034418688"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="6"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728279386" visible="true" version="6" changeset="170040981" timestamp="2025-08-06T07:45:02Z" user="rscprof" uid="132499">
+  <nd ref="5998899596"/>
+  <nd ref="428874900"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279387" visible="true" version="8" changeset="143048918" timestamp="2023-10-24T06:42:11Z" user="Corsa5" uid="7731115">
+  <nd ref="5998899591"/>
+  <nd ref="9293967980"/>
+  <nd ref="5998899596"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728279390" visible="true" version="6" changeset="170040981" timestamp="2025-08-06T08:01:36Z" user="rscprof" uid="132499">
+  <nd ref="3075513483"/>
+  <nd ref="5998899591"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279392" visible="true" version="6" changeset="135881588" timestamp="2023-05-09T08:12:53Z" user="woodpeck_repair" uid="145231">
+  <nd ref="3105633260"/>
+  <nd ref="5998899668"/>
+  <nd ref="9293967984"/>
+  <nd ref="3075513483"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728279393" visible="true" version="5" changeset="135881588" timestamp="2023-05-09T08:12:52Z" user="woodpeck_repair" uid="145231">
+  <nd ref="5998900033"/>
+  <nd ref="3105633260"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728279395" visible="true" version="6" changeset="170040981" timestamp="2025-08-06T08:03:53Z" user="rscprof" uid="132499">
+  <nd ref="5998900044"/>
+  <nd ref="5998900033"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279396" visible="true" version="7" changeset="178869439" timestamp="2026-02-21T17:25:03Z" user="Livsi" uid="18538047">
+  <nd ref="5268059849"/>
+  <nd ref="582469498"/>
+  <nd ref="13587894091"/>
+  <nd ref="582469499"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279397" visible="true" version="7" changeset="170040981" timestamp="2025-08-06T08:09:29Z" user="rscprof" uid="132499">
+  <nd ref="5268059853"/>
+  <nd ref="9295730299"/>
+  <nd ref="277087199"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279398" visible="true" version="6" changeset="170040981" timestamp="2025-08-06T08:10:30Z" user="rscprof" uid="132499">
+  <nd ref="5268059855"/>
+  <nd ref="5268059853"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279399" visible="true" version="6" changeset="170040981" timestamp="2025-08-06T08:11:02Z" user="rscprof" uid="132499">
+  <nd ref="5268059860"/>
+  <nd ref="5268059855"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728279400" visible="true" version="8" changeset="175579431" timestamp="2025-12-06T10:34:47Z" user="dypa" uid="385972">
+  <nd ref="2418001073"/>
+  <nd ref="582469500"/>
+  <nd ref="8909166296"/>
+  <nd ref="5268059860"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+ </way>
+ <way id="728279401" visible="true" version="7" changeset="173147794" timestamp="2025-10-11T17:20:11Z" user="Corsa5" uid="7731115">
+  <nd ref="2899267676"/>
+  <nd ref="13212638211"/>
+  <nd ref="1617762851"/>
+  <nd ref="445822881"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="hgv" v="delivery"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281083" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="9293648028"/>
+  <nd ref="287610220"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281085" visible="true" version="7" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115">
+  <nd ref="989586486"/>
+  <nd ref="13226421429"/>
+  <nd ref="6000787287"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281086" visible="true" version="7" changeset="173149595" timestamp="2025-10-11T18:08:03Z" user="Corsa5" uid="7731115">
+  <nd ref="6000787287"/>
+  <nd ref="13226421430"/>
+  <nd ref="3393396098"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281087" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="3393396098"/>
+  <nd ref="3393396097"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281088" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="3393396097"/>
+  <nd ref="3393396096"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281089" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="3393396096"/>
+  <nd ref="3393396095"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281090" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="3393396095"/>
+  <nd ref="989586454"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281091" visible="true" version="8" changeset="143047756" timestamp="2023-10-24T05:58:34Z" user="Corsa5" uid="7731115">
+  <nd ref="989586454"/>
+  <nd ref="11285443225"/>
+  <nd ref="9293960401"/>
+  <nd ref="287610156"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281092" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="5269265351"/>
+  <nd ref="6000787290"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281093" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="6000787290"/>
+  <nd ref="989586592"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281094" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="989586592"/>
+  <nd ref="7035087118"/>
+  <nd ref="4708055429"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281095" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="989586502"/>
+  <nd ref="457623244"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281096" visible="true" version="6" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="457623244"/>
+  <nd ref="6000406067"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281097" visible="true" version="7" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="6000406067"/>
+  <nd ref="1789055194"/>
+  <nd ref="1832176671"/>
+  <nd ref="7327195188"/>
+  <nd ref="281526635"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281098" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="457623236"/>
+  <nd ref="281526635"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281099" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="457623243"/>
+  <nd ref="457623236"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281100" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="457623234"/>
+  <nd ref="427996936"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281101" visible="true" version="3" changeset="151444668" timestamp="2024-05-17T09:40:04Z" user="Dima01243" uid="19018380">
+  <nd ref="427996955"/>
+  <nd ref="457623234"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281102" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="457623233"/>
+  <nd ref="427996955"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281103" visible="true" version="2" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566">
+  <nd ref="427996954"/>
+  <nd ref="9293647730"/>
+  <nd ref="457623233"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281104" visible="true" version="3" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566">
+  <nd ref="457623231"/>
+  <nd ref="7035120856"/>
+  <nd ref="9293647729"/>
+  <nd ref="9293647728"/>
+  <nd ref="427996954"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281105" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="3487407245"/>
+  <nd ref="457623231"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281106" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="1789054713"/>
+  <nd ref="3487407245"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281107" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="427996947"/>
+  <nd ref="1789054713"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281108" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="457623228"/>
+  <nd ref="427996947"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281109" visible="true" version="3" changeset="114364903" timestamp="2021-11-29T14:57:42Z" user="tartleee" uid="13779566">
+  <nd ref="429351738"/>
+  <nd ref="9293645011"/>
+  <nd ref="7035034149"/>
+  <nd ref="425752528"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281110" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="424263052"/>
+  <nd ref="429351738"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281111" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="429351737"/>
+  <nd ref="424263052"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281112" visible="true" version="3" changeset="114437114" timestamp="2021-12-01T10:10:43Z" user="tartleee" uid="13779566">
+  <nd ref="424262761"/>
+  <nd ref="7052885903"/>
+  <nd ref="9299857237"/>
+  <nd ref="425925820"/>
+  <nd ref="429351737"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281114" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="429351735"/>
+  <nd ref="424262761"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281115" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="429351733"/>
+  <nd ref="429351735"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281116" visible="true" version="1" changeset="74939675" timestamp="2019-09-26T06:52:11Z" user="Гудин Юрий Евгеньевич" uid="10226801">
+  <nd ref="429351688"/>
+  <nd ref="429351687"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281117" visible="true" version="2" changeset="163287215" timestamp="2025-03-06T14:10:03Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="429351687"/>
+  <nd ref="429351732"/>
+  <nd ref="12640904746"/>
+  <nd ref="429351733"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="728281118" visible="true" version="5" changeset="163287215" timestamp="2025-03-06T14:10:03Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="424264637"/>
+  <nd ref="12638677694"/>
+  <nd ref="12640874296"/>
+  <nd ref="10917571657"/>
+  <nd ref="287022959"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570149" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:41:00Z" user="Dima01243" uid="19018380">
+  <nd ref="2572156624"/>
+  <nd ref="445822891"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570150" visible="true" version="4" changeset="135355919" timestamp="2023-04-25T18:40:54Z" user="Dima01243" uid="19018380">
+  <nd ref="1788932701"/>
+  <nd ref="2572078061"/>
+  <nd ref="7035202911"/>
+  <nd ref="445822893"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570151" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:40:27Z" user="Dima01243" uid="19018380">
+  <nd ref="4278975844"/>
+  <nd ref="1788932701"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570155" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:39:58Z" user="Dima01243" uid="19018380">
+  <nd ref="3747854371"/>
+  <nd ref="3747854361"/>
+  <nd ref="587752753"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570156" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:40:02Z" user="Dima01243" uid="19018380">
+  <nd ref="2884195129"/>
+  <nd ref="3747854371"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570157" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:39:54Z" user="Dima01243" uid="19018380">
+  <nd ref="4278202993"/>
+  <nd ref="2884195129"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570158" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:39:45Z" user="Dima01243" uid="19018380">
+  <nd ref="4272375751"/>
+  <nd ref="4278202993"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="737570159" visible="true" version="2" changeset="135355919" timestamp="2023-04-25T18:39:49Z" user="Dima01243" uid="19018380">
+  <nd ref="4277473572"/>
+  <nd ref="4272375751"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Преображенская улица"/>
+  <tag k="old_name" v="улица Энгельса"/>
+  <tag k="parking:both" v="no"/>
+  <tag k="sidewalk" v="no"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="845732662" visible="true" version="6" changeset="158941273" timestamp="2024-11-09T16:35:43Z" user="Stalker61" uid="402319">
+  <nd ref="1313790909"/>
+  <nd ref="1324588479"/>
+  <nd ref="279847056"/>
+  <nd ref="7890404851"/>
+  <nd ref="1315299082"/>
+  <nd ref="7890404799"/>
+  <nd ref="2678534909"/>
+  <nd ref="11207604845"/>
+  <nd ref="11207604844"/>
+  <nd ref="2678534882"/>
+  <nd ref="11207604841"/>
+  <nd ref="11207604840"/>
+  <nd ref="7890404788"/>
+  <nd ref="11207604839"/>
+  <nd ref="11207604838"/>
+  <nd ref="936289322"/>
+  <nd ref="11207604837"/>
+  <nd ref="279847055"/>
+  <nd ref="1335545463"/>
+  <nd ref="279847034"/>
+  <nd ref="279847694"/>
+  <nd ref="7890380674"/>
+  <nd ref="1335545432"/>
+  <nd ref="7035204365"/>
+  <nd ref="5267468570"/>
+  <nd ref="279847692"/>
+  <nd ref="5267467768"/>
+  <nd ref="5267465984"/>
+  <nd ref="7890380657"/>
+  <nd ref="279847690"/>
+  <nd ref="11207556782"/>
+  <nd ref="11207556781"/>
+  <nd ref="6432630357"/>
+  <nd ref="6432630356"/>
+  <nd ref="6432630355"/>
+  <nd ref="279847048"/>
+  <nd ref="7035202794"/>
+  <nd ref="11207556783"/>
+  <nd ref="11207556784"/>
+  <nd ref="11207556785"/>
+  <nd ref="11207556786"/>
+  <nd ref="9009328339"/>
+  <nd ref="11207556789"/>
+  <nd ref="11207556788"/>
+  <nd ref="279847024"/>
+  <nd ref="279847689"/>
+  <nd ref="279847019"/>
+  <nd ref="1334539077"/>
+  <nd ref="279847013"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="2"/>
+  <tag k="maxspeed" v="60"/>
+  <tag k="name" v="улица Павла Корчагина"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="973435555" visible="true" version="2" changeset="170777610" timestamp="2025-08-21T12:55:06Z" user="Dima01243" uid="19018380">
+  <nd ref="206845548"/>
+  <nd ref="932266936"/>
+  <tag k="hgv" v="destination"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="улица Старый мост"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1092670147" visible="true" version="3" changeset="187143470" timestamp="2026-08-08T16:48:24Z" user="Kapac6" uid="20061151">
+  <nd ref="10006909171"/>
+  <nd ref="206845548"/>
+  <tag k="bridge" v="yes"/>
+  <tag k="hgv" v="destination"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="layer" v="1"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="maxweightrating:hgv" v="3.5"/>
+  <tag k="name" v="Старый мост"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1172382262" visible="true" version="2" changeset="168354275" timestamp="2025-07-01T13:31:24Z" user="Dima01243" uid="19018380">
+  <nd ref="2807508455"/>
+  <nd ref="9296165220"/>
+  <nd ref="493406135"/>
+  <nd ref="9296165225"/>
+  <nd ref="2997831649"/>
+  <nd ref="3625987917"/>
+  <nd ref="2997831645"/>
+  <nd ref="2997831643"/>
+  <nd ref="9296165214"/>
+  <nd ref="587752764"/>
+  <nd ref="2997831641"/>
+  <nd ref="3593980493"/>
+  <nd ref="9296165211"/>
+  <nd ref="587752759"/>
+  <nd ref="9296165205"/>
+  <nd ref="1788932731"/>
+  <nd ref="206844577"/>
+  <nd ref="587752761"/>
+  <nd ref="2572156628"/>
+  <nd ref="206844581"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1172382263" visible="true" version="2" changeset="168354275" timestamp="2025-07-01T13:31:24Z" user="Dima01243" uid="19018380">
+  <nd ref="1913326207"/>
+  <nd ref="2807508455"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1172382264" visible="true" version="2" changeset="168354275" timestamp="2025-07-01T13:31:24Z" user="Dima01243" uid="19018380">
+  <nd ref="2807508460"/>
+  <nd ref="1913326207"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1172382265" visible="true" version="2" changeset="168354275" timestamp="2025-07-01T13:31:24Z" user="Dima01243" uid="19018380">
+  <nd ref="587752780"/>
+  <nd ref="2807508460"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="name" v="Владимирская улица"/>
+  <tag k="name:etymology:wikidata" v="Q9061"/>
+  <tag k="old_name" v="улица Карла Маркса"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1217936887" visible="true" version="2" changeset="143047577" timestamp="2023-10-24T05:49:45Z" user="Corsa5" uid="7731115">
+  <nd ref="281526634"/>
+  <nd ref="9293648028"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="trunk"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1273415440" visible="true" version="2" changeset="168352356" timestamp="2025-07-01T12:46:02Z" user="Dima01243" uid="19018380">
+  <nd ref="4272375720"/>
+  <nd ref="3747854354"/>
+  <nd ref="493406133"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Всесвятская улица"/>
+  <tag k="old_name" v="улица Дерендяева"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1275391498" visible="true" version="2" changeset="161667765" timestamp="2025-01-23T10:14:10Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="2950859748"/>
+  <nd ref="12526078175"/>
+  <nd ref="9306338971"/>
+  <nd ref="206845508"/>
+  <tag k="highway" v="primary"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1341600275" visible="true" version="1" changeset="160139820" timestamp="2024-12-10T18:20:50Z" user="IgorKay" uid="22278574">
+  <nd ref="287022959"/>
+  <nd ref="429351688"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="lit" v="yes"/>
+  <tag k="name" v="проспект Строителей"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1342481662" visible="true" version="2" changeset="163246385" timestamp="2025-03-05T14:06:11Z" user="🌨🌨🌨" uid="17936348">
+  <nd ref="287023351"/>
+  <nd ref="2335011559"/>
+  <nd ref="3801404126"/>
+  <nd ref="2335011558"/>
+  <nd ref="2335011557"/>
+  <nd ref="1790169483"/>
+  <nd ref="8257736690"/>
+  <nd ref="12638677671"/>
+  <nd ref="12638677666"/>
+  <nd ref="3581228902"/>
+  <nd ref="287021482"/>
+  <nd ref="3581228901"/>
+  <nd ref="8257736598"/>
+  <nd ref="3581228900"/>
+  <nd ref="12638677643"/>
+  <nd ref="287023508"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="name" v="Ульяновская улица"/>
+  <tag k="name:etymology:wikidata" v="Q5627"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1441485538" visible="true" version="2" changeset="173149614" timestamp="2025-10-11T18:08:30Z" user="Corsa5" uid="7731115">
+  <nd ref="11285485274"/>
+  <nd ref="9293967978"/>
+  <nd ref="5269232035"/>
+  <tag k="admin_level" v="9"/>
+  <tag k="boundary" v="administrative"/>
+  <tag k="highway" v="secondary"/>
+  <tag k="lanes" v="3"/>
+  <tag k="name" v="Московская улица"/>
+  <tag k="name:etymology:wikidata" v="Q649"/>
+  <tag k="oneway" v="yes"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417585" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="12556336841"/>
+  <nd ref="11139975302"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417586" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="11139975302"/>
+  <nd ref="2126851821"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417587" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="2126851821"/>
+  <nd ref="9306338977"/>
+  <nd ref="285892762"/>
+  <nd ref="11139975322"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417588" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="11139975322"/>
+  <nd ref="11139975315"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417589" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="11139975315"/>
+  <nd ref="1818047122"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417590" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="1818047121"/>
+  <nd ref="9306338961"/>
+  <nd ref="206844527"/>
+  <nd ref="9306338962"/>
+  <nd ref="9445452371"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417591" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="1818047122"/>
+  <nd ref="1818047121"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <way id="1455417593" visible="true" version="1" changeset="175395224" timestamp="2025-12-02T10:14:48Z" user="Dima01243" uid="19018380">
+  <nd ref="9445452371"/>
+  <nd ref="285932260"/>
+  <nd ref="9306338968"/>
+  <nd ref="206844545"/>
+  <tag k="highway" v="primary"/>
+  <tag k="lanes" v="4"/>
+  <tag k="maxspeed" v="RU:urban"/>
+  <tag k="name" v="Профсоюзная улица"/>
+  <tag k="old_name" v="Луковидская улица"/>
+  <tag k="source" v="survey"/>
+  <tag k="surface" v="asphalt"/>
+ </way>
+ <relation id="2324931" visible="true" version="34" changeset="177598046" timestamp="2026-01-23T08:46:57Z" user="rhyto97" uid="21879081">
+  <member type="node" ref="424266431" role="platform"/>
+  <member type="node" ref="424266349" role="platform"/>
+  <member type="node" ref="427103562" role="platform"/>
+  <member type="node" ref="427103567" role="platform"/>
+  <member type="node" ref="426981235" role="platform"/>
+  <member type="node" ref="426981113" role="platform"/>
+  <member type="node" ref="430421488" role="platform"/>
+  <member type="node" ref="430421458" role="platform"/>
+  <member type="node" ref="443412014" role="platform"/>
+  <member type="node" ref="443412015" role="platform"/>
+  <member type="node" ref="443412016" role="platform"/>
+  <member type="node" ref="443412017" role="platform"/>
+  <member type="node" ref="443412018" role="platform"/>
+  <member type="node" ref="443412020" role="platform"/>
+  <member type="node" ref="443412019" role="platform"/>
+  <member type="node" ref="443412023" role="platform"/>
+  <member type="node" ref="443412021" role="platform"/>
+  <member type="node" ref="443412025" role="platform"/>
+  <member type="node" ref="443412024" role="platform"/>
+  <member type="node" ref="443412027" role="platform"/>
+  <member type="node" ref="443412026" role="platform"/>
+  <member type="node" ref="443412029" role="platform"/>
+  <member type="node" ref="1847502676" role="platform"/>
+  <member type="node" ref="1847502675" role="platform"/>
+  <member type="node" ref="443412028" role="platform"/>
+  <member type="node" ref="443412030" role="platform"/>
+  <member type="node" ref="443412032" role="platform"/>
+  <member type="node" ref="443412031" role="platform"/>
+  <member type="node" ref="443412034" role="platform"/>
+  <member type="way" ref="25670173" role="forward"/>
+  <member type="way" ref="19819884" role=""/>
+  <member type="way" ref="973435555" role=""/>
+  <member type="way" ref="1092670147" role=""/>
+  <member type="way" ref="25614273" role=""/>
+  <member type="way" ref="40622676" role=""/>
+  <member type="way" ref="1275391498" role=""/>
+  <member type="way" ref="40622677" role=""/>
+  <member type="way" ref="1455417585" role=""/>
+  <member type="way" ref="1455417586" role=""/>
+  <member type="way" ref="1455417587" role=""/>
+  <member type="way" ref="1455417588" role=""/>
+  <member type="way" ref="1455417589" role=""/>
+  <member type="way" ref="1455417591" role=""/>
+  <member type="way" ref="1455417590" role=""/>
+  <member type="way" ref="1455417593" role=""/>
+  <member type="way" ref="40622674" role=""/>
+  <member type="way" ref="1172382265" role=""/>
+  <member type="way" ref="1172382264" role=""/>
+  <member type="way" ref="1172382263" role=""/>
+  <member type="way" ref="1172382262" role=""/>
+  <member type="way" ref="40622675" role=""/>
+  <member type="way" ref="737570149" role=""/>
+  <member type="way" ref="40622671" role=""/>
+  <member type="way" ref="737570150" role=""/>
+  <member type="way" ref="737570151" role=""/>
+  <member type="way" ref="428658811" role=""/>
+  <member type="way" ref="737570155" role=""/>
+  <member type="way" ref="737570156" role=""/>
+  <member type="way" ref="737570157" role=""/>
+  <member type="way" ref="737570158" role=""/>
+  <member type="way" ref="737570159" role=""/>
+  <member type="way" ref="40622669" role=""/>
+  <member type="way" ref="1273415440" role=""/>
+  <member type="way" ref="40622668" role=""/>
+  <member type="way" ref="25662231" role=""/>
+  <member type="way" ref="728279401" role=""/>
+  <member type="way" ref="37958059" role=""/>
+  <member type="way" ref="40622667" role=""/>
+  <member type="way" ref="728279400" role=""/>
+  <member type="way" ref="728279399" role=""/>
+  <member type="way" ref="728279398" role=""/>
+  <member type="way" ref="728279397" role=""/>
+  <member type="way" ref="341111022" role=""/>
+  <member type="way" ref="728279396" role=""/>
+  <member type="way" ref="45728119" role=""/>
+  <member type="way" ref="45728118" role=""/>
+  <member type="way" ref="728279395" role=""/>
+  <member type="way" ref="728279393" role=""/>
+  <member type="way" ref="728279392" role=""/>
+  <member type="way" ref="728279390" role=""/>
+  <member type="way" ref="728279387" role=""/>
+  <member type="way" ref="728279386" role=""/>
+  <member type="way" ref="40622666" role=""/>
+  <member type="way" ref="308412158" role=""/>
+  <member type="way" ref="183372101" role=""/>
+  <member type="way" ref="1441485538" role=""/>
+  <member type="way" ref="728043926" role=""/>
+  <member type="way" ref="728043930" role=""/>
+  <member type="way" ref="728043932" role=""/>
+  <member type="way" ref="728043935" role=""/>
+  <member type="way" ref="515530035" role=""/>
+  <member type="way" ref="1217936887" role=""/>
+  <member type="way" ref="728281083" role=""/>
+  <member type="way" ref="40622665" role=""/>
+  <member type="way" ref="728281085" role=""/>
+  <member type="way" ref="728281086" role=""/>
+  <member type="way" ref="728281087" role=""/>
+  <member type="way" ref="728281088" role=""/>
+  <member type="way" ref="728281089" role=""/>
+  <member type="way" ref="728281090" role=""/>
+  <member type="way" ref="728281091" role=""/>
+  <member type="way" ref="40622664" role=""/>
+  <member type="way" ref="40622663" role=""/>
+  <member type="way" ref="728281092" role=""/>
+  <member type="way" ref="728281093" role=""/>
+  <member type="way" ref="728281094" role=""/>
+  <member type="way" ref="477454244" role=""/>
+  <member type="way" ref="172391741" role=""/>
+  <member type="way" ref="728281095" role=""/>
+  <member type="way" ref="728281096" role=""/>
+  <member type="way" ref="728281097" role=""/>
+  <member type="way" ref="728281098" role=""/>
+  <member type="way" ref="728281099" role=""/>
+  <member type="way" ref="174507934" role=""/>
+  <member type="way" ref="728281100" role=""/>
+  <member type="way" ref="728281101" role=""/>
+  <member type="way" ref="728281102" role=""/>
+  <member type="way" ref="728281103" role=""/>
+  <member type="way" ref="728281104" role=""/>
+  <member type="way" ref="728281105" role=""/>
+  <member type="way" ref="728281106" role=""/>
+  <member type="way" ref="728281107" role=""/>
+  <member type="way" ref="728281108" role=""/>
+  <member type="way" ref="40622638" role=""/>
+  <member type="way" ref="728281109" role=""/>
+  <member type="way" ref="728281110" role=""/>
+  <member type="way" ref="728281111" role=""/>
+  <member type="way" ref="728281112" role=""/>
+  <member type="way" ref="728281114" role=""/>
+  <member type="way" ref="728281115" role=""/>
+  <member type="way" ref="728281117" role=""/>
+  <member type="way" ref="728281116" role=""/>
+  <member type="way" ref="1341600275" role=""/>
+  <member type="way" ref="728281118" role=""/>
+  <member type="way" ref="172991309" role=""/>
+  <member type="way" ref="178441831" role=""/>
+  <member type="way" ref="26212036" role=""/>
+  <member type="way" ref="40622639" role=""/>
+  <member type="way" ref="172991310" role=""/>
+  <member type="way" ref="174437327" role=""/>
+  <member type="way" ref="1342481662" role=""/>
+  <member type="way" ref="352353245" role=""/>
+  <member type="way" ref="167638549" role=""/>
+  <member type="way" ref="545269574" role=""/>
+  <member type="way" ref="725914322" role=""/>
+  <member type="way" ref="725914319" role="forward"/>
+  <member type="way" ref="725914321" role="forward"/>
+  <member type="way" ref="845732662" role=""/>
+  <member type="way" ref="174094270" role=""/>
+  <member type="way" ref="174094269" role=""/>
+  <member type="way" ref="133300959" role=""/>
+  <member type="way" ref="133300960" role=""/>
+  <member type="way" ref="40622697" role=""/>
+  <member type="way" ref="133611822" role=""/>
+  <member type="way" ref="133611823" role=""/>
+  <member type="way" ref="79866067" role=""/>
+  <member type="way" ref="80236483" role=""/>
+  <member type="way" ref="40622699" role="forward"/>
+  <tag k="from" v="Ипподром"/>
+  <tag k="name" v="Автобус 15: Ипподром — Улица Боровая"/>
+  <tag k="ref" v="15"/>
+  <tag k="route" v="bus"/>
+  <tag k="to" v="Улица Боровая"/>
+  <tag k="type" v="route"/>
+ </relation>
+</osm>
