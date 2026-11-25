@@ -11,6 +11,7 @@ import type { City, Coordinates, TransportMode, Vacancy } from './data';
 import { cities, locations, routes, vacancies } from './data';
 import { getCityVacancies, getRouteForMode } from './data/selectors';
 import { RouteDetails } from './RouteDetails';
+import { VacancyList } from './VacancyList';
 import { selectedVacancyPin, userPin, vacancyPin } from './map-icons';
 
 const modeCopy: Record<TransportMode, { label: string; icon: string }> = {
@@ -173,6 +174,7 @@ export function App() {
 	const [selectedCity, setSelectedCity] = useState(cities[0]);
 	const [selectedVacancy, setSelectedVacancy] = useState<Vacancy | null>(null);
 	const [mode, setMode] = useState<TransportMode>('car');
+	const [vacancyListOpen, setVacancyListOpen] = useState(false);
 
 	const userLocation = locations.find((location) => location.cityId === selectedCity.id)!;
 	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
@@ -187,6 +189,7 @@ export function App() {
 	const selectVacancy = (vacancy: Vacancy) => {
 		setSelectedVacancy(vacancy);
 		setMode('car');
+		setVacancyListOpen(false);
 	};
 
 	return (
@@ -223,7 +226,14 @@ export function App() {
 					<span className="map-key"><i className="key-user" />Вы здесь</span>
 					<span className="map-key"><i className="key-vacancy" />Вакансия</span>
 				</div>
-				<div className="map-count">{cityVacancies.length} вакансии в городе</div>
+				<VacancyList
+						cityName={selectedCity.name}
+						vacancies={cityVacancies}
+						selectedVacancyId={selectedVacancy?.id}
+						open={vacancyListOpen}
+						onToggle={() => setVacancyListOpen((open) => !open)}
+						onSelect={selectVacancy}
+					/>
 			</section>
 
 			{selectedVacancy && (
