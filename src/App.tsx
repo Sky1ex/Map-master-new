@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import {
-	CircleMarker,
+	Marker,
 	MapContainer,
 	Polyline,
 	TileLayer,
@@ -11,6 +11,7 @@ import type { City, Coordinates, TransportMode, Vacancy } from './data';
 import { cities, locations, routes, vacancies } from './data';
 import { getCityVacancies, getRouteForMode } from './data/selectors';
 import { RouteDetails } from './RouteDetails';
+import { selectedVacancyPin, userPin, vacancyPin } from './map-icons';
 
 const modeCopy: Record<TransportMode, { label: string; icon: string }> = {
 	car: { label: 'Автомобиль', icon: '↗' },
@@ -22,13 +23,16 @@ function MapViewport({ center, zoom, route }: { center: Coordinates; zoom: numbe
 
 	useEffect(() => {
 		const update = () => {
+			map.invalidateSize({ pan: false });
 			if (route?.length) {
 				const mobile = window.matchMedia('(max-width: 700px)').matches;
 				const mapRect = map.getContainer().getBoundingClientRect();
 				const sheet = document.querySelector('.vacancy-sheet')?.getBoundingClientRect();
 				const bottom = mobile && sheet ? Math.max(40, mapRect.bottom - sheet.top + 16) : 35;
 				const right = !mobile && sheet ? Math.max(35, mapRect.right - sheet.left + 20) : 25;
-				map.fitBounds(route, { paddingTopLeft: [25, 70], paddingBottomRight: [right, bottom], maxZoom: 16, animate: false });
+				const toolbar = document.querySelector('.city-bar')?.getBoundingClientRect();
+				const top = Math.max(80, (toolbar?.bottom ?? mapRect.top) - mapRect.top + 65);
+				map.fitBounds(route, { paddingTopLeft: [35, top], paddingBottomRight: [right, bottom], maxZoom: 16, animate: false });
 			} else {
 				map.setView(center, zoom, { animate: false });
 			}
@@ -37,6 +41,8 @@ function MapViewport({ center, zoom, route }: { center: Coordinates; zoom: numbe
 		observer.observe(map.getContainer());
 		const sheet = document.querySelector('.vacancy-sheet');
 		if (sheet) observer.observe(sheet);
+		const toolbar = document.querySelector('.city-bar');
+		if (toolbar) observer.observe(toolbar);
 		update();
 		return () => observer.disconnect();
 	}, [center, route, map, zoom]);
@@ -64,31 +70,24 @@ function CitySwitcher({ selectedCityId, onChange }: { selectedCityId: string; on
 
 function VacancyMarker({ vacancy, selected, onClick }: { vacancy: Vacancy; selected: boolean; onClick: () => void }) {
 	return (
-		<CircleMarker
-			center={vacancy.coordinates}
-			radius={selected ? 11 : 8}
-			pathOptions={{
-				color: selected ? '#f07167' : '#173b59',
-				fillColor: selected ? '#f07167' : '#ffffff',
-				fillOpacity: 1,
-				weight: selected ? 4 : 3,
-			}}
+		<Marker
+			position={vacancy.coordinates}
+			icon={selected ? selectedVacancyPin : vacancyPin}
+			zIndexOffset={selected ? 200 : 0}
+			title={vacancy.title}
+			alt={`Вакансия: ${vacancy.title}`}
 			eventHandlers={{ click: onClick }}
 		>
-			<Tooltip direction="top" offset={[0, -9]}>{vacancy.title}</Tooltip>
-		</CircleMarker>
+			<Tooltip direction="top">{vacancy.title}</Tooltip>
+		</Marker>
 	);
 }
 
 function UserMarker({ coordinates }: { coordinates: Coordinates }) {
 	return (
-		<CircleMarker
-			center={coordinates}
-			radius={10}
-			pathOptions={{ color: '#ffffff', fillColor: '#3478f6', fillOpacity: 1, weight: 4 }}
-		>
-			<Tooltip direction="top" offset={[0, -10]}>Вы здесь</Tooltip>
-		</CircleMarker>
+		<Marker position={coordinates} icon={userPin} title="Вы здесь" alt="Ваше местоположение" zIndexOffset={100}>
+			<Tooltip direction="top">Вы здесь</Tooltip>
+		</Marker>
 	);
 }
 
@@ -194,15 +193,11 @@ export function App() {
 		<main className="app-shell">
 
 			<section className="city-bar">
-				<div>
-					<span className="eyebrow">Город поиска</span>
-					<h1>{selectedCity.name}</h1>
-				</div>
 				<CitySwitcher selectedCityId={selectedCity.id} onChange={selectCity} />
 			</section>
 
 			<section className="map-frame" aria-label={`Карта вакансий: ${selectedCity.name}`}>
-				<MapContainer center={selectedCity.center} zoom={selectedCity.defaultZoom} zoomControl={false} className="map">
+				<MapContainer center={selectedCity.center} zoom={selectedCity.defaultZoom} zoomControl={false} className="map" attributionControl={false}>
 					<TileLayer
 						attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
 						url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"

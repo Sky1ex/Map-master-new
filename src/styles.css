@@ -13,9 +13,51 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
 body {
   margin: 0;
-  min-width: 320px;
+}
+
+.map-pin {
+  background: transparent;
+  border: 0;
+  color: #173b59;
+  filter: drop-shadow(0 3px 5px #173b5940);
+}
+
+.map-pin--user {
+  color: #3478f6;
+}
+
+.map-pin--selected {
+  color: #f07167;
+}
+
+.map-pin-shape {
+  fill: currentColor;
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+.map-pin-symbol {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.map-pin:focus-visible {
+  outline: 3px solid #3478f6;
+  outline-offset: 4px;
+  border-radius: 14px;
 }
 
 button {
@@ -31,10 +73,9 @@ summary:focus-visible {
 
 .app-shell {
   position: relative;
-  min-height: 100dvh;
   width: 100%;
-  height: 100%;
-  margin: auto;
+  height: 100vh;
+  height: 100dvh;
   overflow: hidden;
   background: #f8fafc;
 }
@@ -93,14 +134,19 @@ summary:focus-visible {
 }
 
 .city-bar {
-  position: relative;
-  z-index: 2;
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  left: max(16px, env(safe-area-inset-left));
+  right: max(16px, env(safe-area-inset-right));
+  z-index: 500;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 24px 5%;
-  background: #f8fafc;
+  padding: 14px 20px;
+  border-radius: 18px;
+  background: #ffffffed;
+  box-shadow: 0 4px 18px #173b5912;
 }
 
 .eyebrow {
@@ -147,12 +193,9 @@ h1 {
 }
 
 .map-frame {
-  position: relative;
-  height: calc(100dvh - 185px);
-  min-height: 430px;
-  margin: 0 5% 35px;
+  position: absolute;
+  inset: 0;
   overflow: hidden;
-  border-radius: 24px;
   background: #e4ebed;
 }
 
@@ -185,7 +228,7 @@ h1 {
 .map-controls {
   position: absolute;
   z-index: 400;
-  top: 20px;
+  top: calc(max(16px, env(safe-area-inset-top)) + 96px);
   left: 20px;
   display: flex;
   gap: 16px;
@@ -205,9 +248,10 @@ h1 {
 }
 
 .map-key i {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
+  width: 10px;
+  height: 13px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
 }
 
 .key-user {
@@ -215,15 +259,14 @@ h1 {
 }
 
 .key-vacancy {
-  background: #fff;
-  border: 2px solid #173b59;
+  background: #173b59;
 }
 
 .map-count {
   position: absolute;
   z-index: 400;
   right: 20px;
-  top: 20px;
+  top: calc(max(16px, env(safe-area-inset-top)) + 96px);
   padding: 11px 14px;
   border-radius: 12px;
   background: #fff;
@@ -271,11 +314,12 @@ h1 {
 .vacancy-sheet {
   position: absolute;
   z-index: 600;
-  right: calc(5% + 20px);
-  top: 196px;
-  width: min(390px, calc(100% - 40px));
-  max-height: calc(100dvh - 230px);
+  right: max(16px, env(safe-area-inset-right));
+  top: calc(max(16px, env(safe-area-inset-top)) + 148px);
+  width: min(390px, calc(100% - 32px));
+  max-height: calc(100dvh - max(16px, env(safe-area-inset-top)) - 180px - env(safe-area-inset-bottom));
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 25px;
   border-radius: 20px;
   background: #fff;
@@ -488,15 +532,11 @@ h1 {
 
   .city-bar {
     display: block;
-    padding: 18px 20px 16px;
+    padding: 12px 16px;
   }
 
   h1 {
     font-size: 23px;
-  }
-
-  .city-switcher {
-    margin-top: 15px;
   }
 
   .city-tab {
@@ -504,22 +544,15 @@ h1 {
     padding: 0 10px;
   }
 
-  .map-frame {
-    height: calc(100dvh - 98px);
-    min-height: 380px;
-    margin: 0;
-    border-radius: 22px 22px 0 0;
-  }
-
   .map-controls {
-    top: 14px;
-    left: 14px;
+    top: calc(max(16px, env(safe-area-inset-top)) + 76px);
+    left: 16px;
     gap: 11px;
   }
 
   .map-count {
-    top: 14px;
-    right: 14px;
+    top: calc(max(16px, env(safe-area-inset-top)) + 76px);
+    right: 16px;
   }
 
   .peek-card {
@@ -535,7 +568,7 @@ h1 {
     right: 0;
     bottom: 0;
     width: 100%;
-    max-height: clamp(180px, calc(100dvh - 380px), 460px);
+    max-height: min(50dvh, calc(100dvh - max(16px, env(safe-area-inset-top)) - 210px));
     padding: 12px 20px max(20px, env(safe-area-inset-bottom));
     border-radius: 24px 24px 0 0;
   }
