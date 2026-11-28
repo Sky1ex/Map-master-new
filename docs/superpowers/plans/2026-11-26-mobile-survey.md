@@ -4,9 +4,9 @@
 
 **Goal:** Мобильная панель вакансий и единственный подтверждённый ответ участника в Google Таблице.
 
-**Architecture:** React хранит участника и pending/confirmed состояние локально. Same-origin serverless endpoint пересылает проверенный ответ в Apps Script, который атомарно записывает первый выбор. Предложение Vercel требует подтверждения до реализации серверного адаптера.
+**Architecture:** React хранит участника и pending/confirmed состояние локально. По уточнению пользователя собственного сервера нет: простой POST напрямую в Apps Script и read-only JSONP-проверка подтверждения. Скрипт атомарно записывает первый ответ под ScriptLock.
 
-**Tech Stack:** React 19, TypeScript, CSS, Vitest/jsdom, Google Apps Script; предварительно Vercel Functions.
+**Tech Stack:** React 19, TypeScript, CSS, Vitest/jsdom, Google Apps Script, статический хостинг.
 
 **Spec:** docs/superpowers/specs/2026-11-26-mobile-survey-design.md
 
@@ -41,11 +41,11 @@
 - [ ] Реализовать нижнюю панель с aria-expanded, вертикальными карточками; детали и список взаимоисключающие. Встроить форму имени, состояние отправки/ошибки/подтверждения; при pending блокировать другой выбор и повторять исходный. После подтверждения восстановить выбранный город, вакансию и транспорт. Учесть панель в MapViewport и вернуть атрибуцию карты.
 - [ ] Проверить тесты, build; вручную проверить 320/390/700/1280 px, landscape, клавиатуру и доступность кнопок.
 
-### Task 3: Приём ответа и Google Sheets
-**Files:** Create api/submit.ts, api/submit.test.ts, google-apps-script/Code.gs, google-apps-script/Code.test.ts, .env.example, docs/google-sheets-setup.md; при необходимости обновить package.json/lock и dev proxy.
-**Interfaces:** POST /api/submit получает participantId, name, vacancyId, mode; возвращает { ok: true, choice: ConfirmedChoice } либо типизированную ошибку. APPS_SCRIPT_URL и APPS_SCRIPT_SECRET доступны только серверу. Script Properties: SPREADSHEET_ID и SUBMISSION_SECRET.
-- [ ] Написать тесты недопустимых методов/полей/размера, неизвестной вакансии, таймаута upstream и поддельного успеха. Для Apps Script использовать VM/mocks таблицы и LockService: повтор ID, конфликт выбора, две конкурентные записи, формула в имени, неверный секрет.
+### Task 3: Приём ответа и Google Sheets — без собственного сервера
+**Files:** Create src/survey-api.ts, src/survey-api.test.ts, google-apps-script/Code.gs, google-apps-script/Code.test.ts, .env.example, docs/google-sheets-setup.md; обновить README и исключения локальных env.
+**Interfaces:** submitChoice(endpoint, participant, choice): Promise<Receipt>; readReceipt(endpoint, participantId): Promise<Receipt | null>. Простой POST отправляет participantId/name/vacancyId/mode. doGet action=status возвращает JSONP { ok: true, receipt: Receipt | null }, без имени. Script Properties: SPREADSHEET_ID. Публичный VITE_GOOGLE_SCRIPT_URL подставляется при сборке.
+- [ ] Написать тесты валидации endpoint, opaque POST без ложного успеха, потерянного ответа, таймаута/очистки callback, неправильного ID в подтверждении. VM/mocks Google API: первый ответ побеждает, повтор не добавляет строку, недоступная блокировка не допускает запись, формула в имени, некорректные поля, отсутствие имени в статусе, недоверенный callback и согласованность каталога.
 - [ ] Запустить тесты и проверить ожидаемые падения.
-- [ ] Реализовать endpoint с каноническими данными из каталога, Apps Script с блокировкой и неизменяемым ответом, фиксацией времени сервером; секрет проверять до доступа к таблице. Не использовать no-cors.
-- [ ] Написать инструкцию создания закрытой таблицы, Script Properties, deployment, настройки server env и локального/production same-origin маршрута; перечислить квоты, публичность endpoint и ограничение уникальности браузером. Реальный endpoint по умолчанию не настроен, UI сообщает об этом без ложного успеха.
+- [ ] Реализовать транспорт, Apps Script с проверкой полей и каноническим каталогом, ScriptLock, временем Google и защитой от формул. Не считать no-cors ответ подтверждением. Не публиковать скрипт автоматически.
+- [ ] Написать инструкцию закрытой таблицы, Script Properties, анонимного Apps Script deployment, настройки env при сборке. Описать CORS/JSONP, квоты, публичность endpoint и ограничение уникальности браузером.
 - [ ] Прогнать npm test, npm run build, npm run lint. Отдельно отметить исходные падения RouteDetails, если сохранились. Проверка реальной записи и дубля — после разрешения и развёртывания пользователем.

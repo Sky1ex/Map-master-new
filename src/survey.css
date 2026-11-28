@@ -1,0 +1,131 @@
+/* Survey controls sit above the map; map attribution remains below the dock. */
+.vacancy-list {
+  position: absolute;
+  z-index: 500;
+  top: calc(max(16px, env(safe-area-inset-top)) + 150px);
+  left: 20px;
+  width: 350px;
+  max-width: calc(100% - 40px);
+  max-height: calc(100dvh - 210px - env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dce5eb;
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: 0 8px 32px #173b5924;
+}
+.vacancy-list-toggle {
+  min-height: 82px;
+  padding: 18px 20px;
+  color: #173b59;
+  border-radius: 0;
+  text-align: left;
+}
+.vacancy-list-heading { display: grid; gap: 5px; }
+.vacancy-list-heading strong { font-size: 18px; letter-spacing: -.04em; }
+.vacancy-list-heading > span { color: #617b8b; font-size: 12px; font-weight: 500; }
+.vacancy-list-chevron {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #edf3f7;
+  font-size: 23px;
+}
+.vacancy-list-content { width: 100%; padding: 0 12px 12px; }
+.vacancy-list-city { padding: 4px 8px 12px; font-size: 12px; font-weight: 600; }
+.vacancy-list-content li + li { margin-top: 10px; }
+.vacancy-list-item { gap: 8px; padding: 16px; border-radius: 16px; border-color: #dce5eb; }
+.vacancy-list-position { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.vacancy-list-position strong { color: #173b59; font-size: 16px; line-height: 1.35; }
+.vacancy-list-position > span { color: #3478f6; font-size: 19px; }
+.vacancy-list-item > span { font-size: 12px; }
+.vacancy-list-item > b { margin-top: 4px; color: #173b59; font-size: 17px; }
+.vacancy-list-commute { display: flex; flex-wrap: wrap; gap: 8px 14px; padding-top: 7px; }
+.vacancy-list-commute > span { font-size: 12px; font-weight: 500; }
+.city-switcher { width: 100%; }
+.city-tab { min-height: 44px; }
+.city-tab:disabled, .mode-button:disabled { cursor: default; }
+.city-tab:disabled:not(.city-tab--active), .mode-button:disabled:not(.mode-button--active) { opacity: .55; }
+.icon-button { width: 44px; height: 44px; }
+.sheet-heading h2 { letter-spacing: -.04em; }
+.vacancy-sheet { scrollbar-gutter: stable; }
+.vacancy-sheet .company-row div { min-width: 0; overflow-wrap: anywhere; }
+.vacancy-sheet .company-row strong { font-size: 14px; }
+.vacancy-sheet .company-row div span, .description-details { font-size: 13px; }
+.choice-action { position: sticky; bottom: -25px; margin: 20px -25px -25px; padding: 16px 25px 25px; background: #fff; border-top: 1px solid #e2eaf0; }
+.choice-note { color: #617b8b; font-size: 12px; line-height: 1.6; }
+.choice-action .primary-button { margin-top: 12px; font-size: 14px; }
+.primary-button:disabled { cursor: wait; opacity: .65; }
+.survey-error { margin-top: 12px; padding: 12px; border-radius: 10px; background: #fff1ed; color: #9a301d; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+
+.survey-entry {
+  height: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  display: flex;
+  align-items: safe center;
+  justify-content: center;
+  padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+  background: #edf3f7;
+}
+.survey-welcome { width: min(100%, 440px); padding: 36px; border-radius: 28px; background: #fff; }
+.welcome-map { display: flex; align-items: center; height: 64px; margin-bottom: 28px; }
+.welcome-home, .welcome-work { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 18px; font-size: 31px; background: #eaf1ff; color: #3478f6; }
+.welcome-work { color: #fff; background: #173b59; }
+.welcome-path { flex: 1; max-width: 110px; border-top: 3px dashed #9bb7ca; margin: 0 12px; }
+.welcome-brand { margin-bottom: 10px; color: #617b8b; font-size: 14px; font-weight: 700; }
+.survey-welcome h1 { margin: 0; font-size: clamp(30px, 8vw, 40px); line-height: 1.15; letter-spacing: -.055em; }
+.welcome-description { margin-top: 20px; color: #617b8b; font-size: 15px; line-height: 1.7; }
+.survey-welcome form { margin-top: 28px; }
+.survey-welcome label { display: block; margin-bottom: 10px; font-size: 14px; font-weight: 700; }
+.survey-welcome input { width: 100%; min-height: 54px; padding: 12px 14px; border: 1px solid #b6c8d5; border-radius: 12px; background: #fff; color: #173b59; font: inherit; font-size: 16px; }
+.survey-welcome input:focus-visible { outline: 3px solid #3478f6; outline-offset: 3px; }
+.survey-welcome .primary-button { min-height: 54px; font-size: 14px; }
+.survey-privacy { margin-top: 20px; color: #617b8b; font-size: 12px; line-height: 1.7; }
+.survey-result h2 { margin: 18px 0 12px; font-size: 25px; letter-spacing: -.04em; }
+.result-check { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #e1f2e9; color: #256c49; font-size: 27px; }
+.result-thanks, .result-note { color: #617b8b; font-size: 14px; line-height: 1.7; }
+.result-vacancy { margin: 22px 0; padding: 18px 0; display: grid; gap: 8px; border-top: 1px solid #e2eaf0; border-bottom: 1px solid #e2eaf0; }
+.result-vacancy h3 { margin: 0; font-size: 19px; }
+.result-vacancy p { font-size: 13px; color: #617b8b; }
+.result-vacancy strong { padding: 4px 0; font-size: 18px; }
+
+@media (max-width: 700px) {
+  .city-bar { padding: 8px; }
+  .city-switcher { gap: 2px; }
+  .map-controls { top: calc(max(16px, env(safe-area-inset-top)) + 76px); }
+  .vacancy-list {
+    top: auto;
+    left: 12px;
+    right: 12px;
+    bottom: max(26px, calc(env(safe-area-inset-bottom) + 14px));
+    width: auto;
+    max-width: none;
+    max-height: min(70dvh, calc(100dvh - 155px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
+  }
+  .vacancy-list-toggle { min-height: 84px; }
+  .vacancy-list--open .vacancy-list-toggle { min-height: 76px; }
+  .vacancy-list-content { padding-bottom: 14px; }
+  .vacancy-sheet {
+    right: 0;
+    bottom: max(22px, env(safe-area-inset-bottom));
+    width: 100%;
+    max-height: min(64dvh, calc(100dvh - 155px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
+    padding: 12px 20px 20px;
+    border-radius: 24px 24px 0 0;
+  }
+  .sheet-grabber { margin-bottom: 14px; }
+  .choice-action { bottom: -20px; margin: 20px -20px -20px; padding: 14px 20px 20px; }
+  .choice-action .primary-button { min-height: 50px; }
+  .survey-welcome { padding: 26px 22px; border-radius: 22px; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .survey-entry { display: block; }
+  .survey-welcome { margin: 0 auto; }
+  .vacancy-sheet { top: auto; right: 12px; bottom: max(22px, env(safe-area-inset-bottom)); width: min(390px, 55%); max-height: calc(100dvh - 110px); }
+  .map-controls { display: none; }
+  .vacancy-list { top: auto; bottom: max(24px, env(safe-area-inset-bottom)); max-height: calc(100dvh - 110px); width: min(350px, 55%); }
+}

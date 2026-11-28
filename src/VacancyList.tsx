@@ -1,5 +1,7 @@
 import { useId } from 'react';
 import type { Vacancy } from './data';
+import { routes } from './data';
+import { getRouteForMode } from './data/selectors';
 
 interface VacancyListProps {
   cityName: string;
@@ -19,7 +21,7 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
       ? 'вакансии' : 'вакансий';
 
   return (
-    <section className="map-count vacancy-list" aria-label={`Вакансии: ${cityName}`}>
+    <section className={`vacancy-list${open ? ' vacancy-list--open' : ''}`} aria-label={`Вакансии: ${cityName}`}>
       <button
         type="button"
         className="vacancy-list-toggle"
@@ -27,8 +29,8 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
         aria-controls={listId}
         onClick={onToggle}
       >
-        <span>{count} {word} в городе</span>
-        <span className="vacancy-list-chevron" aria-hidden="true">{open ? '▴' : '▾'}</span>
+        <span className="vacancy-list-heading"><strong>Вакансии рядом</strong><span>{count} {word} в городе</span></span>
+        <span className="vacancy-list-chevron" aria-hidden="true">{open ? '⌄' : '⌃'}</span>
       </button>
       <div id={listId} className="vacancy-list-content" hidden={!open}>
         <p className="vacancy-list-city">{cityName}</p>
@@ -42,9 +44,13 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
                   aria-pressed={vacancy.id === selectedVacancyId}
                   onClick={() => onSelect(vacancy)}
                 >
-                  <strong>{vacancy.title}</strong>
+                  <span className="vacancy-list-position"><strong>{vacancy.title}</strong><span aria-hidden="true">↗</span></span>
                   <span>{vacancy.company}</span>
                   <b>{vacancy.salary}</b>
+                  <span className="vacancy-list-commute">
+                    {getRouteForMode(routes, vacancy.id, 'car') && <span>Авто ≈ {getRouteForMode(routes, vacancy.id, 'car')!.durationMinutes} мин</span>}
+                    {getRouteForMode(routes, vacancy.id, 'bus') && <span>Автобус ≈ {getRouteForMode(routes, vacancy.id, 'bus')!.durationMinutes} мин</span>}
+                  </span>
                 </button>
               </li>
             ))}

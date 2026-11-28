@@ -1,27 +1,21 @@
 import { useEffect, useMemo, useState } from 'react';
-import {
-	Marker,
-	MapContainer,
-	Polyline,
-	TileLayer,
-	Tooltip,
-	useMap,
-} from 'react-leaflet';
+import { Marker, MapContainer, Polyline, TileLayer, Tooltip, useMap } from 'react-leaflet';
 import type { City, Coordinates, TransportMode, Vacancy } from './data';
 import { cities, locations, routes, vacancies } from './data';
 import { getCityVacancies, getRouteForMode } from './data/selectors';
 import { RouteDetails } from './RouteDetails';
 import { VacancyList } from './VacancyList';
 import { selectedVacancyPin, userPin, vacancyPin } from './map-icons';
+import { SurveyEntry, SurveyResult } from './SurveyPanels';
+import { useSurvey } from './useSurvey';
 
 const modeCopy: Record<TransportMode, { label: string; icon: string }> = {
 	car: { label: 'Автомобиль', icon: '↗' },
 	bus: { label: 'Автобус', icon: '▣' },
 };
 
-function MapViewport({ center, zoom, route }: { center: Coordinates; zoom: number; route?: Coordinates[] }) {
+function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; zoom: number; route?: Coordinates[]; panelKey: string }) {
 	const map = useMap();
-
 	useEffect(() => {
 		const update = () => {
 			map.invalidateSize({ pan: false });
@@ -40,28 +34,22 @@ function MapViewport({ center, zoom, route }: { center: Coordinates; zoom: numbe
 		};
 		const observer = new ResizeObserver(update);
 		observer.observe(map.getContainer());
-		const sheet = document.querySelector('.vacancy-sheet');
-		if (sheet) observer.observe(sheet);
+		const panel = document.querySelector('.vacancy-sheet, .vacancy-list');
+		if (panel) observer.observe(panel);
 		const toolbar = document.querySelector('.city-bar');
 		if (toolbar) observer.observe(toolbar);
 		update();
 		return () => observer.disconnect();
-	}, [center, route, map, zoom]);
-
+	}, [center, route, map, zoom, panelKey]);
 	return null;
 }
 
-function CitySwitcher({ selectedCityId, onChange }: { selectedCityId: string; onChange: (city: City) => void }) {
+function CitySwitcher({ selectedCityId, onChange, disabled }: { selectedCityId: string; onChange: (city: City) => void; disabled: boolean }) {
 	return (
-		<div className="city-switcher" role="tablist" aria-label="Выберите город">
+		<div className="city-switcher" role="group" aria-label="Выберите город">
 			{cities.map((city) => (
-				<button
-					key={city.id}
-					className={city.id === selectedCityId ? 'city-tab city-tab--active' : 'city-tab'}
-					onClick={() => onChange(city)}
-					role="tab"
-					aria-selected={city.id === selectedCityId}
-				>
+				<button key={city.id} className={city.id === selectedCityId ? 'city-tab city-tab--active' : 'city-tab'}
+					onClick={() => onChange(city)} disabled={disabled} aria-pressed={city.id === selectedCityId}>
 					{city.name}
 				</button>
 			))}
@@ -69,16 +57,11 @@ function CitySwitcher({ selectedCityId, onChange }: { selectedCityId: string; on
 	);
 }
 
-function VacancyMarker({ vacancy, selected, onClick }: { vacancy: Vacancy; selected: boolean; onClick: () => void }) {
+function VacancyMarker({ vacancy, selected, onClick, disabled }: { vacancy: Vacancy; selected: boolean; onClick: () => void; disabled: boolean }) {
 	return (
-		<Marker
-			position={vacancy.coordinates}
-			icon={selected ? selectedVacancyPin : vacancyPin}
-			zIndexOffset={selected ? 200 : 0}
-			title={vacancy.title}
-			alt={`Вакансия: ${vacancy.title}`}
-			eventHandlers={{ click: onClick }}
-		>
+		<Marker position={vacancy.coordinates} icon={selected ? selectedVacancyPin : vacancyPin}
+			zIndexOffset={selected ? 200 : 0} title={vacancy.title} alt={`Вакансия: ${vacancy.title}`}
+			keyboard={!disabled} interactive={!disabled} eventHandlers={disabled ? {} : { click: onClick }}>
 			<Tooltip direction="top">{vacancy.title}</Tooltip>
 		</Marker>
 	);
@@ -86,159 +69,115 @@ function VacancyMarker({ vacancy, selected, onClick }: { vacancy: Vacancy; selec
 
 function UserMarker({ coordinates }: { coordinates: Coordinates }) {
 	return (
-		<Marker position={coordinates} icon={userPin} title="Вы здесь" alt="Ваше местоположение" zIndexOffset={100}>
-			<Tooltip direction="top">Вы здесь</Tooltip>
+		<Marker position={coordinates} icon={userPin} title="Демо-точка отправления" alt="Демо-точка отправления" zIndexOffset={100}>
+			<Tooltip direction="top">Демо-точка отправления</Tooltip>
 		</Marker>
 	);
 }
 
-function RouteLegend({ mode, route }: { mode: TransportMode; route?: ReturnType<typeof getRouteForMode> }) {
-	if (!route) return null;
-	return (
-		<div className={`route-summary route-summary--${mode}`}>
-			<span className="route-line" aria-hidden="true" />
-			<span>{modeCopy[mode].label}</span>
-			<strong>{route.durationMinutes} мин</strong>
-			{route.distanceKm && <small>{route.distanceKm.toFixed(1)} км</small>}
-		</div>
-	);
-}
-
-function VacancySheet({
-	vacancy,
-	mode,
-	onModeChange,
-	onClose,
-}: {
-	vacancy: Vacancy;
-	mode: TransportMode;
-	onModeChange: (mode: TransportMode) => void;
-	onClose: () => void;
+function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, busy, error }: {
+	vacancy: Vacancy; mode: TransportMode; onModeChange: (mode: TransportMode) => void;
+	onClose: () => void; onSubmit: () => void; locked: boolean; busy: boolean; error: string;
 }) {
 	const route = getRouteForMode(routes, vacancy.id, mode);
-
 	return (
 		<section className="vacancy-sheet" aria-label="Подробности вакансии">
 			<div className="sheet-grabber" aria-hidden="true" />
 			<div className="sheet-heading">
-				<div>
-					<span className="eyebrow">Открытая позиция</span>
-					<h2>{vacancy.title}</h2>
-				</div>
-				<button className="icon-button" onClick={onClose} aria-label="Закрыть карточку вакансии">×</button>
+				<div><span className="eyebrow">{locked ? 'Ваш выбор' : 'Открытая позиция'}</span><h2 tabIndex={-1}>{vacancy.title}</h2></div>
+				{!locked && <button className="icon-button" onClick={onClose} aria-label="Вернуться к списку вакансий">×</button>}
 			</div>
-
 			<div className="company-row">
-				<span className="company-mark">{vacancy.company.slice(0, 1)}</span>
-				<div>
-					<strong>{vacancy.company}</strong>
-					<span>{vacancy.address}</span>
-				</div>
+				<span className="company-mark" aria-hidden="true">{vacancy.company.slice(0, 1)}</span>
+				<div><strong>{vacancy.company}</strong><span>{vacancy.address}</span></div>
 			</div>
-
-			<div className="salary-row">
-				<strong>{vacancy.salary}</strong>
-				<span>{vacancy.experience}</span>
-			</div>
-
+			<div className="salary-row"><strong>{vacancy.salary}</strong><span>{vacancy.experience}</span></div>
 			<div className="route-block">
 				<div className="section-label">Как добраться</div>
-				<div className="mode-switch" role="tablist" aria-label="Вид транспорта">
+				<div className="mode-switch" role="group" aria-label="Вид транспорта">
 					{(['car', 'bus'] as TransportMode[]).map((item) => (
-						<button
-							key={item}
-							className={mode === item ? 'mode-button mode-button--active' : 'mode-button'}
-							onClick={() => onModeChange(item)}
-							role="tab"
-							aria-selected={mode === item}
-						>
-							<span>{modeCopy[item].icon}</span>{modeCopy[item].label}
+						<button key={item} className={mode === item ? 'mode-button mode-button--active' : 'mode-button'}
+							onClick={() => onModeChange(item)} aria-pressed={mode === item} disabled={locked}>
+							<span aria-hidden="true">{modeCopy[item].icon}</span>{modeCopy[item].label}
 						</button>
 					))}
 				</div>
 				{route && <RouteDetails route={route} />}
 			</div>
-
 			<details className="description-details">
-				<summary>О вакансии</summary>
-				<p>{vacancy.description}</p>
+				<summary>О вакансии</summary><p>{vacancy.description}</p>
 				<ul>{vacancy.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
 			</details>
-
-			<button className="primary-button" onClick={() => window.alert('Отклик доступен в полной версии демо')}>Выбрать</button>
+			<div className="choice-action">
+				<p className="choice-note">{locked ? 'Выбор сохранён на телефоне. Ожидаем подтверждение записи в таблице.' : 'Можно выбрать только одну вакансию. После отправки изменить ответ нельзя.'}</p>
+				{error && <p className="survey-error" role="alert">{error}</p>}
+				<button className="primary-button choice-submit" onClick={onSubmit} disabled={busy || !route} aria-busy={busy}>
+					{busy ? 'Проверяем запись…' : locked ? 'Проверить запись' : 'Выбрать вакансию'}
+				</button>
+			</div>
 		</section>
 	);
 }
 
 export function App() {
-	const [selectedCity, setSelectedCity] = useState(cities[0]);
-	const [selectedVacancy, setSelectedVacancy] = useState<Vacancy | null>(null);
+	const survey = useSurvey();
+	const [browsingCity, setBrowsingCity] = useState(cities[0]);
+	const [browsingVacancy, setBrowsingVacancy] = useState<Vacancy | null>(null);
 	const [mode, setMode] = useState<TransportMode>('car');
 	const [vacancyListOpen, setVacancyListOpen] = useState(false);
-
+	const locked = !!survey.state?.choice;
+	const lockedVacancy = survey.state?.choice ? vacancies.find((vacancy) => vacancy.id === survey.state!.choice!.vacancyId)! : null;
+	const selectedVacancy = lockedVacancy ?? browsingVacancy;
+	const selectedCity = lockedVacancy ? cities.find((city) => city.id === lockedVacancy.cityId)! : browsingCity;
+	const selectedMode = survey.state?.choice?.mode ?? mode;
 	const userLocation = locations.find((location) => location.cityId === selectedCity.id)!;
 	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
-	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, mode) : undefined;
+	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, selectedMode) : undefined;
+
+	const closeVacancy = () => { if (!locked) { setBrowsingVacancy(null); setVacancyListOpen(true); } };
+	useEffect(() => {
+		if (selectedVacancy) document.querySelector<HTMLElement>('.vacancy-sheet h2')?.focus({ preventScroll: true });
+	}, [selectedVacancy?.id, survey.state?.receipt]);
+	useEffect(() => {
+		if (!selectedVacancy || locked) return;
+		const onKey = (event: KeyboardEvent) => {
+			if (event.key === 'Escape') { setBrowsingVacancy(null); setVacancyListOpen(true); }
+		};
+		window.addEventListener('keydown', onKey);
+		return () => window.removeEventListener('keydown', onKey);
+	}, [selectedVacancy, locked]);
+
+	if (survey.fatal) return <main className="survey-entry"><section className="survey-welcome"><h1>Не удалось открыть опрос</h1><p className="survey-error" role="alert">{survey.fatal}</p></section></main>;
+	if (!survey.state) return <SurveyEntry onSubmit={survey.enter} error={survey.error} />;
 
 	const selectCity = (city: City) => {
-		setSelectedCity(city);
-		setSelectedVacancy(null);
-		setMode('car');
+		if (locked) return;
+		setBrowsingCity(city); setBrowsingVacancy(null); setMode('car');
 	};
-
 	const selectVacancy = (vacancy: Vacancy) => {
-		setSelectedVacancy(vacancy);
-		setMode('car');
-		setVacancyListOpen(false);
+		if (locked) return;
+		setBrowsingVacancy(vacancy); setMode('car'); setVacancyListOpen(false);
 	};
-
 	return (
-		<main className="app-shell">
-
-			<section className="city-bar">
-				<CitySwitcher selectedCityId={selectedCity.id} onChange={selectCity} />
-			</section>
-
+		<main className={`app-shell${selectedVacancy ? ' app-shell--details' : ''}`}>
+			<section className="city-bar"><CitySwitcher selectedCityId={selectedCity.id} onChange={selectCity} disabled={locked} /></section>
 			<section className="map-frame" aria-label={`Карта вакансий: ${selectedCity.name}`}>
 				<MapContainer center={selectedCity.center} zoom={selectedCity.defaultZoom} zoomControl={false} className="map" attributionControl={false}>
-					<TileLayer
-						attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-						url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
-					/>
-					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={selectedRoute?.geometry} />
+					<TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
+					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={selectedRoute?.geometry}
+						panelKey={`${!!selectedVacancy}-${vacancyListOpen}-${!!survey.state.receipt}`} />
 					<UserMarker coordinates={userLocation.coordinates} />
-					{cityVacancies.map((vacancy) => (
-						<VacancyMarker
-							key={vacancy.id}
-							vacancy={vacancy}
-							selected={vacancy.id === selectedVacancy?.id}
-							onClick={() => selectVacancy(vacancy)}
-						/>
-					))}
-					{selectedRoute && (
-						<Polyline
-							positions={selectedRoute.geometry}
-							pathOptions={{ color: mode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }}
-						/>
-					)}
+					{cityVacancies.map((vacancy) => <VacancyMarker key={vacancy.id} vacancy={vacancy} selected={vacancy.id === selectedVacancy?.id} disabled={locked} onClick={() => selectVacancy(vacancy)} />)}
+					{selectedRoute && <Polyline positions={selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
 				</MapContainer>
-				<div className="map-controls" aria-hidden="true">
-					<span className="map-key"><i className="key-user" />Вы здесь</span>
-					<span className="map-key"><i className="key-vacancy" />Вакансия</span>
-				</div>
-				<VacancyList
-						cityName={selectedCity.name}
-						vacancies={cityVacancies}
-						selectedVacancyId={selectedVacancy?.id}
-						open={vacancyListOpen}
-						onToggle={() => setVacancyListOpen((open) => !open)}
-						onSelect={selectVacancy}
-					/>
+				<div className="map-controls" aria-hidden="true"><span className="map-key"><i className="key-user" />Старт (демо)</span><span className="map-key"><i className="key-vacancy" />Вакансия</span></div>
+				{!selectedVacancy && <VacancyList cityName={selectedCity.name} vacancies={cityVacancies} selectedVacancyId={undefined} open={vacancyListOpen}
+					onToggle={() => setVacancyListOpen((open) => !open)} onSelect={selectVacancy} />}
 			</section>
-
-			{selectedVacancy && (
-				<VacancySheet vacancy={selectedVacancy} mode={mode} onModeChange={setMode} onClose={() => setSelectedVacancy(null)} />
-			)}
+			{selectedVacancy && (survey.state.receipt
+				? <SurveyResult state={survey.state} vacancy={selectedVacancy} cityName={selectedCity.name} route={selectedRoute} />
+				: <VacancySheet key={selectedVacancy.id} vacancy={selectedVacancy} mode={selectedMode} onModeChange={setMode} onClose={closeVacancy}
+					locked={locked} busy={survey.busy} error={survey.error} onSubmit={() => void survey.submit({ vacancyId: selectedVacancy.id, mode: selectedMode })} />)}
 		</main>
 	);
 }
