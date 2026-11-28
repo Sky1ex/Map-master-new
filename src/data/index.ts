@@ -41,6 +41,7 @@ export interface Route {
   distanceKm?: number;
   summary: string;
   geometry: Coordinates[];
+  geometrySegments?: Coordinates[][];
   stops?: string[];
   busRef?: string;
   durationNote: string;

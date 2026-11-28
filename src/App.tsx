@@ -144,6 +144,7 @@ export function App() {
 	const userLocation = locations.find((location) => location.cityId === selectedCity.id);
 	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
 	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, selectedMode) : undefined;
+	const routeBoundsPoints = useMemo(() => selectedRoute?.geometrySegments?.flat() ?? selectedRoute?.geometry, [selectedRoute]);
 
 	const closeVacancy = () => { if (!locked) setBrowsingVacancy(null); };
 	useEffect(() => {
@@ -175,11 +176,11 @@ export function App() {
 			<section className="map-frame" aria-label={`Карта вакансий: ${selectedCity.name}`}>
 				<MapContainer center={selectedCity.center} zoom={selectedCity.defaultZoom} zoomControl={false} className="map" attributionControl={false}>
 					<TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={selectedRoute?.geometry}
+					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={routeBoundsPoints}
 						panelKey={`${!!selectedVacancy}-${vacancyListOpen}-${!!survey.state.receipt}`} />
 					{userLocation && <UserMarker coordinates={userLocation.coordinates} />}
 					{cityVacancies.map((vacancy) => <VacancyMarker key={vacancy.id} vacancy={vacancy} selected={vacancy.id === selectedVacancy?.id} disabled={locked} onClick={() => selectVacancy(vacancy)} />)}
-					{selectedRoute && selectedRoute.geometry.length > 0 && <Polyline positions={selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
+					{selectedRoute && !!routeBoundsPoints?.length && <Polyline positions={selectedRoute.geometrySegments ?? selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
 				</MapContainer>
 				<div className="map-controls" aria-hidden="true">{userLocation && <span className="map-key"><i className="key-user" />Старт (демо)</span>}<span className="map-key"><i className="key-vacancy" />Вакансия</span></div>
 				{!selectedVacancy && <VacancyList cityName={selectedCity.name} vacancies={cityVacancies} selectedVacancyId={undefined} open={vacancyListOpen}
