@@ -9,7 +9,7 @@ let locked: boolean;
 let canLock: boolean;
 let api: { doPost: (event: unknown) => { text: string }; doGet: (event: unknown) => { text: string }; setupSurvey: () => void };
 function post(overrides = {}) {
-  return JSON.parse(api.doPost({ parameter: { payload: JSON.stringify({ participantId, name: 'Анна', vacancyId: 'kirov-vacancy-1', mode: 'bus', ...overrides }) } }).text);
+  return JSON.parse(api.doPost({ parameter: { payload: JSON.stringify({ participantId, name: 'Анна', vacancyId: 'kirov-offer-1', mode: 'bus', ...overrides }) } }).text);
 }
 function status(id = participantId, callback = 'surveyReceipt_abc') {
   return api.doGet({ parameter: { action: 'status', participantId: id, callback } }).text;
@@ -37,14 +37,14 @@ describe('Google Apps Script sheet receiver', () => {
     const result = post({ company: 'Injected company', durationMinutes: 999 });
     expect(result.ok).toBe(true);
     expect(rows).toHaveLength(2);
-    expect(rows[1].slice(1)).toEqual(["'Анна", 'Киров', 'kirov-vacancy-1', 'Frontend-разработчик', 'Технологии Севера', 'Автобус', 10, 1.04, participantId]);
+    expect(rows[1].slice(1)).toEqual(["'Анна", 'Киров', 'kirov-offer-1', 'Ваша специальность', 'Демо-работодатель', 'Автобус', '', '', participantId]);
     expect(locked).toBe(false);
     expect(result.receipt.participantId).toBe(participantId);
     expect(result.receipt.recordedAt).toMatch(/^\d{4}-\d{2}-\d{2}T/);
   });
   it('returns the first choice for repeated requests, even if the later choice differs', () => {
     const first = post();
-    const second = post({ vacancyId: 'moscow-vacancy-2', mode: 'car', name: 'Другое имя' });
+    const second = post({ vacancyId: 'kirovo-chepetsk-offer-2', mode: 'car', name: 'Другое имя' });
     expect(second.receipt).toEqual(first.receipt);
     expect(rows).toHaveLength(2);
   });
@@ -69,9 +69,9 @@ describe('Google Apps Script sheet receiver', () => {
     const response = status();
     expect(response).toMatch(/^surveyReceipt_abc\(/);
     expect(response).not.toContain('Анна');
-    expect(response).not.toContain('Технологии');
+    expect(response).not.toContain('Демо-работодатель');
     const body = JSON.parse(response.slice('surveyReceipt_abc('.length, -2));
-    expect(body.receipt.vacancyId).toBe('kirov-vacancy-1');
+    expect(body.receipt.vacancyId).toBe('kirov-offer-1');
     expect(rows).toHaveLength(2);
   });
   it('does not reveal anyone else’s receipt for a missing identifier', () => {
@@ -86,14 +86,17 @@ describe('Google Apps Script sheet receiver', () => {
   });
   it('keeps the server catalog aligned with every frontend vacancy and mode', () => {
     for (const [index, vacancy] of vacancies.entries()) {
-      for (const [modeIndex, mode] of ['car', 'bus'].entries()) {
+      const available = routes.filter((item) => item.vacancyId === vacancy.id);
+      const modes = available.length ? available.map(({ mode }) => mode) : [null];
+      for (const [modeIndex, mode] of modes.entries()) {
         const id = `c6b0c9d1-7709-4e10-9875-${String(index * 2 + modeIndex).padStart(12, '0')}`;
         const result = post({ participantId: id, vacancyId: vacancy.id, mode });
         expect(result.ok).toBe(true);
         const row = rows[rows.length - 1];
-        const route = routes.find((item) => item.vacancyId === vacancy.id && item.mode === mode)!;
+        const route = available.find((item) => item.mode === mode);
         expect(row.slice(2, 6)).toEqual([cities.find((city) => city.id === vacancy.cityId)!.name, vacancy.id, vacancy.title, vacancy.company]);
-        expect(row.slice(7, 9)).toEqual([route.durationMinutes, route.distanceKm]);
+        expect(row.slice(7, 9)).toEqual([route?.durationMinutes ?? '', route?.distanceKm ?? '']);
+        expect(JSON.parse(status(id).slice('surveyReceipt_abc('.length, -2)).receipt.mode).toBe(mode);
       }
     }
   });

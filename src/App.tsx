@@ -80,6 +80,7 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 	onClose: () => void; onSubmit: () => void; locked: boolean; busy: boolean; error: string;
 }) {
 	const route = getRouteForMode(routes, vacancy.id, mode);
+	const availableModes = (['car', 'bus'] as const).filter((transport) => getRouteForMode(routes, vacancy.id, transport));
 	return (
 		<section className="vacancy-sheet" aria-label="Подробности вакансии">
 			<div className="sheet-grabber" aria-hidden="true" />
@@ -89,13 +90,13 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 			</div>
 			<div className="company-row">
 				<span className="company-mark" aria-hidden="true">{vacancy.company.slice(0, 1)}</span>
-				<div><strong>{vacancy.company}</strong><span>{vacancy.address}</span></div>
+				<div><strong>{vacancy.variant}</strong><span>{vacancy.address}</span><span>{vacancy.schedule}</span></div>
 			</div>
 			<div className="salary-row"><strong>{vacancy.salary}</strong><span>{vacancy.experience}</span></div>
-			<div className="route-block">
+			{availableModes.length > 0 && <div className="route-block">
 				<div className="section-label">Как добраться</div>
 				<div className="mode-switch" role="group" aria-label="Вид транспорта">
-					{(['car', 'bus'] as TransportMode[]).map((item) => (
+					{availableModes.map((item) => (
 						<button key={item} className={mode === item ? 'mode-button mode-button--active' : 'mode-button'}
 							onClick={() => onModeChange(item)} aria-pressed={mode === item} disabled={locked}>
 							<span aria-hidden="true">{modeCopy[item].icon}</span>{modeCopy[item].label}
@@ -103,7 +104,7 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 					))}
 				</div>
 				{route && <RouteDetails route={route} />}
-			</div>
+			</div>}
 			<details className="description-details">
 				<summary>О вакансии</summary><p>{vacancy.description}</p>
 				<ul>{vacancy.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
@@ -111,7 +112,7 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 			<div className="choice-action">
 				<p className="choice-note">{locked ? 'Выбор сохранён на телефоне. Ожидаем подтверждение записи в таблице.' : 'Можно выбрать только одну вакансию. После отправки изменить ответ нельзя.'}</p>
 				{error && <p className="survey-error" role="alert">{error}</p>}
-				<button className="primary-button choice-submit" onClick={onSubmit} disabled={busy || !route} aria-busy={busy}>
+				<button className="primary-button choice-submit" onClick={onSubmit} disabled={busy} aria-busy={busy}>
 					{busy ? 'Проверяем запись…' : locked ? 'Проверить запись' : 'Выбрать вакансию'}
 				</button>
 			</div>
@@ -130,7 +131,7 @@ export function App() {
 	const selectedVacancy = lockedVacancy ?? browsingVacancy;
 	const selectedCity = lockedVacancy ? cities.find((city) => city.id === lockedVacancy.cityId)! : browsingCity;
 	const selectedMode = survey.state?.choice?.mode ?? mode;
-	const userLocation = locations.find((location) => location.cityId === selectedCity.id)!;
+	const userLocation = locations.find((location) => location.cityId === selectedCity.id);
 	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
 	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, selectedMode) : undefined;
 
@@ -166,18 +167,18 @@ export function App() {
 					<TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
 					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={selectedRoute?.geometry}
 						panelKey={`${!!selectedVacancy}-${vacancyListOpen}-${!!survey.state.receipt}`} />
-					<UserMarker coordinates={userLocation.coordinates} />
+					{userLocation && <UserMarker coordinates={userLocation.coordinates} />}
 					{cityVacancies.map((vacancy) => <VacancyMarker key={vacancy.id} vacancy={vacancy} selected={vacancy.id === selectedVacancy?.id} disabled={locked} onClick={() => selectVacancy(vacancy)} />)}
-					{selectedRoute && <Polyline positions={selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
+					{selectedRoute && selectedRoute.geometry.length > 0 && <Polyline positions={selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
 				</MapContainer>
-				<div className="map-controls" aria-hidden="true"><span className="map-key"><i className="key-user" />Старт (демо)</span><span className="map-key"><i className="key-vacancy" />Вакансия</span></div>
+				<div className="map-controls" aria-hidden="true">{userLocation && <span className="map-key"><i className="key-user" />Старт (демо)</span>}<span className="map-key"><i className="key-vacancy" />Вакансия</span></div>
 				{!selectedVacancy && <VacancyList cityName={selectedCity.name} vacancies={cityVacancies} selectedVacancyId={undefined} open={vacancyListOpen}
 					onToggle={() => setVacancyListOpen((open) => !open)} onSelect={selectVacancy} />}
 			</section>
 			{selectedVacancy && (survey.state.receipt
 				? <SurveyResult state={survey.state} vacancy={selectedVacancy} cityName={selectedCity.name} route={selectedRoute} />
 				: <VacancySheet key={selectedVacancy.id} vacancy={selectedVacancy} mode={selectedMode} onModeChange={setMode} onClose={closeVacancy}
-					locked={locked} busy={survey.busy} error={survey.error} onSubmit={() => void survey.submit({ vacancyId: selectedVacancy.id, mode: selectedMode })} />)}
+					locked={locked} busy={survey.busy} error={survey.error} onSubmit={() => void survey.submit({ vacancyId: selectedVacancy.id, mode: selectedRoute?.mode ?? null })} />)}
 		</main>
 	);
 }

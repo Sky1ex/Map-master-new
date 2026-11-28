@@ -4,7 +4,7 @@ import { submitChoice, readReceipt, validateEndpoint } from './survey-api';
 
 const endpoint = 'https://script.google.com/macros/s/example/exec';
 const participant = { id: 'c6b0c9d1-7709-4e10-9875-e832689c920a', name: 'Анна' };
-const choice = { vacancyId: 'kirov-vacancy-1', mode: 'bus' as const };
+const choice = { vacancyId: 'kirov-offer-1', mode: 'bus' as const };
 const receipt = { participantId: participant.id, ...choice, recordedAt: '2026-11-26T10:00:00Z' };
 
 function respond(value: unknown) {

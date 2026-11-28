@@ -33,8 +33,8 @@ export function SurveyResult({ state, vacancy, cityName, route }: { state: Surve
       <h2 id="result-title">Ваш выбор записан</h2>
       <p className="result-thanks">{state.participant.name}, спасибо за участие в опросе!</p>
       <div className="result-vacancy">
-        <h3>{vacancy.title}</h3><p>{vacancy.company}</p><strong>{vacancy.salary}</strong><p>{cityName}</p>
-        {route && <p>{route.mode === 'car' ? 'Автомобиль' : 'Автобус'}: ≈ {route.durationMinutes} мин{route.distanceKm !== undefined && ` · ${route.distanceKm.toFixed(1)} км`}</p>}
+        <h3>{vacancy.title}</h3><p>{vacancy.variant}</p><strong>{vacancy.salary}</strong><p>{cityName}</p>
+        {route && <p>{route.durationMinutes === undefined ? route.summary : `${route.mode === 'car' ? 'Автомобиль' : 'Автобус'}: ≈ ${route.durationMinutes} мин`}{route.distanceKm !== undefined && ` · ${route.distanceKm.toFixed(1)} км`}</p>}
       </div>
       <p className="result-note">Ответ сохранён. Выбрать другую вакансию или изменить ответ нельзя. Эту страницу можно закрыть.</p>
     </section>

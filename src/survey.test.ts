@@ -7,7 +7,7 @@ function memoryStorage() {
 }
 const participant = { id: 'c6b0c9d1-7709-4e10-9875-e832689c920a', name: 'Анна' };
 const draft = { version: 1 as const, participant };
-const choice = { vacancyId: 'kirov-vacancy-1', mode: 'bus' as const };
+const choice = { vacancyId: 'kirov-offer-1', mode: 'bus' as const };
 
 describe('survey persistence', () => {
   it('normalizes the participant name and creates an unguessable identity', () => {
@@ -30,7 +30,7 @@ describe('survey persistence', () => {
     const storage = memoryStorage();
     saveSurvey(storage, draft);
     lockChoice(storage, draft, choice);
-    const result = lockChoice(storage, draft, { vacancyId: 'moscow-vacancy-2', mode: 'car' });
+    const result = lockChoice(storage, draft, { vacancyId: 'kirovo-chepetsk-offer-2', mode: 'car' });
     expect(result.choice).toEqual(choice);
   });
   it('only persists a confirmed choice with a valid receipt for the participant', () => {
@@ -44,8 +44,8 @@ describe('survey persistence', () => {
   it('uses the authoritative saved choice when another tab won the race', () => {
     const storage = memoryStorage();
     saveSurvey(storage, { ...draft, choice });
-    const receipt = { participantId: participant.id, vacancyId: 'moscow-vacancy-2', mode: 'car' as const, recordedAt: '2026-11-26T10:00:00.000Z' };
-    expect(confirmChoice(storage, { ...draft, choice }, receipt).choice).toEqual({ vacancyId: 'moscow-vacancy-2', mode: 'car' });
+    const receipt = { participantId: participant.id, vacancyId: 'kirovo-chepetsk-offer-2', mode: 'car' as const, recordedAt: '2026-11-26T10:00:00.000Z' };
+    expect(confirmChoice(storage, { ...draft, choice }, receipt).choice).toEqual({ vacancyId: 'kirovo-chepetsk-offer-2', mode: 'car' });
   });
   it.each(['not json', '{"version":9}', JSON.stringify({ ...draft, choice: { vacancyId: 'missing', mode: 'bus' } }), JSON.stringify({ ...draft, receipt: {} })])('does not silently reset corrupt state', (raw) => {
     const storage = memoryStorage();

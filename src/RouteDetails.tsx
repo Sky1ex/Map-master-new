@@ -5,8 +5,8 @@ export function RouteDetails({ route }: { route: Route }) {
 		<>
 			<div className="route-detail">
 				<div>
-					<strong>{`≈ ${route.durationMinutes} мин`} · {route.distanceKm?.toFixed(1)} км</strong>
-					<span>{route.summary}</span>
+					<strong>{route.durationMinutes === undefined ? route.summary : `≈ ${route.durationMinutes} мин${route.distanceKm === undefined ? '' : ` · ${route.distanceKm.toFixed(1)} км`}`}</strong>
+					{route.durationMinutes !== undefined && <span>{route.summary}</span>}
 				</div>
 				<span className={`route-dot route-dot--${route.mode}`} aria-hidden="true" />
 			</div>
@@ -17,10 +17,9 @@ export function RouteDetails({ route }: { route: Route }) {
 				</details>
 			)}
 			<p className="demo-notice">
-				{/* Геометрия: <a href={route.source.url} target="_blank" rel="noreferrer">{route.source.name}</a>.
-				{' '}Снимок: {route.source.fetchedAt.slice(0, 10)}. © OpenStreetMap contributors, ODbL.
-				{' '}Точки демо-офисов заданы у остановок; пеший подход к реальному зданию не рассчитывается.
-				{route.mode === 'car' && ' Начало и конец автопути привязаны к дороге и могут отличаться от маркеров (до 60 м).'} */}
+				{route.durationNote}{' '}
+				Источник: <a href={route.source.url} target="_blank" rel="noreferrer">{route.source.name}</a>.
+				{' '}Снимок: {route.source.fetchedAt.slice(0, 10)}. {route.source.attribution}.
 			</p>
 		</>
 	);

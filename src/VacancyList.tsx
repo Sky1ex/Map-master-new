@@ -45,12 +45,14 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
                   onClick={() => onSelect(vacancy)}
                 >
                   <span className="vacancy-list-position"><strong>{vacancy.title}</strong><span aria-hidden="true">↗</span></span>
-                  <span>{vacancy.company}</span>
+                  <span>{vacancy.variant}</span>
                   <b>{vacancy.salary}</b>
-                  <span className="vacancy-list-commute">
-                    {getRouteForMode(routes, vacancy.id, 'car') && <span>Авто ≈ {getRouteForMode(routes, vacancy.id, 'car')!.durationMinutes} мин</span>}
-                    {getRouteForMode(routes, vacancy.id, 'bus') && <span>Автобус ≈ {getRouteForMode(routes, vacancy.id, 'bus')!.durationMinutes} мин</span>}
-                  </span>
+                  {routes.some((route) => route.vacancyId === vacancy.id) && <span className="vacancy-list-commute">
+                    {(['car', 'bus'] as const).map((mode) => {
+                      const route = getRouteForMode(routes, vacancy.id, mode);
+                      return route && <span key={mode}>{route.durationMinutes === undefined ? `Автобус №${route.busRef}` : `${mode === 'car' ? 'Авто' : 'Автобус'} ≈ ${route.durationMinutes} мин`}{route.distanceKm !== undefined && ` · ${route.distanceKm.toFixed(1)} км`}</span>;
+                    })}
+                  </span>}
                 </button>
               </li>
             ))}

@@ -1,8 +1,8 @@
-import { vacancies, type TransportMode } from './data';
+import { vacancies, routes, type TransportMode } from './data';
 
-export const SURVEY_KEY = 'rabota-ryadom.survey.v1';
+export const SURVEY_KEY = 'rabota-ryadom.survey.catalog-2';
 export interface Participant { id: string; name: string }
-export interface Choice { vacancyId: string; mode: TransportMode }
+export interface Choice { vacancyId: string; mode: TransportMode | null }
 export interface Receipt extends Choice { participantId: string; recordedAt: string }
 export interface SurveyState { version: 1; participant: Participant; choice?: Choice; receipt?: Receipt }
 type StoragePort = Pick<Storage, 'getItem' | 'setItem'>;
@@ -22,8 +22,9 @@ export function createParticipant(name: string): Participant {
 }
 
 export function isChoice(value: unknown): value is Choice {
-  return isRecord(value) && vacancies.some((vacancy) => vacancy.id === value.vacancyId)
-    && (value.mode === 'car' || value.mode === 'bus');
+  if (!isRecord(value) || !vacancies.some((vacancy) => vacancy.id === value.vacancyId)) return false;
+  const available = routes.filter((route) => route.vacancyId === value.vacancyId);
+  return available.length ? available.some((route) => route.mode === value.mode) : value.mode === null;
 }
 
 export function isReceipt(value: unknown, participantId: string): value is Receipt {

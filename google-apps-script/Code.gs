@@ -2,17 +2,24 @@
 const SHEET_NAME = 'Ответы';
 const HEADERS = ['Дата и время (UTC)', 'Имя', 'Город', 'ID вакансии', 'Вакансия', 'Компания', 'Транспорт', 'Время в пути, мин', 'Расстояние, км', 'ID участника'];
 const UUID_RE = /^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i;
-const POSITIONS = [
-  ['Frontend-разработчик', 'Технологии Севера'],
-  ['Менеджер проектов', 'Городские решения'],
-  ['Дизайнер интерфейсов', 'Новая среда'],
-];
-// [car minutes, car km, bus minutes, bus km]; keep aligned with street-routes.json.
+// [car minutes, car km, bus minutes, bus km]; tested against the site catalog.
 const CITY_DATA = {
-  kirov: { name: 'Киров', routes: [[2, 1.04, 10, 1.04], [3, 1.95, 13, 1.92], [4, 2.8, 17, 2.86]] },
-  moscow: { name: 'Москва', routes: [[2, 1.12, 10, 1.12], [4, 2.02, 14, 2.02], [5, 2.82, 17, 2.81]] },
-  kazan: { name: 'Казань', routes: [[2, 1.18, 11, 1.18], [4, 2.18, 15, 2.18], [5, 2.63, 16, 2.62]] },
+  kirov: { name: 'Киров', routes: [[3, 1.32, '', ''], [6, 3.95, '', ''], [5, 4.46, '', ''], [8, 5.42, '', '']] },
+  'kirovo-chepetsk': { name: 'Кирово-Чепецк', routes: [[47, 44.99, '', ''], [48, 45.79, '', ''], [46, 43.58, '', '']] },
+  pechora: { name: 'Печора', routes: [null, null, null] },
 };
+
+function offer_(id, mode) {
+  const match = typeof id === 'string' && /^(kirov|kirovo-chepetsk|pechora)-offer-([1-4])$/.exec(id);
+  if (!match) return null;
+  const city = CITY_DATA[match[1]];
+  const metrics = city.routes[Number(match[2]) - 1];
+  if (metrics === undefined) return null;
+  if (metrics === null) return mode === null ? { city: city.name, travel: ['', '', ''] } : null;
+  if (mode === 'car') return { city: city.name, travel: ['Автомобиль', metrics[0], metrics[1]] };
+  if (mode === 'bus' && metrics.length === 4) return { city: city.name, travel: ['Автобус', metrics[2], metrics[3]] };
+  return null;
+}
 
 function spreadsheet_() {
   const id = PropertiesService.getScriptProperties().getProperty('SPREADSHEET_ID');
@@ -47,7 +54,7 @@ function receiptFor_(sheet, participantId) {
   if (!row) return null;
   const recordedAt = new Date(row[0]).toISOString();
   const mode = row[6] === 'Автомобиль' ? 'car' : row[6] === 'Автобус' ? 'bus' : null;
-  if (!mode || !/^(kirov|moscow|kazan)-vacancy-[123]$/.test(row[3])) throw new Error('Invalid saved response.');
+  if (!offer_(row[3], mode) || (mode === null && row[6] !== '')) throw new Error('Invalid saved response.');
   return { participantId: participantId, vacancyId: row[3], mode: mode, recordedAt: recordedAt };
 }
 
@@ -58,8 +65,7 @@ function parseSubmission_(event) {
   if (!value || typeof value !== 'object' || typeof value.participantId !== 'string' || !UUID_RE.test(value.participantId)
     || typeof value.name !== 'string' || !value.name.trim() || value.name.trim().length > 80
     || /[\u0000-\u001f\u007f]/.test(value.name)
-    || typeof value.vacancyId !== 'string' || !/^(kirov|moscow|kazan)-vacancy-[123]$/.test(value.vacancyId)
-    || (value.mode !== 'car' && value.mode !== 'bus')) throw new Error('Invalid submission.');
+    || !offer_(value.vacancyId, value.mode)) throw new Error('Invalid submission.');
   return { participantId: value.participantId, name: value.name.trim(), vacancyId: value.vacancyId, mode: value.mode };
 }
 
@@ -75,16 +81,11 @@ function doPost(event) {
     const existing = receiptFor_(sheet, data.participantId);
     // The first answer wins, including a different answer racing from another tab.
     if (existing) return json_({ ok: true, receipt: existing });
-    const parts = data.vacancyId.split('-vacancy-');
-    const index = Number(parts[1]) - 1;
-    const city = CITY_DATA[parts[0]];
-    const position = POSITIONS[index];
-    const metrics = city.routes[index];
-    const offset = data.mode === 'car' ? 0 : 2;
+    const offer = offer_(data.vacancyId, data.mode);
     const recordedAt = new Date().toISOString();
     // Prefix untrusted text so Google Sheets cannot evaluate a name as a formula.
-    sheet.appendRow([recordedAt, "'" + data.name, city.name, data.vacancyId, position[0], position[1],
-      data.mode === 'car' ? 'Автомобиль' : 'Автобус', metrics[offset], metrics[offset + 1], data.participantId]);
+    sheet.appendRow([recordedAt, "'" + data.name, offer.city, data.vacancyId, 'Ваша специальность', 'Демо-работодатель',
+      ...offer.travel, data.participantId]);
     SpreadsheetApp.flush();
     return json_({ ok: true, receipt: { participantId: data.participantId, vacancyId: data.vacancyId, mode: data.mode, recordedAt: recordedAt } });
   } catch (error) {

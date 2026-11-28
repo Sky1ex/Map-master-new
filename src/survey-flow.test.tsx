@@ -19,7 +19,7 @@ let root: Root;
 let container: HTMLDivElement;
 const id = 'c6b0c9d1-7709-4e10-9875-e832689c920a';
 const draft = { version: 1, participant: { id, name: 'Анна' } };
-const choice = { vacancyId: 'kirov-vacancy-1', mode: 'car' };
+const choice = { vacancyId: 'kirov-offer-1', mode: 'car' };
 function render() { act(() => root.render(createElement(App))); }
 function click(selector: string) { act(() => container.querySelector<HTMLButtonElement>(selector)!.click()); }
 function setName(value: string) {
@@ -109,14 +109,14 @@ describe('mobile survey flow', () => {
     expect(container.textContent).toContain('Ваш выбор записан');
   });
   it('restores a final response without allowing a second choice or name entry', () => {
-    const finalChoice = { vacancyId: 'moscow-vacancy-2', mode: 'bus' };
+    const finalChoice = { vacancyId: 'kirovo-chepetsk-offer-2', mode: 'car' };
     localStorage.setItem(SURVEY_KEY, JSON.stringify({ ...draft, choice: finalChoice,
       receipt: { participantId: id, ...finalChoice, recordedAt: '2026-11-26T10:00:00Z' } }));
     render();
     expect(container.textContent).toContain('Ваш выбор записан');
-    expect(container.querySelector('.survey-result')!.textContent).toContain('Менеджер проектов');
-    expect(container.querySelector('.survey-result')!.textContent).toContain('Москва');
-    expect(container.querySelector('.survey-result')!.textContent).toContain('Автобус');
+    expect(container.querySelector('.survey-result')!.textContent).toContain('Выше оплата, обычный график');
+    expect(container.querySelector('.survey-result')!.textContent).toContain('Кирово-Чепецк');
+    expect(container.querySelector('.survey-result')!.textContent).toContain('Автомобиль');
     expect(container.querySelector('form')).toBeNull();
     expect(container.querySelector('.choice-submit')).toBeNull();
   });
