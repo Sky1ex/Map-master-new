@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
+import { SheetHandle } from './SheetHandle';
 import { Marker, MapContainer, Polyline, TileLayer, Tooltip, useMap } from 'react-leaflet';
 import type { City, Coordinates, TransportMode, Vacancy } from './data';
 import { cities, locations, routes, vacancies } from './data';
@@ -18,10 +19,12 @@ function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; z
 	const map = useMap();
 	useEffect(() => {
 		const update = () => {
+			const mapElement = map.getContainer();
+			if (getComputedStyle(mapElement).visibility === 'hidden') return;
 			map.invalidateSize({ pan: false });
 			if (route?.length) {
-				const mobile = window.matchMedia('(max-width: 700px)').matches;
-				const mapRect = map.getContainer().getBoundingClientRect();
+				const mobile = window.matchMedia('(max-width: 700px), (max-height: 500px) and (orientation: landscape) and (pointer: coarse)').matches;
+				const mapRect = mapElement.getBoundingClientRect();
 				const sheet = document.querySelector('.vacancy-sheet')?.getBoundingClientRect();
 				const bottom = mobile && sheet ? Math.max(40, mapRect.bottom - sheet.top + 16) : 35;
 				const right = !mobile && sheet ? Math.max(35, mapRect.right - sheet.left + 20) : 25;
@@ -81,40 +84,47 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 }) {
 	const route = getRouteForMode(routes, vacancy.id, mode);
 	const availableModes = (['car', 'bus'] as const).filter((transport) => getRouteForMode(routes, vacancy.id, transport));
+	const [full, setFull] = useState(false);
+	const bodyId = useId();
 	return (
-		<section className="vacancy-sheet" aria-label="Подробности вакансии">
-			<div className="sheet-grabber" aria-hidden="true" />
-			<div className="sheet-heading">
-				<div><span className="eyebrow">{locked ? 'Ваш выбор' : 'Открытая позиция'}</span><h2 tabIndex={-1}>{vacancy.title}</h2></div>
-				{!locked && <button className="icon-button" onClick={onClose} aria-label="Вернуться к списку вакансий">×</button>}
-			</div>
-			<div className="company-row">
-				<span className="company-mark" aria-hidden="true">{vacancy.company.slice(0, 1)}</span>
-				<div><strong>{vacancy.variant}</strong><span>{vacancy.address}</span><span>{vacancy.schedule}</span></div>
-			</div>
-			<div className="salary-row"><strong>{vacancy.salary}</strong><span>{vacancy.experience}</span></div>
-			{availableModes.length > 0 && <div className="route-block">
-				<div className="section-label">Как добраться</div>
-				<div className="mode-switch" role="group" aria-label="Вид транспорта">
-					{availableModes.map((item) => (
-						<button key={item} className={mode === item ? 'mode-button mode-button--active' : 'mode-button'}
-							onClick={() => onModeChange(item)} aria-pressed={mode === item} disabled={locked}>
-							<span aria-hidden="true">{modeCopy[item].icon}</span>{modeCopy[item].label}
-						</button>
-					))}
+		<section className={`vacancy-sheet vacancy-sheet--interactive${full ? ' mobile-sheet--full' : ''}`} aria-label="Подробности вакансии"
+			onKeyDown={(event) => {
+				if (full && event.key === 'Escape') { event.stopPropagation(); setFull(false); }
+			}}>
+			<SheetHandle full={full} onChange={setFull} controls={bodyId} />
+			<div className="vacancy-sheet-body" id={bodyId}>
+				<div className="sheet-heading">
+					<div><span className="eyebrow">{locked ? 'Ваш выбор' : 'Открытая позиция'}</span><h2 tabIndex={-1}>{vacancy.title}</h2></div>
+					{!locked && <button className="icon-button" onClick={onClose} aria-label="Вернуться к списку вакансий">×</button>}
 				</div>
-				{route && <RouteDetails route={route} />}
-			</div>}
-			<details className="description-details">
-				<summary>О вакансии</summary><p>{vacancy.description}</p>
-				<ul>{vacancy.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
-			</details>
-			<div className="choice-action">
-				<p className="choice-note">{locked ? 'Выбор сохранён на телефоне. Ожидаем подтверждение записи в таблице.' : 'Можно выбрать только одну вакансию. После отправки изменить ответ нельзя.'}</p>
-				{error && <p className="survey-error" role="alert">{error}</p>}
-				<button className="primary-button choice-submit" onClick={onSubmit} disabled={busy} aria-busy={busy}>
-					{busy ? 'Проверяем запись…' : locked ? 'Проверить запись' : 'Выбрать вакансию'}
-				</button>
+				<div className="company-row">
+					<span className="company-mark" aria-hidden="true">{vacancy.company.slice(0, 1)}</span>
+					<div><strong>{vacancy.variant}</strong><span>{vacancy.address}</span><span>{vacancy.schedule}</span></div>
+				</div>
+				<div className="salary-row"><strong>{vacancy.salary}</strong><span>{vacancy.experience}</span></div>
+				{availableModes.length > 0 && <div className="route-block">
+					<div className="section-label">Как добраться</div>
+					<div className="mode-switch" role="group" aria-label="Вид транспорта">
+						{availableModes.map((item) => (
+							<button key={item} className={mode === item ? 'mode-button mode-button--active' : 'mode-button'}
+								onClick={() => onModeChange(item)} aria-pressed={mode === item} disabled={locked}>
+								<span aria-hidden="true">{modeCopy[item].icon}</span>{modeCopy[item].label}
+							</button>
+						))}
+					</div>
+					{route && <RouteDetails route={route} />}
+				</div>}
+				<details className="description-details">
+					<summary>О вакансии</summary><p>{vacancy.description}</p>
+					<ul>{vacancy.requirements.map((item) => <li key={item}>{item}</li>)}</ul>
+				</details>
+				<div className="choice-action">
+					<p className="choice-note">{locked ? 'Выбор сохранён на телефоне. Ожидаем подтверждение записи в таблице.' : 'Можно выбрать только одну вакансию. После отправки изменить ответ нельзя.'}</p>
+					{error && <p className="survey-error" role="alert">{error}</p>}
+					<button className="primary-button choice-submit" onClick={onSubmit} disabled={busy} aria-busy={busy}>
+						{busy ? 'Проверяем запись…' : locked ? 'Проверить запись' : 'Выбрать вакансию'}
+					</button>
+				</div>
 			</div>
 		</section>
 	);
@@ -135,14 +145,14 @@ export function App() {
 	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
 	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, selectedMode) : undefined;
 
-	const closeVacancy = () => { if (!locked) { setBrowsingVacancy(null); setVacancyListOpen(true); } };
+	const closeVacancy = () => { if (!locked) setBrowsingVacancy(null); };
 	useEffect(() => {
 		if (selectedVacancy) document.querySelector<HTMLElement>('.vacancy-sheet h2')?.focus({ preventScroll: true });
 	}, [selectedVacancy?.id, survey.state?.receipt]);
 	useEffect(() => {
 		if (!selectedVacancy || locked) return;
 		const onKey = (event: KeyboardEvent) => {
-			if (event.key === 'Escape') { setBrowsingVacancy(null); setVacancyListOpen(true); }
+			if (event.key === 'Escape') setBrowsingVacancy(null);
 		};
 		window.addEventListener('keydown', onKey);
 		return () => window.removeEventListener('keydown', onKey);

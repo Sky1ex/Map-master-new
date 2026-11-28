@@ -1,4 +1,5 @@
 import { useId } from 'react';
+import { SheetHandle } from './SheetHandle';
 import type { Vacancy } from './data';
 import { routes } from './data';
 import { getRouteForMode } from './data/selectors';
@@ -21,7 +22,11 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
       ? 'вакансии' : 'вакансий';
 
   return (
-    <section className={`vacancy-list${open ? ' vacancy-list--open' : ''}`} aria-label={`Вакансии: ${cityName}`}>
+    <section className={`vacancy-list${open ? ' vacancy-list--open mobile-sheet--full' : ''}`} aria-label={`Вакансии: ${cityName}`}
+      onKeyDown={(event) => {
+        if (open && event.key === 'Escape') { event.stopPropagation(); onToggle(); }
+      }}>
+      <SheetHandle full={open} onChange={(nextOpen) => { if (nextOpen !== open) onToggle(); }} controls={listId} />
       <button
         type="button"
         className="vacancy-list-toggle"
@@ -30,7 +35,7 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
         onClick={onToggle}
       >
         <span className="vacancy-list-heading"><strong>Вакансии рядом</strong><span>{count} {word} в городе</span></span>
-        <span className="vacancy-list-chevron" aria-hidden="true">{open ? '⌄' : '⌃'}</span>
+        {/* <span className="vacancy-list-chevron" aria-hidden="true">{open ? '⌄' : '⌃'}</span> */}
       </button>
       <div id={listId} className="vacancy-list-content" hidden={!open}>
         <p className="vacancy-list-city">{cityName}</p>

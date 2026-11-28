@@ -78,6 +78,31 @@ describe('mobile survey flow', () => {
     expect(container.querySelector('.vacancy-sheet')).toBeNull();
     expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(false);
   });
+  it.each(['.vacancy-list', '.vacancy-sheet'])('expands %s by swipe and restores its previous height', (panel) => {
+    localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
+    render();
+    if (panel === '.vacancy-sheet') {
+      click('.vacancy-list-toggle');
+      click('.vacancy-list-item');
+    }
+    const grabber = container.querySelector<HTMLButtonElement>(`${panel} .sheet-handle`);
+    expect(grabber).not.toBeNull();
+    const swipe = (from: number, to: number) => act(() => {
+      const dispatch = (type: string, clientY: number) => grabber!.dispatchEvent(Object.assign(
+        new MouseEvent(type, { bubbles: true, clientY }), { pointerId: 1 },
+      ));
+      dispatch('pointerdown', from);
+      dispatch('pointerup', to);
+    });
+    swipe(260, 140);
+    expect(container.querySelector(`${panel}.mobile-sheet--full`)).not.toBeNull();
+    if (panel === '.vacancy-list') expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(false);
+    swipe(50, 150);
+    expect(container.querySelector(`${panel}.mobile-sheet--full`)).toBeNull();
+    if (panel === '.vacancy-list') expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(true);
+    click(`${panel} .sheet-handle`);
+    expect(container.querySelector(`${panel}.mobile-sheet--full`)).not.toBeNull();
+  });
   it('locks pending choice before posting, prevents double submit and confirms only after receipt', async () => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
     let posts = 0;

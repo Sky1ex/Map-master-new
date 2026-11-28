@@ -24,7 +24,7 @@
 }
 .vacancy-list-heading { display: grid; gap: 5px; }
 .vacancy-list-heading strong { font-size: 18px; letter-spacing: -.04em; }
-.vacancy-list-heading > span { color: #617b8b; font-size: 12px; font-weight: 500; }
+/* .vacancy-list-heading > span { color: #617b8b; font-size: 12px; font-weight: 500; } */
 .vacancy-list-chevron {
   display: grid;
   place-items: center;
@@ -93,39 +93,81 @@
 .result-vacancy p { font-size: 13px; color: #617b8b; }
 .result-vacancy strong { padding: 4px 0; font-size: 18px; }
 
-@media (max-width: 700px) {
-  .city-bar { padding: 8px; }
-  .city-switcher { gap: 2px; }
-  .map-controls { top: calc(max(16px, env(safe-area-inset-top)) + 76px); }
-  .vacancy-list {
-    top: auto;
-    left: 12px;
-    right: 12px;
-    bottom: max(26px, calc(env(safe-area-inset-bottom) + 14px));
-    width: auto;
-    max-width: none;
-    max-height: min(70dvh, calc(100dvh - 155px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
-  }
-  .vacancy-list-toggle { min-height: 84px; }
-  .vacancy-list--open .vacancy-list-toggle { min-height: 76px; }
-  .vacancy-list-content { padding-bottom: 14px; }
-  .vacancy-sheet {
-    right: 0;
-    bottom: max(22px, env(safe-area-inset-bottom));
-    width: 100%;
-    max-height: min(64dvh, calc(100dvh - 155px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
-    padding: 12px 20px 20px;
-    border-radius: 24px 24px 0 0;
-  }
-  .sheet-grabber { margin-bottom: 14px; }
-  .choice-action { bottom: -20px; margin: 20px -20px -20px; padding: 14px 20px 20px; }
-  .choice-action .primary-button { min-height: 50px; }
-  .survey-welcome { padding: 26px 22px; border-radius: 22px; }
-}
+.sheet-handle { display: none; }
+.vacancy-sheet-body { display: contents; }
+
 @media (max-height: 500px) and (orientation: landscape) {
   .survey-entry { display: block; }
   .survey-welcome { margin: 0 auto; }
-  .vacancy-sheet { top: auto; right: 12px; bottom: max(22px, env(safe-area-inset-bottom)); width: min(390px, 55%); max-height: calc(100dvh - 110px); }
+  .vacancy-sheet { top: auto; right: 12px; bottom: 0; width: min(390px, 55%); max-height: calc(100dvh - 110px); }
   .map-controls { display: none; }
-  .vacancy-list { top: auto; bottom: max(24px, env(safe-area-inset-bottom)); max-height: calc(100dvh - 110px); width: min(350px, 55%); }
+  .vacancy-list { top: auto; bottom: 0; max-height: calc(100dvh - 110px); width: min(350px, 55%); }
+}
+
+@media (max-width: 700px), (max-height: 500px) and (orientation: landscape) and (pointer: coarse) {
+  .city-bar { padding: 8px; }
+  .city-switcher { gap: 2px; }
+  .map-controls { top: calc(max(16px, env(safe-area-inset-top)) + 76px); }
+
+  .vacancy-list, .vacancy-sheet {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    border-radius: 24px 24px 0 0;
+    max-height: min(64dvh, calc(100dvh - 96px - env(safe-area-inset-top)));
+  }
+  .vacancy-list {
+    border: 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .vacancy-list button:not(.sheet-handle), .vacancy-sheet button:not(.sheet-handle) { touch-action: manipulation; }
+  .vacancy-list-toggle, .vacancy-list--open .vacancy-list-toggle { min-height: 56px; padding-top: 4px; }
+  .vacancy-list-content { padding-bottom: 14px; }
+  .vacancy-sheet { padding: 12px 20px max(20px, env(safe-area-inset-bottom, 0px)); }
+  .vacancy-sheet--interactive {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 0;
+    scrollbar-gutter: auto;
+  }
+  .vacancy-sheet-body {
+    display: block;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 20px;
+  }
+  .sheet-handle {
+    display: grid;
+    place-items: center;
+    flex: 0 0 44px;
+    align-self: stretch;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    touch-action: none;
+    cursor: ns-resize;
+  }
+  .sheet-handle:focus-visible { outline-offset: -4px; }
+  .sheet-handle span { width: 36px; height: 4px; border-radius: 4px; background: #a4b6c4; }
+  .choice-action {
+    bottom: 0;
+    margin: 20px -20px 0;
+    padding: 14px 20px max(20px, env(safe-area-inset-bottom, 0px));
+  }
+  .choice-action .primary-button { min-height: 50px; }
+  .survey-welcome { padding: 26px 22px; border-radius: 22px; }
+
+  .vacancy-list.mobile-sheet--full, .vacancy-sheet.mobile-sheet--full {
+    top: 0;
+    max-height: none;
+    border-radius: 0;
+    padding-top: env(safe-area-inset-top, 0px);
+    z-index: 700;
+  }
+  .mobile-sheet--full .vacancy-sheet-body, .mobile-sheet--full .vacancy-list-content { flex: 1; }
+  .app-shell:has(.mobile-sheet--full) :is(.map, .city-bar, .map-controls) { visibility: hidden; }
 }
