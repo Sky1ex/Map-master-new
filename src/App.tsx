@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { JSX, useEffect, useId, useMemo, useState } from 'react';
 import { SheetHandle } from './SheetHandle';
 import { Marker, MapContainer, Polyline, TileLayer, Tooltip, useMap } from 'react-leaflet';
 import type { City, Coordinates, TransportMode, Vacancy } from './data';
@@ -9,10 +9,11 @@ import { VacancyList } from './VacancyList';
 import { selectedVacancyPin, userPin, vacancyPin } from './map-icons';
 import { SurveyEntry, SurveyResult } from './SurveyPanels';
 import { useSurvey } from './useSurvey';
+import { Bus, Car } from 'lucide-react';
 
-const modeCopy: Record<TransportMode, { label: string; icon: string }> = {
-	car: { label: 'Автомобиль', icon: '↗' },
-	bus: { label: 'Автобус', icon: '▣' },
+const modeCopy: Record<TransportMode, { label: string; icon: JSX.Element }> = {
+	car: { label: 'Автомобиль', icon: <Car style={{placeContent: "center"}}/> },
+	bus: { label: 'Автобус', icon:  <Bus /> },
 };
 
 function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; zoom: number; route?: Coordinates[]; panelKey: string }) {

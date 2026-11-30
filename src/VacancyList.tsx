@@ -3,6 +3,7 @@ import { SheetHandle } from './SheetHandle';
 import type { Vacancy } from './data';
 import { routes } from './data';
 import { getRouteForMode } from './data/selectors';
+import { ArrowUpRight } from 'lucide-react';
 
 interface VacancyListProps {
   cityName: string;
@@ -49,7 +50,7 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
                   aria-pressed={vacancy.id === selectedVacancyId}
                   onClick={() => onSelect(vacancy)}
                 >
-                  <span className="vacancy-list-position"><strong>{vacancy.title}</strong><span aria-hidden="true">↗</span></span>
+                  <span className="vacancy-list-position"><strong>{vacancy.title}</strong><span aria-hidden="true"><ArrowUpRight /></span></span>
                   <span>{vacancy.variant}</span>
                   <b>{vacancy.salary}</b>
                   {routes.some((route) => route.vacancyId === vacancy.id) && <span className="vacancy-list-commute">
