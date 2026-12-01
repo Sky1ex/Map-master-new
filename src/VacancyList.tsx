@@ -3,7 +3,7 @@ import { SheetHandle } from './SheetHandle';
 import type { Vacancy } from './data';
 import { routes } from './data';
 import { getRouteForMode } from './data/selectors';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, ChevronDown } from 'lucide-react';
 
 interface VacancyListProps {
   cityName: string;
@@ -36,7 +36,7 @@ export function VacancyList({ cityName, vacancies, selectedVacancyId, open, onTo
         onClick={onToggle}
       >
         <span className="vacancy-list-heading"><strong>Вакансии рядом</strong><span>{count} {word} в городе</span></span>
-        {/* <span className="vacancy-list-chevron" aria-hidden="true">{open ? '⌄' : '⌃'}</span> */}
+        <ChevronDown className={`vacancy-list-chevron${open ? ' vacancy-list-chevron--open' : ''}`} aria-hidden="true" />
       </button>
       <div id={listId} className="vacancy-list-content" hidden={!open}>
         <p className="vacancy-list-city">{cityName}</p>

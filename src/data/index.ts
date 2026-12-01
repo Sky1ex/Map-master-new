@@ -88,7 +88,7 @@ const offers: [City, Coordinates, string, number, string, boolean?][] = [
 export const vacancies: Vacancy[] = cities.flatMap((city) => offers.filter(([offerCity]) => offerCity === city)
   .map(([, coordinates, variant, salary, schedule, hybrid], index): Vacancy => ({
       id: `${city.id}-offer-${index + 1}`, cityId: city.id, coordinates, variant,
-      title: 'Ваша специальность', company: 'Демо-работодатель', address: `${city.name}, демо-площадка №${index + 1}`,
+      title: `Вакансия ${index + 1}`, company: 'Демо-работодатель', address: `${city.name}, демо-площадка №${index + 1}`,
       salary: `${salary} 000 ₽ на руки`, schedule, employmentType: 'Полная занятость', experience: 'По вашей специальности',
       description: `Обязанности и уровень должности соответствуют вашей специальности и опыту. ${hybrid ? 'Три дня в офисе, два дня из дома.' : 'Работа на месте.'}`,
       requirements: ['Официальное оформление по ТК РФ', 'Полная занятость'],

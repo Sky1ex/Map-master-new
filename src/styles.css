@@ -486,6 +486,10 @@ h1 {
 }
 
 .mode-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
   flex: 1;
   min-height: 42px;
   border: 1px solid #e6edf1;
@@ -497,8 +501,11 @@ h1 {
 }
 
 .mode-button span {
-  margin-right: 7px;
-  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  line-height: 0;
 }
 
 .mode-button--active {

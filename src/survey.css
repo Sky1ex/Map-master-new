@@ -32,8 +32,14 @@
   height: 36px;
   border-radius: 50%;
   background: #edf3f7;
-  font-size: 23px;
+  font-size: 0;
 }
+.vacancy-list-chevron {
+  width: 22px;
+  height: 22px;
+  transition: transform .2s ease;
+}
+.vacancy-list-chevron--open { transform: rotate(180deg); }
 .vacancy-list-content { width: 100%; padding: 0 12px 12px; }
 .vacancy-list-city { padding: 4px 8px 12px; font-size: 12px; font-weight: 600; }
 .vacancy-list-content li + li { margin-top: 10px; }

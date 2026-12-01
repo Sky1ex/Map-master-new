@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { BriefcaseBusiness, UserRound } from 'lucide-react';
 import type { Route, Vacancy } from './data';
 import type { SurveyState } from './survey';
 
@@ -8,7 +9,7 @@ export function SurveyEntry({ onSubmit, error }: { onSubmit: (name: string) => v
   return (
     <main className="survey-entry">
       <section className="survey-welcome" aria-labelledby="welcome-title">
-        <div className="welcome-map" aria-hidden="true"><span className="welcome-home">⌂</span><span className="welcome-path" /><span className="welcome-work">▣</span></div>
+        <div className="welcome-map" aria-hidden="true"><span className="welcome-home"><UserRound /></span><span className="welcome-path" /><span className="welcome-work"><BriefcaseBusiness /></span></div>
         <p className="welcome-brand">Работа рядом</p>
         <h1 id="welcome-title">Какую работу<br />вы выберете?</h1>
         <p className="welcome-description">Посмотрите вакансии на карте, сравните условия и дорогу до работы. Выберите ту, которая подходит вам больше всего.</p>
