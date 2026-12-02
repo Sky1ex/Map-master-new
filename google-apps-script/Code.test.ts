@@ -5,6 +5,7 @@ import { cities, routes, vacancies } from '../src/data';
 
 const participantId = 'c6b0c9d1-7709-4e10-9875-e832689c920a';
 let rows: unknown[][];
+let notes: string[];
 let locked: boolean;
 let canLock: boolean;
 let api: { doPost: (event: unknown) => { text: string }; doGet: (event: unknown) => { text: string }; setupSurvey: () => void };
@@ -16,11 +17,18 @@ function status(id = participantId, callback = 'surveyReceipt_abc') {
 }
 
 beforeEach(() => {
-  rows = [['Дата', 'Имя', 'Город', 'ID вакансии', 'Вакансия', 'Компания', 'Транспорт', 'Минуты', 'Км', 'ID участника']];
+  rows = [['Имя пользователя', 'Город', 'Вакансия', 'Примерное время на автобусе, мин', 'Примерное время на автомобиле, мин']];
+  notes = [];
   locked = false; canLock = true;
   const sheet = {
     getDataRange: () => ({ getValues: () => rows.map((row) => [...row]) }),
     appendRow: (row: unknown[]) => { if (!locked) throw new Error('write outside lock'); rows.push(row); },
+    getRange: (row: number) => ({
+      getNotes: () => notes.slice(row - 2).map((note) => [note]),
+      setNote: (note: string) => { notes[row - 2] = note; },
+      setValues() {}, clearContent() {},
+    }),
+    getMaxColumns: () => 5,
     setFrozenRows() {}, getLastRow: () => rows.length,
   };
   const context = {
@@ -37,7 +45,7 @@ describe('Google Apps Script sheet receiver', () => {
     const result = post({ company: 'Injected company', durationMinutes: 999 });
     expect(result.ok).toBe(true);
     expect(rows).toHaveLength(2);
-    expect(rows[1].slice(1)).toEqual(["'Анна", 'Киров', 'kirov-offer-1', 'Ваша специальность', 'Демо-работодатель', 'Автобус', '', '', participantId]);
+    expect(rows[1]).toEqual(["'Анна", 'Киров', 'Вакансия 1', 20, 3]);
     expect(locked).toBe(false);
     expect(result.receipt.participantId).toBe(participantId);
     expect(result.receipt.recordedAt).toMatch(/^\d{4}-\d{2}-\d{2}T/);
@@ -62,7 +70,7 @@ describe('Google Apps Script sheet receiver', () => {
   });
   it.each(['=IMPORTXML("evil")', '+SUM(1,2)', '-10', '@SUM(1,2)'])('stores formula-like names as text %j', (name) => {
     expect(post({ name }).ok).toBe(true);
-    expect(rows[1][1]).toBe(`'${name}`);
+    expect(rows[1][0]).toBe(`'${name}`);
   });
   it('exposes a read-only receipt without name, company or other sheet rows', () => {
     post();
@@ -93,9 +101,10 @@ describe('Google Apps Script sheet receiver', () => {
         const result = post({ participantId: id, vacancyId: vacancy.id, mode });
         expect(result.ok).toBe(true);
         const row = rows[rows.length - 1];
-        const route = available.find((item) => item.mode === mode);
-        expect(row.slice(2, 6)).toEqual([cities.find((city) => city.id === vacancy.cityId)!.name, vacancy.id, vacancy.title, vacancy.company]);
-        expect(row.slice(7, 9)).toEqual([route?.durationMinutes ?? '', route?.distanceKm ?? '']);
+        const car = available.find((item) => item.mode === 'car');
+        const bus = available.find((item) => item.mode === 'bus');
+        expect(row).toEqual(["'Анна", cities.find((city) => city.id === vacancy.cityId)!.name, vacancy.title,
+          bus?.durationMinutes ?? '', car?.durationMinutes ?? '']);
         expect(JSON.parse(status(id).slice('surveyReceipt_abc('.length, -2)).receipt.mode).toBe(mode);
       }
     }

@@ -3,7 +3,7 @@ import { SheetHandle } from './SheetHandle';
 import { Marker, MapContainer, Polyline, TileLayer, Tooltip, useMap } from 'react-leaflet';
 import type { City, Coordinates, TransportMode, Vacancy } from './data';
 import { cities, locations, routes, vacancies } from './data';
-import { getCityVacancies, getRouteForMode } from './data/selectors';
+import { getRouteForMode } from './data/selectors';
 import { RouteDetails } from './RouteDetails';
 import { VacancyList } from './VacancyList';
 import { selectedVacancyPin, userPin, vacancyPin } from './map-icons';
@@ -11,12 +11,13 @@ import { SurveyEntry, SurveyResult } from './SurveyPanels';
 import { useSurvey } from './useSurvey';
 import { Bus, Car } from 'lucide-react';
 
-const modeCopy: Record<TransportMode, { label: string; icon: ReactNode }> = {
+	const allVacancyCoordinates: Coordinates[] = vacancies.map(({ coordinates }) => coordinates);
+	const modeCopy: Record<TransportMode, { label: string; icon: ReactNode }> = {
 	car: { label: 'Автомобиль', icon: <Car size={16} /> },
 	bus: { label: 'Автобус', icon: <Bus size={16} /> },
 };
 
-function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; zoom: number; route?: Coordinates[]; panelKey: string }) {
+function MapViewport({ center, zoom, route, vacancyPoints, maxVacancyZoom, panelKey }: { center: Coordinates; zoom: number; route?: Coordinates[]; vacancyPoints: Coordinates[]; maxVacancyZoom: number; panelKey: string }) {
 	const map = useMap();
 	useEffect(() => {
 		const update = () => {
@@ -33,7 +34,8 @@ function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; z
 				const top = Math.max(80, (toolbar?.bottom ?? mapRect.top) - mapRect.top + 65);
 				map.fitBounds(route, { paddingTopLeft: [35, top], paddingBottomRight: [right, bottom], maxZoom: 16, animate: false });
 			} else {
-				map.setView(center, zoom, { animate: false });
+				if (vacancyPoints.length) map.fitBounds(vacancyPoints, { padding: [36, 36], maxZoom: maxVacancyZoom, animate: false });
+					else map.setView(center, zoom, { animate: false });
 			}
 		};
 		const observer = new ResizeObserver(update);
@@ -44,7 +46,7 @@ function MapViewport({ center, zoom, route, panelKey }: { center: Coordinates; z
 		if (toolbar) observer.observe(toolbar);
 		update();
 		return () => observer.disconnect();
-	}, [center, route, map, zoom, panelKey]);
+	}, [center, route, vacancyPoints, maxVacancyZoom, map, zoom, panelKey]);
 	return null;
 }
 
@@ -85,14 +87,18 @@ function VacancySheet({ vacancy, mode, onModeChange, onClose, onSubmit, locked, 
 }) {
 	const route = getRouteForMode(routes, vacancy.id, mode);
 	const availableModes = (['car', 'bus'] as const).filter((transport) => getRouteForMode(routes, vacancy.id, transport));
-	const [full, setFull] = useState(false);
+	const [sheetState, setSheetState] = useState<'collapsed' | 'default' | 'full'>('default');
+		const isFull = sheetState === 'full';
 	const bodyId = useId();
 	return (
-		<section className={`vacancy-sheet vacancy-sheet--interactive${full ? ' mobile-sheet--full' : ''}`} aria-label="Подробности вакансии"
+		<section className={`vacancy-sheet vacancy-sheet--interactive vacancy-sheet--${sheetState}${isFull ? ' mobile-sheet--full' : ''}`} aria-label="Подробности вакансии"
 			onKeyDown={(event) => {
-				if (full && event.key === 'Escape') { event.stopPropagation(); setFull(false); }
+				if (event.key === 'Escape' && sheetState !== 'default') { event.stopPropagation(); setSheetState('default'); }
 			}}>
-			<SheetHandle full={full} onChange={setFull} controls={bodyId} />
+			<SheetHandle full={isFull} onChange={(up) => setSheetState((current) => {
+				if (up) return current === 'collapsed' ? 'default' : 'full';
+				return current === 'full' ? 'default' : 'collapsed';
+			})} controls={bodyId} />
 			<div className="vacancy-sheet-body" id={bodyId}>
 				<div className="sheet-heading">
 					<div><span className="eyebrow">{locked ? 'Ваш выбор' : 'Открытая позиция'}</span><h2 tabIndex={-1}>{vacancy.title}</h2></div>
@@ -137,13 +143,18 @@ export function App() {
 	const [browsingVacancy, setBrowsingVacancy] = useState<Vacancy | null>(null);
 	const [mode, setMode] = useState<TransportMode>('car');
 	const [vacancyListOpen, setVacancyListOpen] = useState(false);
+	const [mapScope, setMapScope] = useState<'all' | 'city'>('all');
 	const locked = !!survey.state?.choice;
 	const lockedVacancy = survey.state?.choice ? vacancies.find((vacancy) => vacancy.id === survey.state!.choice!.vacancyId)! : null;
 	const selectedVacancy = lockedVacancy ?? browsingVacancy;
 	const selectedCity = lockedVacancy ? cities.find((city) => city.id === lockedVacancy.cityId)! : browsingCity;
 	const selectedMode = survey.state?.choice?.mode ?? mode;
 	const userLocation = locations.find((location) => location.cityId === selectedCity.id);
-	const cityVacancies = useMemo(() => getCityVacancies(vacancies, selectedCity.id), [selectedCity.id]);
+	const cityVacancyCoordinates = useMemo(
+		() => vacancies.filter((vacancy) => vacancy.cityId === selectedCity.id).map(({ coordinates }) => coordinates),
+		[selectedCity.id],
+	);
+	const mapVacancyPoints = mapScope === 'city' ? cityVacancyCoordinates : allVacancyCoordinates;
 	const selectedRoute = selectedVacancy ? getRouteForMode(routes, selectedVacancy.id, selectedMode) : undefined;
 	const routeBoundsPoints = useMemo(() => selectedRoute?.geometrySegments?.flat() ?? selectedRoute?.geometry, [selectedRoute]);
 
@@ -165,7 +176,7 @@ export function App() {
 
 	const selectCity = (city: City) => {
 		if (locked) return;
-		setBrowsingCity(city); setBrowsingVacancy(null); setMode('car');
+		setBrowsingCity(city); setBrowsingVacancy(null); setMode('car'); setMapScope('city');
 	};
 	const selectVacancy = (vacancy: Vacancy) => {
 		if (locked) return;
@@ -177,14 +188,14 @@ export function App() {
 			<section className="map-frame" aria-label={`Карта вакансий: ${selectedCity.name}`}>
 				<MapContainer center={selectedCity.center} zoom={selectedCity.defaultZoom} zoomControl={false} className="map" attributionControl={false}>
 					<TileLayer attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={routeBoundsPoints}
+					<MapViewport center={selectedCity.center} zoom={selectedCity.defaultZoom} route={routeBoundsPoints} vacancyPoints={mapVacancyPoints} maxVacancyZoom={mapScope === 'city' ? selectedCity.defaultZoom : 6}
 						panelKey={`${!!selectedVacancy}-${vacancyListOpen}-${!!survey.state.receipt}`} />
 					{userLocation && <UserMarker coordinates={userLocation.coordinates} />}
-					{cityVacancies.map((vacancy) => <VacancyMarker key={vacancy.id} vacancy={vacancy} selected={vacancy.id === selectedVacancy?.id} disabled={locked} onClick={() => selectVacancy(vacancy)} />)}
+					{vacancies.map((vacancy) => <VacancyMarker key={vacancy.id} vacancy={vacancy} selected={vacancy.id === selectedVacancy?.id} disabled={locked} onClick={() => selectVacancy(vacancy)} />)}
 					{selectedRoute && !!routeBoundsPoints?.length && <Polyline positions={selectedRoute.geometrySegments ?? selectedRoute.geometry} pathOptions={{ color: selectedMode === 'car' ? '#3478f6' : '#f07167', weight: 6, opacity: 0.9, lineCap: 'round' }} />}
 				</MapContainer>
 				<div className="map-controls" aria-hidden="true">{userLocation && <span className="map-key"><i className="key-user" />Старт (демо)</span>}<span className="map-key"><i className="key-vacancy" />Вакансия</span></div>
-				{!selectedVacancy && <VacancyList cityName={selectedCity.name} vacancies={cityVacancies} selectedVacancyId={undefined} open={vacancyListOpen}
+				{!selectedVacancy && <VacancyList vacancies={vacancies} selectedVacancyId={undefined} open={vacancyListOpen}
 					onToggle={() => setVacancyListOpen((open) => !open)} onSelect={selectVacancy} />}
 			</section>
 			{selectedVacancy && (survey.state.receipt

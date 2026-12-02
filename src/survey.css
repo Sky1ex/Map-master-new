@@ -123,8 +123,13 @@
     max-height: min(64dvh, calc(100dvh - 96px - env(safe-area-inset-top)));
   }
   .vacancy-list {
+    height: 56px;
+    max-height: none;
     border: 0;
     padding-bottom: env(safe-area-inset-bottom, 0px);
+    overflow: hidden;
+    transition: height 300ms cubic-bezier(.2, .8, .2, 1), border-radius 300ms ease;
+    will-change: height;
   }
   .vacancy-list button:not(.sheet-handle), .vacancy-sheet button:not(.sheet-handle) { touch-action: manipulation; }
   .vacancy-list-toggle, .vacancy-list--open .vacancy-list-toggle { min-height: 56px; padding-top: 4px; }
@@ -133,9 +138,27 @@
   .vacancy-sheet--interactive {
     display: flex;
     flex-direction: column;
+    height: min(64dvh, calc(100dvh - 96px - env(safe-area-inset-top)));
+    max-height: none;
     overflow: hidden;
     padding: 0;
     scrollbar-gutter: auto;
+    transition: height 300ms cubic-bezier(.2, .8, .2, 1), border-radius 300ms ease;
+    will-change: height;
+  }
+  .vacancy-sheet--default { animation: vacancy-sheet-enter 300ms cubic-bezier(.2, .8, .2, 1); }
+  .vacancy-sheet--collapsed { height: 142px; }
+  .vacancy-sheet--collapsed .vacancy-sheet-body { overflow: hidden; }
+  .vacancy-sheet--collapsed :is(.eyebrow, .icon-button, .company-row, .route-block, .description-details, .choice-action, .salary-row span) { display: none; }
+  .vacancy-sheet--collapsed .salary-row { padding: 8px 0 0; border: 0; }
+  .vacancy-sheet--interactive.mobile-sheet--full { top: auto; height: 100dvh; }
+  @keyframes vacancy-sheet-enter {
+    from { transform: translateY(32px); opacity: .01; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .vacancy-sheet--interactive, .vacancy-list { transition: none; }
+    .vacancy-sheet--default { animation: none; }
   }
   .vacancy-sheet-body {
     display: block;
@@ -167,6 +190,7 @@
   .choice-action .primary-button { min-height: 50px; }
   .survey-welcome { padding: 26px 22px; border-radius: 22px; }
 
+  .vacancy-list.mobile-sheet--full { top: auto; height: 100dvh; }
   .vacancy-list.mobile-sheet--full, .vacancy-sheet.mobile-sheet--full {
     top: 0;
     max-height: none;
@@ -174,6 +198,7 @@
     padding-top: env(safe-area-inset-top, 0px);
     z-index: 700;
   }
+  .vacancy-list.mobile-sheet--full, .vacancy-sheet--interactive.mobile-sheet--full { top: auto; }
   .mobile-sheet--full .vacancy-sheet-body, .mobile-sheet--full .vacancy-list-content { flex: 1; }
   .app-shell:has(.mobile-sheet--full) :is(.map, .city-bar, .map-controls) { visibility: hidden; }
 }

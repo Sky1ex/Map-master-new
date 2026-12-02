@@ -56,7 +56,7 @@ export interface Route {
 }
 
 const kirov: City = { id: 'kirov', name: 'Киров', center: [58.600, 49.641], defaultZoom: 12 };
-const chepetsk: City = { id: 'kirovo-chepetsk', name: 'Кирово-Чепецк', center: [58.578, 49.849], defaultZoom: 10 };
+const chepetsk: City = { id: 'kirovo-chepetsk', name: 'Кирово-Чепецк', center: [58.578, 49.849], defaultZoom: 14 };
 const pechora: City = { id: 'pechora', name: 'Печора', center: [65.1394, 57.1968], defaultZoom: 12 };
 export const cities = [kirov, chepetsk, pechora];
 

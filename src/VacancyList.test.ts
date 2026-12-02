@@ -4,17 +4,15 @@ import { createRoot, type Root } from 'react-dom/client';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { VacancyList } from './VacancyList';
 import { vacancies } from './data';
-import { getCityVacancies } from './data/selectors';
 
 let container: HTMLDivElement;
 let root: Root;
 const onSelect = vi.fn();
 const onToggle = vi.fn();
 
-function renderList(cityId = 'kirov', open = true, selectedVacancyId?: string) {
+function renderList(open = true, selectedVacancyId?: string) {
   act(() => root.render(createElement(VacancyList, {
-    cityName: cityId === 'kirov' ? 'Киров' : 'Кирово-Чепецк',
-    vacancies: getCityVacancies(vacancies, cityId),
+    vacancies,
     open,
     selectedVacancyId,
     onSelect,
@@ -37,9 +35,9 @@ afterEach(() => {
 
 describe('city vacancy list', () => {
   it('provides a collapsible list controlled by its toggle', () => {
-    renderList('kirov', false);
+    renderList(false);
     const toggle = container.querySelector<HTMLButtonElement>('.vacancy-list-toggle')!;
-    expect(toggle.textContent).toContain('4 вакансии в городе');
+    expect(toggle.textContent).toContain('10 вакансий');
     expect(toggle.getAttribute('aria-expanded')).toBe('false');
     expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(true);
     act(() => toggle.click());
@@ -50,10 +48,10 @@ describe('city vacancy list', () => {
   });
 
   it('selects the clicked vacancy and marks the selected item', () => {
-    const vacancy = getCityVacancies(vacancies, 'kirov')[1];
-    renderList('kirov', true, vacancy.id);
+    const vacancy = vacancies[1];
+    renderList(true, vacancy.id);
     const buttons = container.querySelectorAll<HTMLButtonElement>('.vacancy-list-item');
-    expect(buttons).toHaveLength(4);
+    expect(buttons).toHaveLength(10);
     expect(buttons[1].getAttribute('aria-pressed')).toBe('true');
     expect(buttons[1].textContent).toContain(vacancy.variant);
     expect(buttons[1].textContent).toContain(vacancy.salary);
@@ -61,14 +59,11 @@ describe('city vacancy list', () => {
     expect(onSelect).toHaveBeenCalledWith(vacancy);
   });
 
-  it('replaces city vacancies and click targets when the city changes', () => {
+  it('keeps all vacancies visible when another city is selected on the map', () => {
     renderList();
-    renderList('kirovo-chepetsk');
-    expect(container.querySelector('.vacancy-list-city')!.textContent).toBe('Кирово-Чепецк');
-    const buttons = container.querySelectorAll<HTMLButtonElement>('.vacancy-list-item');
-    expect(buttons).toHaveLength(3);
-    act(() => buttons[0].click());
-    expect(onSelect).toHaveBeenCalledWith(getCityVacancies(vacancies, 'kirovo-chepetsk')[0]);
+    expect(container.querySelectorAll<HTMLButtonElement>('.vacancy-list-item')).toHaveLength(10);
+    act(() => container.querySelectorAll<HTMLButtonElement>('.vacancy-list-item')[4].click());
+    expect(onSelect).toHaveBeenCalledWith(vacancies[4]);
     expect(onSelect.mock.calls[0][0].cityId).toBe('kirovo-chepetsk');
   });
 });

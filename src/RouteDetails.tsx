@@ -16,11 +16,6 @@ export function RouteDetails({ route }: { route: Route }) {
 					<ol>{route.stops.map((stop, index) => <li key={`${index}-${stop}`}>{stop}</li>)}</ol>
 				</details>
 			)}
-			{/* <p className="demo-notice">
-				{route.durationNote}{' '}
-				Источник: <a href={route.source.url} target="_blank" rel="noreferrer">{route.source.name}</a>.
-				{' '}Снимок: {route.source.fetchedAt.slice(0, 10)}. {route.source.attribution}.
-			</p> */}
 		</>
 	);
 }

@@ -11,7 +11,11 @@ describe('static street routes', () => {
     expect(cities.map((city) => [city.name, vacancies.filter((vacancy) => vacancy.cityId === city.id).length])).toEqual([
       ['Киров', 4], ['Кирово-Чепецк', 3], ['Печора', 3],
     ]);
-    expect(vacancies.every((vacancy) => vacancy.title === 'Ваша специальность')).toBe(true);
+    expect(vacancies.map(({ cityId, title }) => [cityId, title])).toEqual([
+      ['kirov', 'Вакансия 1'], ['kirov', 'Вакансия 2'], ['kirov', 'Вакансия 3'], ['kirov', 'Вакансия 4'],
+      ['kirovo-chepetsk', 'Вакансия 1'], ['kirovo-chepetsk', 'Вакансия 2'], ['kirovo-chepetsk', 'Вакансия 3'],
+      ['pechora', 'Вакансия 1'], ['pechora', 'Вакансия 2'], ['pechora', 'Вакансия 3'],
+    ]);
     expect(locations.some((location) => location.cityId === 'pechora')).toBe(false);
     for (const vacancy of vacancies) {
       const modes = routes.filter((route) => route.vacancyId === vacancy.id).map((route) => route.mode).sort();
@@ -52,20 +56,20 @@ describe('static street routes', () => {
     }
   });
 
-  it('lists bus 103 stops without inventing travel metrics or a continuous map line', () => {
+  it('lists bus 103 stops and calculated travel metrics without a continuous map line', () => {
     const trips = routes.filter(({ vacancyId, mode }) => vacancyId.startsWith('kirovo-chepetsk-') && mode === 'bus');
     expect(trips.map(({ stops }) => stops?.at(-1))).toEqual(['Рынок', 'Рынок', '7-й микрорайон']);
     for (const trip of trips) {
       expect(trip.busRef).toBe('103');
       expect(trip.stops?.[0]).toBe('Областная больница');
       expect(trip.geometry).toEqual([]);
-      expect(trip.durationMinutes).toBeUndefined();
-      expect(trip.distanceKm).toBeUndefined();
+      expect(trip.durationMinutes).toBeGreaterThan(0);
+      expect(trip.distanceKm).toBeGreaterThan(0);
     }
   });
 
   it('follows streets without synthetic jumps and reaches the displayed locations', () => {
-    for (const route of routes.filter(({ geometry }) => geometry.length > 0)) {
+    for (const route of routes.filter(({ mode }) => mode === 'car')) {
       const vacancy = vacancies.find((item) => item.id === route.vacancyId)!;
       const user = locations.find((item) => item.cityId === vacancy.cityId)!;
       expect(route.geometry.length, route.id).toBeGreaterThan(10);

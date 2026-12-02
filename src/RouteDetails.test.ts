@@ -11,7 +11,7 @@ describe('route details', () => {
     for (const stop of route.stops!) expect(html).toContain(stop);
     expect(html).toContain(route.source.url);
     expect(html).toContain(route.source.fetchedAt.slice(0, 10));
-    expect(html).toContain('Путь до остановки посадки');
+    expect(html).toContain(route.durationNote);
     expect(html).not.toContain('undefined');
     expect(html).not.toContain('не учитывают дороги');
   });

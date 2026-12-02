@@ -5,13 +5,16 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { App } from './App';
 import { SURVEY_KEY } from './survey';
 
+const leafletMap = vi.hoisted(() => ({
+  invalidateSize: vi.fn(), setView: vi.fn(), fitBounds: vi.fn(), getContainer: () => document.body,
+}));
+
 vi.mock('react-leaflet', async () => {
   const { createElement } = await import('react');
-  const map = { invalidateSize() {}, setView() {}, fitBounds() {}, getContainer: () => document.body };
   return {
     MapContainer: ({ children }: { children: React.ReactNode }) => createElement('div', { className: 'map' }, children),
     TileLayer: () => null, Tooltip: () => null, Polyline: () => null,
-    Marker: () => null, useMap: () => map,
+    Marker: ({ title }: { title: string }) => createElement('div', { className: 'map-marker', 'data-title': title }), useMap: () => leafletMap,
   };
 });
 
@@ -42,6 +45,7 @@ function answerStatus() {
 
 beforeEach(() => {
   Object.assign(globalThis, { IS_REACT_ACT_ENVIRONMENT: true });
+  vi.clearAllMocks();
   localStorage.clear();
   vi.stubGlobal('ResizeObserver', class { observe() {} disconnect() {} });
   vi.stubGlobal('matchMedia', () => ({ matches: true }));
@@ -65,6 +69,48 @@ describe('mobile survey flow', () => {
     expect(container.querySelector('.map')).not.toBeNull();
     expect(JSON.parse(localStorage.getItem(SURVEY_KEY)!).participant.name).toBe('Анна');
   });
+  it('fits all vacancy locations when no route is selected', () => {
+    localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
+    render();
+    expect(leafletMap.fitBounds).toHaveBeenCalledWith(expect.arrayContaining([
+      [58.58898, 49.64471], [58.553686, 50.032060], [65.12824, 57.15646],
+    ]), expect.any(Object));
+  });
+  it('zooms to every vacancy in the selected city after a city change', () => {
+    localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
+    render();
+    click('.city-tab:nth-child(2)');
+    expect(leafletMap.fitBounds).toHaveBeenLastCalledWith([
+      [58.553686, 50.032060], [58.547814, 50.050106], [58.53692, 50.02906],
+    ], expect.objectContaining({ maxZoom: 10 }));
+  });
+  it('shows every vacancy in the list and on the map regardless of the selected city', () => {
+    localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
+    render();
+    click('.vacancy-list-toggle');
+    expect(container.querySelectorAll('.vacancy-list-item')).toHaveLength(10);
+    expect(container.querySelectorAll('.map-marker')).toHaveLength(11);
+  });
+  it('moves a vacancy sheet between collapsed, default and full states', () => {
+    localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
+    render();
+    click('.vacancy-list-toggle');
+    click('.vacancy-list-item');
+    const grabber = container.querySelector<HTMLButtonElement>('.vacancy-sheet .sheet-handle')!;
+    const swipe = (from: number, to: number) => act(() => {
+      const dispatch = (type: string, clientY: number) => grabber.dispatchEvent(Object.assign(
+        new MouseEvent(type, { bubbles: true, clientY }), { pointerId: 1 },
+      ));
+      dispatch('pointerdown', from);
+      dispatch('pointerup', to);
+    });
+    swipe(100, 180);
+    expect(container.querySelector('.vacancy-sheet--collapsed')).not.toBeNull();
+    swipe(180, 100);
+    expect(container.querySelector('.vacancy-sheet--collapsed')).toBeNull();
+    expect(container.querySelector('.vacancy-sheet.mobile-sheet--full')).toBeNull();
+  });
+
   it('opens a bottom list, shows route metrics and returns to the list from details', () => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
     render();
@@ -76,7 +122,7 @@ describe('mobile survey flow', () => {
     expect(container.querySelector('.vacancy-list')).toBeNull();
     click('[aria-label="Вернуться к списку вакансий"]');
     expect(container.querySelector('.vacancy-sheet')).toBeNull();
-    expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(false);
+    expect(container.querySelector<HTMLElement>('.vacancy-list-content')!.hidden).toBe(true);
   });
   it.each(['.vacancy-list', '.vacancy-sheet'])('expands %s by swipe and restores its previous height', (panel) => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
