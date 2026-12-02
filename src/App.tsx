@@ -143,7 +143,7 @@ export function App() {
 	const [browsingVacancy, setBrowsingVacancy] = useState<Vacancy | null>(null);
 	const [mode, setMode] = useState<TransportMode>('car');
 	const [vacancyListOpen, setVacancyListOpen] = useState(false);
-	const [mapScope, setMapScope] = useState<'all' | 'city'>('all');
+	const [mapScope, setMapScope] = useState<'all' | 'city'>('city');
 	const locked = !!survey.state?.choice;
 	const lockedVacancy = survey.state?.choice ? vacancies.find((vacancy) => vacancy.id === survey.state!.choice!.vacancyId)! : null;
 	const selectedVacancy = lockedVacancy ?? browsingVacancy;

@@ -69,12 +69,13 @@ describe('mobile survey flow', () => {
     expect(container.querySelector('.map')).not.toBeNull();
     expect(JSON.parse(localStorage.getItem(SURVEY_KEY)!).participant.name).toBe('Анна');
   });
-  it('fits all vacancy locations when no route is selected', () => {
+  it('starts on Kirov and fits its vacancies without showing the full catalog map', () => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
     render();
-    expect(leafletMap.fitBounds).toHaveBeenCalledWith(expect.arrayContaining([
-      [58.58898, 49.64471], [58.553686, 50.032060], [65.12824, 57.15646],
-    ]), expect.any(Object));
+    expect(container.querySelector('.city-tab--active')?.textContent).toBe('Киров');
+    expect(leafletMap.fitBounds).toHaveBeenCalledWith([
+      [58.58898, 49.64471], [58.602230, 49.677869], [58.61688, 49.65574], [58.605813, 49.603904],
+    ], expect.objectContaining({ maxZoom: 12 }));
   });
   it('zooms to every vacancy in the selected city after a city change', () => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));
@@ -82,7 +83,7 @@ describe('mobile survey flow', () => {
     click('.city-tab:nth-child(2)');
     expect(leafletMap.fitBounds).toHaveBeenLastCalledWith([
       [58.553686, 50.032060], [58.547814, 50.050106], [58.53692, 50.02906],
-    ], expect.objectContaining({ maxZoom: 10 }));
+    ], expect.objectContaining({ maxZoom: 14 }));
   });
   it('shows every vacancy in the list and on the map regardless of the selected city', () => {
     localStorage.setItem(SURVEY_KEY, JSON.stringify(draft));

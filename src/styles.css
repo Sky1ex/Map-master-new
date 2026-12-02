@@ -301,7 +301,7 @@ h1 {
   font: inherit;
 }
 
-.vacancy-list-toggle:hover { background: #f0f5ff; }
+/* .vacancy-list-toggle:hover { background: #f0f5ff; } */
 .vacancy-list-chevron { font-size: 14px; }
 
 .vacancy-list-content {

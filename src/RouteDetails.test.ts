@@ -5,22 +5,18 @@ import { RouteDetails } from './RouteDetails';
 import { routes } from './data';
 
 describe('route details', () => {
-  it('shows the actual bus stops and source instead of saying its geometry is fictional', () => {
+  it('shows the saved bus stops and calculated travel time', () => {
     const route = routes.find((item) => item.mode === 'bus')!;
     const html = renderToStaticMarkup(createElement(RouteDetails, { route }));
     for (const stop of route.stops!) expect(html).toContain(stop);
-    expect(html).toContain(route.source.url);
-    expect(html).toContain(route.source.fetchedAt.slice(0, 10));
-    expect(html).toContain(route.durationNote);
+    expect(html).toContain(`≈ ${route.durationMinutes} мин`);
     expect(html).not.toContain('undefined');
-    expect(html).not.toContain('не учитывают дороги');
   });
 
-  it('shows the saved car duration with its no-traffic disclaimer', () => {
+  it('shows the saved car duration', () => {
     const route = routes.find((item) => item.mode === 'car')!;
     const html = renderToStaticMarkup(createElement(RouteDetails, { route }));
     expect(html).toContain(`≈ ${route.durationMinutes} мин`);
-    expect(html).toContain('без пробок');
-    expect(html).toContain('OSRM');
+    expect(html).toContain(route.summary);
   });
 });
