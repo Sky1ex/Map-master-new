@@ -59,6 +59,13 @@ describe('city vacancy list', () => {
     expect(onSelect).toHaveBeenCalledWith(vacancy);
   });
 
+  it('groups all vacancies under their city headings', () => {
+    renderList();
+    const groups = container.querySelectorAll<HTMLElement>('.vacancy-list-group');
+    expect([...groups].map((group) => group.querySelector('h3')?.textContent)).toEqual(['Киров', 'Кирово-Чепецк', 'Печора']);
+    expect([...groups].map((group) => group.querySelectorAll('.vacancy-list-item').length)).toEqual([4, 3, 3]);
+  });
+
   it('keeps all vacancies visible when another city is selected on the map', () => {
     renderList();
     expect(container.querySelectorAll<HTMLButtonElement>('.vacancy-list-item')).toHaveLength(10);

@@ -41,6 +41,8 @@
 }
 .vacancy-list-chevron--open { transform: rotate(180deg); }
 .vacancy-list-content { width: 100%; padding: 0 12px 12px; }
+.vacancy-list-group + .vacancy-list-group { margin-top: 26px; }
+.vacancy-list-group h3 { margin: 0 8px 10px;  font-size: 24px; font-weight: 800; }
 .vacancy-list-city { padding: 4px 8px 12px; font-size: 12px; font-weight: 600; }
 .vacancy-list-content li + li { margin-top: 10px; }
 .vacancy-list-item { gap: 8px; padding: 16px; border-radius: 16px; border-color: #dce5eb; }
